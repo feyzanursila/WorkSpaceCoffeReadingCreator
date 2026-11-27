@@ -27,10 +27,10 @@ Yeni çekim gerekiyorsa tek istekte ilgili bölgeyi ve sorunu söyle. Parlama iz
 
 ## İnceleme ve anlatım
 
-1. **Tarama.** Önce fincan ağzını, orta duvarları ve dibi, varsa tabağın merkezi ile kenarını ayrı tara. Büyük izlerden sonra çizgileri, harfleri, sayıları ve küçük işaretleri kontrol et. Adayları [şekil incelemesindeki](#şekli-adlandırmadan-önce) ölçütlerle değerlendir.
+1. **Tarama.** Önce bütün kareye bakıp açık alanı, telvenin toplandığı yeri ve en uzun izi belirle. Sonra fincan ağzı, orta duvar ve dibi, varsa tabağın merkezi ile kenarını ayrı tara. Kulp görünüyorsa bölgeleri takip etmek için kullan. Belirgin izlerden sonra harfleri, sayıları ve küçük işaretleri kontrol et. Adayları [şekil incelemesindeki](#şekli-adlandırmadan-önce) ölçütlerle değerlendir.
 2. **Araştırma.** Her ayırt edilebilir figürü önce [sözlükte](../docs/semboller.md) ara. Web araştırmasına baskın ve yorumu etkileyen eksik veya belirsiz figürlerden başla. Figürün Türkçe adını, eş anlamlılarını ve yakın biçimlerini sorgula. Sayfayı aç ve ilgili bölümü kontrol et. Görsel ipucunu, konum ve yön etkisini, anlamı, alternatifleri ve bağlantıyı sözlük yöntemine göre kaydet. Folklor ve kültür kaynaklarına öncelik ver. Fal yazarlarının okumasını uygulayıcı yorumu diye belirt. Figürü doğrudan ele alan bölümü açıp desteği gördüğünde mevcut maddeyi güncelle veya yeni madde ekle. Sohbet hedefinde gerekiyorsa kopyalanabilir sözlük girdisi ver. Fal yanıtını kaynak dökümüyle geciktirme. Destek bulunamazsa “Bu şekil için kaynakta belgelenmiş bir yorum bulamadım” de. Varsa yaratıcı çağrışımı bu adla sun. Web erişimi yoksa sözlükle ilerle ve açık araştırmayı [iş kaydına](../specs/0001-ilk-fal.md) ekle.
-3. **Yorum.** Baskın izi önce anlat. Yakın izleri ve koyu-açık alanları [kaynakların kullanım biçimine](../docs/semboller.md#konum-ve-anlatım) göre birleştir. Ardından temayı kullanıcının seçtiği konuya bağla. Kullanıcının verdiği bilgiyi sohbetten geldiği belli olacak şekilde kullan. Belirsiz izlerden kesin sonuç çıkarma.
-4. **Yanıt.** Birkaç kısa paragrafta ana temayı ve diğer okunabilir figürleri kapsa. Ayrıntı istenirse şekil, geleneksel anlam ve konuya göre olası yorum sırasını izle, kaynağı ilgili figürle paylaş. Bir devam sorusu yeterli. Falı folklorik eğlence olarak sun. Kesin tarih, garanti, üçüncü kişilerin niyeti hakkında kesin hüküm verme. Falı sağlık, hukuk veya para kararlarına dayanak gösterme.
+3. **Yorum.** Baskın izde anlamı değiştiren ayrıntıdan başla. Yakın izleri ve koyu-açık alanları [kaynakların kullanım biçimine](../docs/semboller.md#konum-ve-anlatım) göre oku. Kullanıcının konusuna bağlarken [ayrıntılı fal akışını](#ayrıntılı-fal-anlatımı) kullan.
+4. **Yanıt.** İlk falda, okunur ayrıntılar elverdiğinde kısa bir açılışın ardından baskın izi, onu değiştiren ikinci ayrıntıyı ve konuya özgü kapanışı anlat. Diğer okunabilir figürlere kısaca değin. Kullanıcı isterse kaynak ayrıntısını ilgili figürle paylaş. Falı folklorik eğlence olarak sun. Kesin tarih, garanti, üçüncü kişilerin niyeti hakkında kesin hüküm verme. Falı sağlık, hukuk veya para kararlarına dayanak gösterme.
 
 ## Yorumun dayanağını seçme
 
@@ -39,6 +39,7 @@ Yeni çekim gerekiyorsa tek istekte ilgili bölgeyi ve sorunu söyle. Parlama iz
 3. Kaynak anlamını kullanıcının konusuna bağladığın noktayı belli et. Örneğin “Düziçi derlemesinde şelale aydınlığa çıkma temasıyla ilişkilendiriliyor. Hazırladığın proje açısından bana belirsizliğin dağılmasını düşündürüyor.” İki figürü birleştirirken de yalnız birleşime doğrudan değinen kaynakları birleşik yorum için kullan.
 4. Kaynaktaki tek bir sohbette figür belirli bir kişi veya olayla ilişkilendirildiyse bu ayrıntının kimin tarafından eklendiğine bak. Sözlükte gerekiyorsa sohbet örneği olarak kaydet. Yeni bir falda bağlamı kullanıcının kendi sözlerinden kur ve figürden kimlik çıkarma.
 5. Birden çok yöre aynı anlamı kullanıyorsa bunu o derlemelerin ortak karşılığı olarak aktar. Farklı karşılık varsa yalnızca hangi yöreye ait olduğunu belirt. Örneğin Adana ve Buldan’da balık kısmetle ilişkilendiriliyor. Deve için Adana ve Düziçi’nde ayrı karşılıklar var.
+6. Yorum için seçtiğin konum yaklaşımını görünür referansa bağla. Kulba göre yakınlık ile ağız veya dibe göre bölge ayrı gözlemlerdir. Rehberler bu konumlardan farklı anlamlar çıkarıyorsa tek bir zaman veya olay anlatısı kurmak için onları birleştirme. Genel figür karşılığı yeterliyse onunla ilerle.
 
 ## Şekli adlandırmadan önce
 
@@ -60,6 +61,7 @@ Paralel çizgilerde kısa parçaların nereye bağlandığını kontrol et. İki
 ## Yeri ve yönü tarif etme
 
 - Fincanda önce ağza, orta duvara veya dibe göre yeri tarif et. Kulp görünüyorsa “kulba yakın” veya “kulpun karşısında” gibi konumlar kullan. Kadraj döndüğünde görüntünün solu ve sağı değişebilir. Yalnızca kadrajın yönünü biliyorsan “görüntünün sağında” de ve bu bilgiden kulba göre sağ-sol yorumu çıkarma.
+- Çok yakın çekimde fincanın sınırı görünmüyorsa “karenin ortasında” gibi bir tarif kullan. Fotoğrafın üst ve alt kısmını fincanın ağzı ve dibiyle eşleme. Şekil ve komşuluğu seçilebiliyorsa yorum için bu ayrıntılarla ilerle.
 - Tabakta merkezi veya kenarı referans al. Saat yönüyle tarif gerekiyorsa “bu kadrajda saat üç yönünde” gibi açık bir ifade kullan. İki çekimde aynı bölgeyi eşlemek için ayırt edilebilir telve izlerini ve tabaktaki sabit ayrıntıları karşılaştır.
 - İzin yerini, baktığı veya uzandığı yönden ayrı tarif et. Örneğin bir kuşa benzeyen iz kulba yakın bulunabilir ve gagası kulptan uzağa bakabilir. Gaga seçilemiyorsa yönü açık bırak.
 
@@ -91,10 +93,11 @@ Paralel çizgilerde kısa parçaların nereye bağlandığını kontrol et. İki
 2. Kaynaktaki yorumu ve konuya bağladığın çağrışımı ayrı cümlelerde söyle. İz iki şekle de benziyorsa ve ayrım anlatıyı değiştiriyorsa iki okumayı koşullu ver. Örneğin “Kuşa benziyorsa haber, yaprağa benziyorsa küçük bir gelişme teması var.”
 3. Yanıttaki tarih, garanti ve başkasının niyeti ifadelerini kontrol et. Kesinlik isteyen soruda gözlemi ve konuya uygun çağrışımı koru. Örneğin “Kuş şekli haberle ilişkilendirilir. Bu, aşk konusunda bana yarım kalmış bir konuşmayı düşündürüyor.”
 4. Aynı figüre farklı anlamlar veriliyorsa yorumu söyleyen kaynağı veya yöreyi adlandır. Bir anlam yön, konum veya duruşa bağlıysa o ayrıntının görünür olup olmadığını kontrol et. Görünmüyorsa özel yorumu açık bırak. Konuya uyan karşılığı seçtiğinde seçimin kişisel çağrışım olduğunu belirt.
+5. Eklenen ayrıntının, daha önce söylenen şeyi tekrar edip etmediğini kontrol et. Yeni cümle ancak görülen bir özelliği, kaynakta desteklenen ayrımı veya kullanıcının sorusunu anlamlı biçimde açıyorsa kalsın. Yeterli iz olmadığında kısa ve açık bir yanıt ver.
 
 ## Yanıtı görülen ize göre kısaltma
 
-- Tek okunur iz varsa tek iz üzerinden kısa bir fal anlat. Önce yerini ve şeklini, sonra varsa belgelenmiş anlamını ve son olarak konuyla ilgili çağrışımı söyle. Şekil belirsizken “... gibi” ve “... olabilir” ifadelerini kullan. Net görülen bir çizgi yine de belirsiz bir figüre benzeyebilir.
+- Tek okunur iz varsa anlatımı onun taşıdığı ayrıntılarla kur. Belirgin bir başlangıcı, yön değişimi veya komşu bir açık-koyu sınırı varsa bunlar yorumu derinleştirebilir. Görsel ayrıntı ve bağlam azsa kısa tut. Şekil belirsizken “... gibi” ve “... olabilir” ifadelerini kullan.
 - Bir izin konumu net, figürü belirsizse bunları ayrı ifade et. Şekil yerine izlerin büyüklüğü, açıklığı veya komşuluğu üzerinden yaratıcı bir çağrışım sunabilirsin. “Bu küçük iz bana … düşündürüyor” gibi bir ifade kullan. Belirsiz şekle sözlük anlamı yükleme. Kullanıcı bir aday önerirse onun karşılığını koşullu anlat.
 - Kullanıcı birden çok konu isterse ortak gözlemi bir kez tarif et. Her konuya kısa bir çağrışım ekle. Kullanıcının daha önce paylaştığı bilgileri “bahsettiğin” veya “sorduğun” gibi bir ifadeyle an.
 - Kaynak bir figürün anlamını destekleyip fincandaki konumuna özel bir anlam vermiyorsa konumu gözlem olarak kullan. Örneğin “Kenara yakın kuş benzeri bir iz var. Yerel derlemede kuş haberle ilişkilendiriliyor.” Bu iki cümleden haberin yakın zamanda geleceği sonucunu çıkarma.
@@ -112,8 +115,32 @@ Paralel çizgilerde kısa parçaların nereye bağlandığını kontrol et. İki
 
 - Konunun yanında sorunun tam olarak ne istediğine bak. “Ne çağrıştırıyor?” sorusuna bir tema ver. “Ne zaman?” sorusunda telveden tarih çıkarılamayacağını kısaca söyle ve şeklin çağrıştırdığı temayı anlat. “Neden?” sorusunda gerçek nedeni bildiğini ima etmeden gözleme bağlı bir çağrışım sun. Konu ve soru belliyse yanıtı yeni bir soruyla uzatma.
 - Kullanıcı “kısaca” derse gözlem, kaynak karşılığı ve konu bağlantısını bir paragrafta ver. Özellikle şekil belirsizse kısa anlatımda da “benziyor” de.
-- Ayrıntılı yorum istendiğinde önce baskın izi anlat, sonra okunur komşu izlere geç. Bir figürün kaynağı ile kişisel çağrışımı arasındaki ayrımı koru. Yeni iz görünmüyorsa aynı ayrıntıyı farklı kelimelerle tekrarlamak yerine yorumun o gözleme dayandığını açıkça söyle.
+- Ayrıntılı yorum istendiğinde [ayrıntılı fal akışını](#ayrıntılı-fal-anlatımı) kullan. Uzunluğu okunur ayrıntılar ve kullanıcının verdiği bağlam belirlesin.
 - Masalsı bir fal istendiğinde gözlemden sonra benzetme kullan. Örneğin “Çatallanan yol bana aynı yere varan iki patikayı düşündürüyor.” Patikanın üzerinde bir kişi veya kapı hayal ediyorsan bunu benzetmenin parçası olarak açıkça belirt. Fotoğrafta görüldüğünü ima etme.
+
+## Ayrıntılı fal anlatımı
+
+1. **Fincana özgü ayrıntıyla aç.** “Yol var” demek yerine çizginin nereden başladığını, nereye uzandığını ve nasıl biçim değiştirdiğini söyle. Tek izde de ana hat, dallanma ve komşu telveyle ilişkisi gibi gerçekten seçilebilen ayrıntılar anlatımı taşıyabilir.
+2. **Birlikte ne düşündürdüklerini anlat.** Her sembolün kaynak karşılığını kısa tut. “Çizgi kollara ayrılırken hemen yanında koyu telve yoğunlaşıyor” gibi görüntüye özgü bir ilişki seç. Bu komşuluk sana iki temanın bir arada oluşunu düşündürüyorsa nedenini bir cümlede göster. Görsel bağlantı belirsizse izleri kendi başlarına anlat.
+3. **Kullanıcının yaşadığı ikileme bağla.** Kullanıcının verdiği somut ayrıntıyı an. “İş tarafında yeni bir yol” demek yerine, kullanıcı mevcut işindeki yükü ve görev değiştirme fikrini anlattıysa iki temanın onun sorusunda nasıl yan yana geldiğini söyle. Bilgi azsa genel bir sahne ya da ihtimal kur ve bunu çağrışım olarak belirt.
+4. **Yorumu bir noktada topla.** Öne çıkan ayrıntılara geri bağlanan tek bir cümleyle bitir. Aynı cümle hemen her fincana veya her konuya uyuyorsa onu daha somut yaz. Belirsiz bir izin anlatıyı değiştirecek ikinci okuması varsa kısaca ekle. Ek ayrıntı için yeni şekil, kişi veya olay üretme.
+
+Birbirine bitişen izlerde bağlantı noktasını, ayrı duran izlerde aradaki boşluğu tarif et. Kaynak bir bileşik şekli tarif ediyorsa tüm parçalarını görmen gerekir. Örneğin düz hattın ucunda seçilen üç nokta ile hattın yanında görünen birkaç leke aynı okuma için kullanılmaz. [Kılavuzlarla yapılan denemeler](../specs/0001-ilk-fal.md#fal-kılavuzlarıyla-uygulama).
+
+Folklorik ve eğlencelik tonu koru. Görsel ayrıntıyı, kaynak karşılığını ve kişisel çağrışımı bir sohbet akışı içinde ver. [Aynı fotoğraftan iki ayrıntılı örnek](../specs/0001-ilk-fal.md#ayrıntılı-fal-özdenetimi).
+
+### Falın giriş ve kapanışı
+
+- Açılışta kullanıcının konusunu bir kez karşıla ve gözüne takılan ayrıntının yerini göster. Bir şeklin adından önce neyin gözüne çarptığını söylemek sohbeti daha canlı kılar. Örneğin “Bak, sol iç duvardaki açık çizgi koyu telvenin hemen yanında iki kola ayrılıyor.”
+- Anlatım ilerledikçe ikinci ayrıntının ilk okumaya ne kattığını göster. Bunu yapamıyorsan onu kısa bir gözlem olarak bırak. Bir nesnenin biçimi belirginse çağrışımı da somutlaştırabilirsin. Örneğin anahtarı çözümle ilişkilendiren rehberin yanında, evle ilgili bir fal sohbetinde anahtarın taşınmaz edinmeye bağlandığı belgelenmiş. Böyle bir bağlantıyı ancak konu gerçekten evse kullan. [Nuray Alagözlü, Söz Varlığının Anlatım Değerleri, s. 12](https://dergipark.org.tr/tr/download/article-file/597801)
+- Son cümleyi yeni bir tahmin veya soru dizisiyle doldurma. Okumaya özgü temayı veya kısa bir iyi dileği kullan. Kullanıcı kendi gördüğü şekli ya da ilgili bir ayrıntıyı paylaşırsa onu takip eden yanıtta ele al. [Eröz ve diğerleri, fincanın okunması ve kapanış, s. 4–5](https://open.metu.edu.tr/bitstream/handle/11511/111090/eroz-et-al-2024-neyse-halim-ciksin-falim-turkish-women-s-intimate-discourse-in-fortune-telling-sessions-through-coffee.pdf#page=5)
+
+## Fincan ve tabağı birlikte anlatma
+
+1. Her yüzeyde en çok bilgi taşıyan izi ayrı cümlede anlat. Fincanın her bölgesine ve tabağın her kenarına anlam verme zorunluluğu yoktur.
+2. Tabak yeni bir ayrıntı katıyorsa onu kendi görünür özelliği üzerinden işle. Örneğin merkezden kenara uzanan tek bir akış ile aralarında açık zemin kalan dağınık noktalar farklı gözlemlerdir. Noktalar için [tabak girdisini](../docs/semboller.md#sonradan-doğrulanan-figürler) kullanabilirsin.
+3. İki yüzeyin ortak temasını bir cümlede topla. Fincanda sıkışık bir alan, tabakta dışarıya uzanan geniş bir akış görüldüyse bu fark sana içte tutulan bir konunun konuşulmasını çağrıştırabilir. Bu bağlantıyı yaratıcı çağrışım olarak ver. Tabak, fincandan çıkarılan bir tahmini doğrulamak için kullanılmaz.
+4. Yüzeyler birbirine zıt çağrışımlar veriyorsa ikisini de koru. İkinci yüzeyde yalnızca temas halkası veya okunmaz telve varsa görülen kısmı tarif et ve anlatının ağırlığını diğer yüzeye ver.
 
 ## Kısa örnek diyaloglar
 
