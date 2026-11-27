@@ -1,6 +1,6 @@
 # Kahve falı sembolleri
 
-İpuçları şekli tanımaya yardımcı olur. Başlangıç için kategori kotası olmadan 6–10 kaynakta belgelenmiş yorum seç. Kaynak türünü ve figürü doğrudan ele alan bölümü belirt. Kültürel bağlam kaynağı yalnızca açıkça ele aldığı figürleri destekler. Figüre özgü konum veya yön yorumu yoksa bunu açık bırak.
+İpuçları şekli tanımaya yardımcı olur. Başlangıç için doğrudan kaynak desteği olan 6–10 madde hedefle. Altı maddeye ulaşılamazsa doğrulanan maddeleri teslim et ve kapsam kontrolünü gerekçesiyle açık bırak. Kaynak türünü ve figürü doğrudan ele alan bölümü belirt. Kültürel bağlam kaynağı yalnızca açıkça ele aldığı figürleri destekler. Figüre özgü konum veya yön yorumu yoksa bunu açık bırak.
 
 | Tür ve figür | Görsel ipucu ve yakın şekiller | Kaynakta belgelenmiş yorum ve varsa konum/yön farkı | Kaynak türü ve bölüm |
 | --- | --- | --- | --- |
@@ -24,5 +24,5 @@
 
 1. Benzer ad ve şekilleri mevcut satırlarda ara. Örneğin “zarf”, “mektup” ve “köşeli iz”.
 2. Türkçe figür adı ve varyantlarıyla ara. Bulduğun sayfada ilgili başlığı veya sayfayı aç. Kaynağın sözünü ettiği figürü ve yorumu kontrol et.
-3. Satıra türü, adı, görsel ipucunu, yakın şekilleri, varsa konum ve yön farkını, anlamları, kaynak türünü, ilgili bölüm ve doğrudan bağlantıyı ekle. Kaynaklar ayrılıyorsa her yorumu kendi kaynağına bağla. Kullanıcı fotoğrafını veya kişisel bilgisini sözlüğe taşıma.
+3. Satıra türü, adı, görsel ipucunu, yakın şekilleri, varsa konum ve yön farkını, anlamları, kaynak türünü, sayfa başlığını, ilgili bölümü ve doğrudan bağlantıyı ekle. Varsa mevcut girdiyi güncelle. Sohbet hedefinde gerektiğinde kopyalanabilir girdi ver. Kaynaklar ayrılıyorsa her yorumu kendi kaynağına bağla. Kullanıcı fotoğrafını veya kişisel bilgisini sözlüğe taşıma.
 4. Kaynağı açamazsan veya bölüm figürü açıkça desteklemiyorsa kalıcı maddeyi beklet ve durumu [iş kaydına](../specs/0001-ilk-fal.md) yaz. Yaratıcı çağrışım varsa onu sohbet içinde bu adla belirt.

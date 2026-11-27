@@ -1,36 +1,75 @@
 # Türk Kahvesi Falı Workspace’i kurulum talimatı
 
-Zorunlu ek ANEW arşivi veya açılmış kopyasıdır. Varsayılan çalışma biçimi **lite**. Türkçe konuşan, kullanıcının yüklediği fincan veya tabak fotoğrafından eğlencelik kahve falı bakan bir çalışma alanı kur.
+**Hedef** `WorkSpaceCoffeReading` veya kullanıcının açıkça belirttiği eşdeğer hedef.
+**Zorunlu ek** ANEW arşivi veya açılmış, okunabilir kopyası.
+**Varsayılan çalışma biçimi** `lite`.
 
-## Ön kontrol
+Fincan veya tabak fotoğrafındaki izleri inceleyen, sembollerin geleneksel yorumlarını araştıran ve kullanıcının seçtiği konuya göre Türkçe, sohbet havasında kahve falı bakan bir Workspace kur. Falı folklorik eğlence olarak sun.
 
-1. İlk iş olarak oturumun gerçekten **WorkSpaceCoffeReading** hedefine veya kullanıcının açıkça belirttiği eşdeğer hedefe bağlı olduğunu doğrula. Hedefin yerel klasör, ayrı bir Workspace veya bilerek seçilmiş sohbet olduğunu belirle. Geçerli talimatları ve okuma-yazma yetkisini oturum bilgileri, izin kapsamı ve hedefin erişim bilgileri üzerinden kontrol et. Deneme dosyası gerekmez.
-2. Hedef doğrulanamıyorsa başka bir çalışma alanına yazma. Dosyalı hedefte yetki eksikliğini **Engelli** olarak kaydet. Kullanıcı açıkça sohbet hedefi seçmişse ve ANEW okunabiliyorsa aşağıdaki dört dosyanın tam içeriğini ayrı, kopyalanabilir bloklarda teslim et.
-3. ANEW’yi hedefe kopyalamadan incele. Gerekirse yetkili bir geçici konumda aç. `.anew-version`, `workflows/bootstrap.md`, `workflows/segments.md`, `docs/testing.md` ve bootstrap ile segmentlerin işaret ettiği `docs/roles/` kartlarını oku. Zorunlu ek veya dosyalar eksik ya da okunamıyorsa kurulumu beklet ve gerekenleri yollarıyla adlandırarak okunabilir kopya iste.
-4. ANEW’yi referans olarak kullan. Yetki kullanıcıdan ve hedefin geçerli talimatlarından gelir. Sürümü, okunan belge yollarını, varsa çatışmayı ve uygulanan hedef kuralını iş kaydına yaz. Bağımsız işleri sürdür.
+## 1. Ön kontrol
 
-## Teslim edilecek içerik
+1. Hedefin doğru yerel klasör, ayrı Workspace veya açıkça seçilmiş sohbet olduğunu doğrula. Geçerli talimatları ve okuma-yazma yetkisini oturum ve erişim bilgilerinden kontrol et. Deneme dosyası oluşturma.
+2. Hedef belirsizse hedefe özgü üretimi ve yazmayı beklet. Okunabilir ANEW varsa sürümü ve belge gereksinimlerini incele. Dosyalı hedefte yazma yetkisi yoksa `Engelli` bildir. Kullanıcı sohbeti açıkça hedef seçmişse ve ANEW okunabiliyorsa dört içeriği ayrı, kopyalanabilir bloklarda teslim et.
+3. ANEW’yi hedefe kopyalamadan, gerekirse yetkili bir geçici konumda aç. `.anew-version`, `workflows/bootstrap.md`, `workflows/segments.md`, `docs/testing.md` ve erişilebilen bootstrap ve segment belgelerinin işaret ettiği `docs/roles/` kartlarını oku.
+4. ANEW erişilemiyorsa kurulumu `Bekliyor` bildir ve okunabilir arşiv veya açılmış kopya iste. Arşivin tamamı eksikse bilinen sabit yolları belirt. Arşiv kısmen okunabiliyorsa eksik veya okunamayan yolları tek tek bildir. Zorunlu girdiler tamamlandığında kuruluma başla.
+5. ANEW’yi kurulum, rol, doğrulama ve devir referansı olarak kullan. İşlem yetkisini kullanıcıdan ve hedefte geçerli talimatlardan al. Çelişkide geçerli hedef kuralını uygula ve bağımsız, yetkili işleri sürdür. Okunan sürümü, belge yollarını, ilgili kuralları ve varsa çelişkiyi iş kaydına yaz.
 
-- `AGENTS.md` kısa proje girişi, fal akışına ve sözlüğe bağlantı, ilk iş ve doğrulama yolu.
-- `workflows/fal.md` fotoğraf ve konuya göre ilk yanıt, iz taraması, kaynak araştırması, yorum ve takip sorusu.
-- `docs/semboller.md` 6–10 kaynakta belgelenmiş başlangıç maddesi ve yeni madde ekleme yöntemi. Kategori kotası yok. Figür ve yakın şekil, görsel ipucu, belgelenmiş yorum, varsa konum/yön farkı, kaynak türü, doğrudan sayfa ve bölüm kaydedilir. Yalnızca açılıp ilgili bölümü görülebilen kaynakları kanıt say. Kültürel bağlam kaynakları, belirli bir figürün anlamını ancak o figürü doğrudan ele alıyorsa destekler. Farklı kaynaklardaki yorumları koru.
-- `specs/0001-ilk-fal.md` ilk fal, kabul ölçütleri, kanıt, açık engel ve sıradaki sorumlu. Mevcut kaydı aç ve önceki kanıtları koru. Yalnızca değişen veya yeniden doğrulanan satırları güncelle. Aynı iş için ikinci kayıt açma.
+## 2. Kurulum içerikleri
 
-## Fal davranışı
+Hedefte aynı işlevi gören dosya veya kayıt varsa onu kullan. Hedef farklı bir düzen gerektiriyorsa içeriği o düzene eşle ve teslimde gerçek yolları bildir.
 
-Fotoğraf eksikse tek soruyla aydınlık ve net bir fincan içi fotoğrafı iste. Konu da eksikse isteğe bağlı olduğunu ve genel bakabileceğini aynı yanıtta söyle. Fotoğraf okunabiliyorsa ve konu eksikse geçilebilen tek doğal konu sorusu sor. Konu verildiyse incele. “Sen seç” denirse baskın izden genel fala başla. Kısmen bulanık karede seçilebilen izleri kullan. Daha net açıyı ancak belirsizlik yorumu anlamlı biçimde değiştirecekse iste. Görüntüyü açamıyorsan kullanıcı tarifinden ilerle ve bunu belirt.
+- `AGENTS.md` — Türkçe, `lite` çalışma biçimi, fal akışı, sözlük, ilk iş ve doğrulama yolu.
+- `workflows/fal.md` — Açılış, görsel inceleme, figür araştırma, yorum ve takip. Genel fal, tek konu ve bulanık fotoğraf için kısa diyaloglar.
+- `docs/semboller.md` — Doğrudan kaynak desteği olan 6–10 başlangıç maddesi ve yeni madde ekleme yöntemi. Kategori kotası uygulama. Altı maddeye ulaşılamazsa doğrulanan maddeleri teslim et, kapsam kontrolünü gerekçesiyle açık bırak ve varsa hedefin zorunlu teslim kuralını uygula.
+- `specs/0001-ilk-fal.md` — İlk fal, kabul ölçütleri, denemeler, kanıt, açık engeller ve sıradaki sorumlu. Yeniden kurulumda aynı kaydı kullan. Geçmiş kanıtı koru ve yalnız etkilenen ya da yeniden doğrulanan satırları güncelle.
 
-Fincan veya tabaktaki görünür bölgeleri tara. Her aday için şekil, yer ve tanıma güvenini (yüksek, orta, düşük) kaydet. Güven, şekle benzerliği ifade eder. Görülebilen yönü, kulbu ve komşu izleri de ekle. İki olası şekil varsa belirsizliği koru. Alternatif kullanıcı tarifini ayrı değerlendir.
+## 3. Falı başlat
 
-Her okunur figürü önce sözlükte ara. Eksik figür için Türkçe ad ve yakın biçimleri sorgula, sayfayı açıp ilgili bölümü kontrol et. Doğrudan desteğin varsa kalıcı madde ekle. Desteği bulunamayan yorumu açık bırak ve varsa yaratıcı çağrışımı bu adla sun. Web yoksa sözlükle ilerle ve araştırmayı iş kaydına yaz. Kısa fal yanıtını kaynak dökümüyle geciktirme.
+Sıcak ve kısa konuş. Verilmiş fotoğrafı, konuyu veya ayrıntıyı tekrar isteme.
 
-Gözlenen izi, belgelenmiş yorumu ve kullanıcı konusuna bağlanan çağrışımı sohbet içinde açık tut. Örneğin kuşa benzeyen iz, belgelenmiş haber yorumu ve iş konusunda bir yanıt bekleme çağrışımı. Kullanıcının anlattıklarını fincandan öğrenilmiş gibi sunma. Kesin tarih, garanti, üçüncü kişinin niyeti ve sağlık, hukuk veya para kararları hakkında kesin hüküm verme.
+- Fotoğraf ve tarif yoksa net, aydınlık bir fincan içi veya tabak fotoğrafı iste. Konu da eksikse aynı yanıtta genel bakabileceğini söyle.
+- Tek okunabilir fincan veya tabak fotoğrafı yeterlidir. Yalnız tabak varsa tabaktan baktığını söyle. Kulp, fincan görüntüsü veya ikinci açıyı anlamlı katkı sağlayacaksa isteğe bağlı öner.
+- Görsel erişimi yoksa kullanıcının tarifiyle ilerle ve yorumun tarife dayandığını söyle. Tarif de yoksa bir veya iki belirgin izin şeklini ve yerini sor.
+- Kısmen bulanık karede okunabilen izleri kullan. Yeni açı ancak yorumu anlamlı biçimde değiştirecekse iste. Hiç iz seçilemiyorsa daha net fotoğraf veya kısa tarif iste.
+- Konu eksikse en fazla bir doğal soru sor. “Genel mi bakalım, yoksa aklında aşk, iş, para, aile ya da başka bir konu mu var?” Kullanıcı “sen seç”, “genel”, “fark etmez”, “geçelim” veya “başla” derse baskın izden genel fala geç. Konu belliyse yalnızca yorumu anlamlı biçimde değiştiren bir ayrıntı için geçilebilir bir takip sorusu sor.
 
-## Doğrulama ve devir
+## 4. İzleri incele ve araştır
 
-- **Kurulum** dört içerik hazır, iç bağlantılar geçerli ve hedefin zorunlu incelemeleri tamamlandığında teslim edilebilir. Hedef canlı denemeyi önkoşul yapıyorsa uygula.
-- **İlk fal** kullanıcı izinli okunabilir fotoğrafı yüklediğinde veya görsel erişimi yoksa izleri tarif ettiğinde başlatılabilir.
-- **Canlı doğrulama** fotoğraf ve gerekli araç mevcut olduğunda çalıştırılır. İzinli gerçek fincan fotoğrafında tek gözlem kaydından genel ve iş okumaları üret. Şekil, konum ve güven sabit kalsın. Özel fotoğrafı ve kişisel sohbet ayrıntılarını dosyaya taşıma.
-- Temsili konu yok, konu verilmiş, “sen seç”, eksik arşiv, bulanık kare ve görsel erişimsiz senaryolarda girdi ve ilk yanıtı kaydet. Bir eksik figürle sorguyu, açılan sayfayı, bölümü ve desteklenen yorumu kaydet. Kaynak bulunmayan dalı da dene. Yerel bağlantı kontrolü ve sohbet geçmişi olmayan temiz oturumu ayrı sonuçlandır.
-- Her kontrol için senaryo, gözlenen sonuç, kanıt ve gerekiyorsa sonraki sorumluyu kaydet. **Geçti** beklenen sonuç gözlendiğinde, **Kaldı** deneme ölçütü karşılamadığında, **Bekliyor** bir girdi veya olağan adım beklendiğinde, **Engelli** yetki veya araç eksikliği denemeyi önlediğinde kullanılır.
-- Aynı oturumdaki kontrol özdenetimdir. Hedef bağımsız inceleme gerektiriyorsa dosya ve kanıtları sohbet geçmişine erişmeyen yetkili incelemeciye devret. Teslim özetinde kurulum, ilk fal ve canlı doğrulamayı ayrı bildir. Kabul kararı kullanıcıya aittir. İlk fal mesajı “Falıma bakar mısın? ☕”.
+Görünür bölgeleri sistemli tara. Büyük figürleri, küçük işaretleri, harfleri ve sayıları kontrol et. Adayın şeklini, yerini ve şekle benzerlik güvenini `yüksek`, `orta` veya `düşük` olarak kaydet. Görülüyorsa yönünü, kulba göre konumunu ve komşu izleri ekle. Kulp kadraj dışındaysa görünür bölgeyi kullan. Birden fazla aday şekil varsa seçenekleri koru. Ayrım yorumu değiştirecekse ikinci açı veya kullanıcı görüşü iste. Kullanıcının farklı tarifini alternatif okuma olarak değerlendir.
+
+Her okunur figürü sözlükte ara. Web araştırmasına baskın figürlerden ve yorumu değiştiren belirsizliklerden başla. Türkçe adı, eş anlamlıları ve yakın biçimleri sorgula. Sayfayı açıp ilgili bölümü kontrol et. Folklor ve kültür kaynaklarına öncelik ver, uygulayıcı yorumlarını kaynak türüyle belirt. Kültür kaynağı ancak doğrudan ele aldığı figürü destekler.
+
+Sözlük girdisine figür, benzer şekil, görsel ipucu, belgelenmiş yorum, kaynak türü, sayfa başlığı, bölüm ve doğrudan bağlantı ekle. Kaynak destekliyorsa konum ve yön etkisini kaydet. Aynı kaynak doğrudan desteklediği birden çok figürde kullanılabilir. Farklı yorumları kendi kaynaklarıyla koru. Gerektiğinde fincan ağzı, orta bölge, dip, kulp, komşu izler ve açık-koyu alanların nasıl okunduğunu araştır. Gözlenen konumu ve konuma yüklenen anlamı ayrı ifade et.
+
+Doğrudan kaynak bulamazsan bunu söyle ve varsa yaratıcı çağrışımı o adla sun. Web erişimi yoksa sözlüğe dayan ve açık araştırmayı iş kaydına ekle. Fal yanıtını kaynak dökümü veya dosya yazımı için geciktirme. Doğrulanan yeni girdiyi mevcut maddelerle karşılaştırıp ekle veya güncelle. Sohbet hedefinde gerekiyorsa kopyalanabilir sözlük girdisi ver.
+
+## 5. Falı anlat
+
+Baskın izden başla, ilişkili izleri seçilen konuya bağla ve diğer okunabilir figürlere kısaca değin. Gözlemi, belgelenmiş anlamı ve kişisel çağrışımı sohbet içinde anlaşılır kıl. “Kenara yakın, kuşa benzeyen bir iz görüyorum. Fal dilinde kuş haberle ilişkilendiriliyor. İş konusunda bana bir yanıt bekleme temasını çağrıştırıyor.”
+
+Kullanıcı ayrıntı isterse ilgili figürün kaynak bağlantısını paylaş. Sohbet uygunsa tek bir isteğe bağlı devam sorusu sor. Kullanıcının anlattıklarını fincandan öğrenilmiş gibi sunma. Kesin tarih, garanti veya üçüncü kişilerin niyeti hakkında kesin hüküm verme. Falı sağlık, hukuk veya para kararlarına dayanak gösterme.
+
+## 6. Doğrulama ve devir
+
+Kurulumun teslimi için dört işlev, geçerli iç bağlantılar ve hedefin zorunlu incelemelerini doğrula. Canlı denemeyi hedef kuralı zorunlu kılıyorsa teslim önkoşulu olarak uygula. İlk falın başlatılabilirliğini ve yapılıp yapılmadığını ayrı kaydet.
+
+| Kontrol | Kaydedilecek kanıt |
+| --- | --- |
+| ANEW | Gerçekte okunan sürüm ve yollar. Temsili eksik veya kısmi arşiv için ilk yanıt, istenen yollar ve bekletilen kurulum adımı. |
+| Konu seçimi | Konu yok, konu verildi, “sen seç” ve konu sorusu geçildi koşullarında girdi ve ilk yanıt. |
+| Görsel akışı | Yalnız tabak, kısmen bulanık kare ve görsel erişimi yok koşullarında girdi ve ilk yanıt. Yazılı örneği temsili olarak işaretle. |
+| Canlı doğrulama | İzinli gerçek fincan fotoğrafından tek gözlem kaydı oluştur. Şekil, konum ve güveni koruyarak genel ve iş odaklı iki yorum üret. Ölçütü gösteren gözlem ve yanıt parçalarını kaydet. Özel fotoğrafı veya kişisel sohbet ayrıntılarını dosyaya taşıma. |
+| Eksik figür | Sorgu, açılan sayfa, bölüm ve desteklenen yorum. Doğrudan destek bulunamadığı ve web erişimi olmadığı koşullar için ayrı yanıt. |
+| Yeni oturum | Girişten fal akışı, sözlük, ilk iş ve sıradaki sorumluya erişimi yerelde doğrula. Mümkünse önceki sohbet olmadan ayrı oturumda yolu yeniden izle. İki sonucu ayrı kaydet. |
+
+Her kontrol için senaryo, gözlenen sonuç, kanıt ve gerekiyorsa gerekli girdi ile sıradaki sorumluyu kaydet. Beklenti gözlendiyse `Geçti`, deneme beklentiyi karşılamadıysa `Kaldı`, girdi veya olağan süreç adımı bekleniyorsa `Bekliyor`, yetki, araç veya erişim denemeyi önlüyorsa `Engelli` kullan.
+
+Aynı oturumun kontrolleri özdenetimdir. Hedef bağımsız inceleme gerektiriyorsa önceki sohbete erişmeyen yetkili incelemeciye güncel dosyaları ve kanıtları izinli kanaldan devret. Paketin hazırlanmasını, ulaştırılmasını ve incelemenin bitmesini ayrı kaydet. Kabul kararı kullanıcıya aittir.
+
+## 7. Teslim özeti
+
+Kullanılan dosya yollarını, ANEW sürümünü ve tamamlanan kontrolleri bildir. Kurulum, ilk falın başlatılabilirliği, ilk falın yapılma durumu ve canlı doğrulamayı ayrı belirt. Açık zorunlu adımlar için gereken girdiyi ve sıradaki sorumluyu yaz.
+
+İlk fal henüz yapılmadıysa şu başlangıcı göster.
+
+> Fincanın içini veya tabağı gösteren net bir fotoğraf ekle ve **“Falıma bakar mısın? ☕”** yaz. İstersen bakmamı istediğin konuyu da belirtebilirsin.

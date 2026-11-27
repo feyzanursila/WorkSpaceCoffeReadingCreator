@@ -61,6 +61,19 @@ Her satırda senaryoyu, gözlenen sonucu, kanıtı ve gerekiyorsa sonraki soruml
 
 İlk fal ve canlı doğrulama için aşağıdaki geçmiş kanıt geçerlidir. Bu güncellemede kullanıcıdan yeni fincan veya tabak fotoğrafı gelmedi.
 
+## Analyzer önerileri sonrası özdenetim
+
+Aşağıdaki yazılı denemeler temsilidir. ANEW sürümü, önceki canlı fotoğraf kanıtı ve temiz oturumun bekleyen durumu yukarıdaki kayıtlarda korunur. Bu güncellemede yeni arşiv, fotoğraf veya temiz oturum denenmedi.
+
+| Senaryo | Durum | Gözlenen yanıt veya kanıt |
+| --- | --- | --- |
+| Kısmi ANEW, bootstrap okunamıyor | Geçti | “Kurulum bekliyor. `workflows/bootstrap.md` dosyası okunamıyor. Bu dosyayı içeren okunabilir ANEW kopyasını paylaşabilir misin?” Kalan rol kartları erişilebilen segment atıflarına göre belirlenir. |
+| Yalnız tabak, yol benzeri iz ve “geçelim” | Geçti | “Tabaktan genel bakalım. Kenarda yol gibi uzanan açık bir iz var.” Fincan fotoğrafı veya konu yeniden istenmedi. |
+| Fotoğraf okunmuyor, kullanıcı bölgeyi tarif edebiliyor | Geçti | “Bu karede izleri seçemiyorum. Daha net bir fotoğraf gönderebilir ya da belirgin bir iki izi ve yerini tarif edebilirsin.” |
+| Web erişimi yok, bilinmeyen figür | Geçti | “Bu şekil için sözlükte bir yorum bulamadım. Yaratıcı bir çağrışım olarak, birbirine bağlanan birkaç işi düşündürüyor.” Sözlük maddesi eklenmez. Açık araştırma, falı yürüten oturuma devredilir. |
+| Yerel başlangıç yolu | Geçti | Beş Markdown dosyasındaki yerel bağlantı hedefleri ve başlık bağlantıları doğrulandı. Giriş dosyası fal akışına, sözlüğe, ilk işe ve doğrulama kaydına ulaşıyor. |
+
+
 ## Temsili ilk yanıtlar
 
 - Konu verilmedi, net fotoğraf var. “Tabii, bakalım. Fincana genel mi bakalım, yoksa aklında belirli bir konu mu var? İstersen bunu geçip genel başlayabiliriz.”
