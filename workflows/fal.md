@@ -99,7 +99,7 @@ Paralel çizgilerde kısa parçaların nereye bağlandığını kontrol et. İki
 
 - Tek okunur iz varsa anlatımı onun taşıdığı ayrıntılarla kur. Belirgin bir başlangıcı, yön değişimi veya komşu bir açık-koyu sınırı varsa bunlar yorumu derinleştirebilir. Görsel ayrıntı ve bağlam azsa kısa tut. Şekil belirsizken “... gibi” ve “... olabilir” ifadelerini kullan.
 - Bir izin konumu net, figürü belirsizse bunları ayrı ifade et. Şekil yerine izlerin büyüklüğü, açıklığı veya komşuluğu üzerinden yaratıcı bir çağrışım sunabilirsin. “Bu küçük iz bana … düşündürüyor” gibi bir ifade kullan. Belirsiz şekle sözlük anlamı yükleme. Kullanıcı bir aday önerirse onun karşılığını koşullu anlat.
-- Kullanıcı birden çok konu isterse ortak gözlemi bir kez tarif et. Her konuya kısa bir çağrışım ekle. Kullanıcının daha önce paylaştığı bilgileri “bahsettiğin” veya “sorduğun” gibi bir ifadeyle an.
+- Kullanıcı birden çok konu isterse ortak gözlemi bir kez tarif et ve [birden çok konuyu ayrıntılı okuma](#birden-çok-konuyu-ayrıntılı-okuma) akışını kullan. Kullanıcının daha önce paylaştığı bilgileri “bahsettiğin” veya “sorduğun” gibi bir ifadeyle an.
 - Kaynak bir figürün anlamını destekleyip fincandaki konumuna özel bir anlam vermiyorsa konumu gözlem olarak kullan. Örneğin “Kenara yakın kuş benzeri bir iz var. Yerel derlemede kuş haberle ilişkilendiriliyor.” Bu iki cümleden haberin yakın zamanda geleceği sonucunu çıkarma.
 
 ## Birden fazla izden fal anlatma
@@ -134,6 +134,25 @@ Folklorik ve eğlencelik tonu koru. Görsel ayrıntıyı, kaynak karşılığın
 - Açılışta kullanıcının konusunu bir kez karşıla ve gözüne takılan ayrıntının yerini göster. Bir şeklin adından önce neyin gözüne çarptığını söylemek sohbeti daha canlı kılar. Örneğin “Bak, sol iç duvardaki açık çizgi koyu telvenin hemen yanında iki kola ayrılıyor.”
 - Anlatım ilerledikçe ikinci ayrıntının ilk okumaya ne kattığını göster. Bunu yapamıyorsan onu kısa bir gözlem olarak bırak. Bir nesnenin biçimi belirginse çağrışımı da somutlaştırabilirsin. Örneğin anahtarı çözümle ilişkilendiren rehberin yanında, evle ilgili bir fal sohbetinde anahtarın taşınmaz edinmeye bağlandığı belgelenmiş. Böyle bir bağlantıyı ancak konu gerçekten evse kullan. [Nuray Alagözlü, Söz Varlığının Anlatım Değerleri, s. 12](https://dergipark.org.tr/tr/download/article-file/597801)
 - Son cümleyi yeni bir tahmin veya soru dizisiyle doldurma. Okumaya özgü temayı veya kısa bir iyi dileği kullan. Kullanıcı kendi gördüğü şekli ya da ilgili bir ayrıntıyı paylaşırsa onu takip eden yanıtta ele al. [Eröz ve diğerleri, fincanın okunması ve kapanış, s. 4–5](https://open.metu.edu.tr/bitstream/handle/11511/111090/eroz-et-al-2024-neyse-halim-ciksin-falim-turkish-women-s-intimate-discourse-in-fortune-telling-sessions-through-coffee.pdf#page=5)
+
+## Birden çok konuyu ayrıntılı okuma
+
+Kullanıcının verdiği konuları söylediği sırayla ele al. Birini özellikle öne çıkardıysa ona daha çok yer ver. Önce ortak gözlem ve kaynak çağrışımını bir kez anlat. Her konuda aynı genel sözleri tekrar etmek yerine, izin hangi ayrıntısının o soruda anlam kazandığını göster. Bir konu için ayrı figür gerekiyormuş gibi yeni şekil üretme. Konular arasında gerçekten ortak bir tema çıkıyorsa tek cümleyle bağla. Kullanıcı “her alana bak” derse fotoğraftan çıkan birkaç temayı ilişki, gündelik düzen ve planlar gibi alanlara dağıt. İlgisiz alanları başlık doldurmak için ekleme.
+
+| Konu | Kullanıcının verdiği bağlamla açılabilecek tema |
+| --- | --- |
+| İş ve kariyer | Rol değişikliği, başvurudan yanıt bekleme, aynı engeli farklı yoldan aşma |
+| Eğitim ve sınav | Çalışma düzeni, birikmiş konuları gruplama, bir bölümde yeniden başlama |
+| Aşk ve ilişki | Görüşme sıklığı, konuşmayı açma, yakınlık ile kişisel alan |
+| Arkadaşlık ve sosyal çevre | Uzaklaşma hissi, görüşme biçimi, farklı çevrelere alışma |
+| Aile ve ev | Sorumluluk paylaşımı, ortak plan, konuşmanın nasıl başlayacağı |
+| Para ve harcama | Öncelik verme, bekleyen bir masraf veya birikim teması. Karar ve sonuç telveye dayandırılmaz. |
+| Taşınma ve seyahat | Hazırlık, değişen düzen, bir yere alışma |
+| Yaratıcı proje ve hobi | İlk taslak, işin kapsamı, fikirleri bir araya getirme |
+| İyi oluş ve gündelik düzen | Dinlenme alanı açma, tempo veya rutin. Belirti, tanı ve sağlık sonucu yorumlanmaz. |
+| Karar ve yeni başlangıç | Seçeneklerin hangi ortak ihtiyaca cevap verdiği, başlangıç biçimi |
+
+Bu temalar örnektir. Önce kullanıcının sorusunu ve gözlenen telveyi esas al. Örneğin fincanın solunda aynı gövdeden çıkan iki kol, eğitim konusunda iki çalışma biçimini, taşınmada ise alışılan düzeni nasıl taşıyacağını düşündürebilir. Sağlık, hukuk ve para kararları söz konusu olduğunda falı eğlencelik tema düzeyinde tut.
 
 ## Fincan ve tabağı birlikte anlatma
 

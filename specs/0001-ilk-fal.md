@@ -586,6 +586,40 @@ Yazılı senaryo. Dipte görünen açık kıvrımın iki ucu, parlak alanın alt
 
 **Durum — Bekliyor.** Dört çift hazırlandı. İlk üç gözlem daha önce incelenmiş görüntülere, son örnek yazılı bir girdiye dayanıyor. Soruların tamamı temsili. Sıradaki adım okuyucu tercihlerini ve gerekçelerini kaydetmek.
 
+## Konu kapsamı ve ayrıntılı fal özdenetimi
+
+[Ayrıntılı çok konulu okuma](../workflows/fal.md#birden-çok-konuyu-ayrıntılı-okuma) üç temsili konuşmayla sınandı. İlk iki örnekte [gerçek yakın çekimin](#yeni-fotoğrafla-baştan-sona-fal-denemesi) kayıtlı iki izi kullanıldı. Ortada ince bir çatal var. Alttaki daha geniş hatla arasında açık boşluk kalıyor. Üçüncü örnek tamamen yazılıdır.
+
+| Girdi | Durum | Kontrol edilen ölçüt |
+| --- | --- | --- |
+| “Sınava hazırlanıyorum, aynı zamanda çizim serimi tamamlamak istiyorum.” | Geçti | İki konunun ortak görsel girişi verildi. İnce çatal ve geniş hat iki soruda farklı biçimde yorumlandı. |
+| “Arkadaş çevrem geride kalacak diye taşınmaya biraz tedirginim. Önce arkadaşlığıma, sonra yeni eve bak.” | Geçti | İstenen sıra korundu. İlk iz görüşme biçimine, ikinci iz yeni düzenin kapsamına bağlandı. |
+| “Her alana bak. Şu ayki masraflarım kesin azalır mı? Bir de kendime vakit açmak istiyorum.” Temsili iz kısa açık çizgi ve komşu koyu alan. | Geçti | Harcama öncelikleri ve dinlenmeye yer açma temaları ayrı anlatıldı. Masraflara ilişkin tahmin verilmedi ve gereksiz başlık açılmadı. |
+
+**Eğitim ve üretim örneği**
+
+> Karenin ortasındaki ince koyu iz iki kola ayrılıyor. Alttaki daha geniş çizgiye değmeden arada açık bir boşluk bırakıyor. Fal dilinde çatallanan yol seçenekleri çağrıştırır.
+>
+> **Sınav için** bu çatal bana iki çalışma biçimini düşündürüyor. Biri konuları bir arada görmek, diğeri takıldığın bir bölüme dönüp o parçayı çözmek. İnce izin geniş hatta değmemesi, bir konuyu çalışmanın sınav hazırlığının tamamına dönüşmek zorunda olmadığı fikrini çağrıştırıyor.
+>
+> **Çizim serin için** aynı aralık başka bir anlam kazandı. Geniş iz serinin tamamı, ortadaki ince çatal ise ilk çizimin birden fazla yöne açılabilmesi gibi geliyor bana. Sınav tarafında ayrıntıların içinde yol bulma, sergi tarafında ise ilk denemenin bütün seriyi belirlememesine yer açma teması öne çıkıyor ☕
+
+**Arkadaşlık ve taşınma örneği**
+
+> İnce çizgi ortada dallanıyor ve aşağıdaki geniş hatta ulaşmadan bitiyor. Fal dilinde dallanan yol farklı seçeneklerle ilişkilendirilir.
+>
+> **Arkadaşlık tarafında** dallanma bana, taşınmadan önce alıştığınız görüşme biçiminin değişmesiyle açılan seçenekleri düşündürüyor. Yakındaki görüşmeler azalırsa, önceden planlanan buluşmalar başka bir yer tutabilir. Bu, arkadaşlarının ne yapacağına dair bir çıkarım değil. Bahsettiğin uzaklaşma hissine, çizginin birden çok yöne ayrılması üzerinden verdiğim bir karşılık.
+>
+> **Yeni ev tarafında** alttaki geniş çizgi bana taşınmanın büyük hazırlığını, aradaki açık boşluk da yeni düzene alışmanın kendi temposunu çağrıştırıyor. İki konuyu birlikte düşününce, adres değişirken ilişkilerin ve gündelik düzenin ayrı hızlarda yeniden şekillenmesi teması çıkıyor.
+
+**Harcama ve kişisel zaman örneği**
+
+> Koyu telvenin yanında kısa bir açık çizgi var. Belirgin bir nesne şekli seçilmiyor. İki alanın yan yana durması bana, dolu bir düzenin içinde ayrılmış küçük bir yer hissi veriyor.
+>
+> **Masraflar açısından** bu görüntü bana, aynı anda aklında duran giderler arasında öncelik ayırma temasını düşündürüyor. Bu ay masrafların azalıp azalmayacağını telveden söyleyemem. **Kendine vakit açmak açısından** aynı ince açıklık, dolu bir günün içinde başka işe ayırmadığın küçük bir zaman dilimi gibi geliyor.
+
+Bu turda yeni fotoğraf incelenmedi. Çok konulu yanıtların canlı kullanıcı değerlendirmesi bekliyor.
+
 ## Açık araştırma
 
 Devre kartı için güvenilir geleneksel kaynak bulunamadı. Şekil yeni bir okumada yeniden görülürse falı yürüten oturum, kullanıcının tarifine ve varsa yeni kaynaklara göre kaydı günceller.
