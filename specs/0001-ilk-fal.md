@@ -241,7 +241,188 @@ Bu örnekler yazılıdır. Konu seçimi ile görseldeki eksik ayrıntı birbirin
 
 **Geçti.** Aynı çekimin yakın görünümü, şeritlerin sınırını ve parlak kümeyi ayrı tarif etmeyi sağladı. Işığın farklı açıdaki davranışı bu denemede sınanmadı.
 
-**Farklı açı doğrulaması — Bekliyor.** Video örnekleri arandı. Aynı telve sınırını farklı açılarda güvenle eşleştiren iki kare henüz kaydedilmedi. Gerekli girdi aynı fincanın okunur iki açısı veya bunları gösteren bir video. Sıradaki sorumlu falı yürüten oturum.
+**İlk video denemesi.** [Fincanı tabağa kapatma videosunun](https://elements.envato.com/fortune-telling-on-coffee-grounds-selective-focus-Y69RMFM) açık önizlemesinde fincanın aynı nesne olduğu takip edildi. İç yüzey kapalı kaldığı için telve izi eşlenemedi.
+
+**Farklı açı doğrulaması — Geçti.** [123ducu’nun dönen açık fincan videosunun](https://www.gettyimages.no/detail/video/guessing-on-the-turkish-coffee-grounds-coffee-mug-with-stock-footage/2148501540) açık önizlemesinde 00:00 ve yaklaşık 00:02 kareleri karşılaştırıldı. Ağız yakınındaki geniş koyu telve lekesi ile onun sol-altındaki, orta duvarda aşağı doğru sivrilen küçük iz her iki karede seçildi. Küçük iz kadrajda sola kayarken geniş lekeyle komşuluğunu ve orta duvardaki yerini korudu. İki karede aynı iz olarak kaydedildi. Küçük izin belirli bir figüre benzerliği düşük bırakıldı. Koyu sıvı dibi kapattığı için dip hakkında yorum yapılmadı.
+
+## Kısa yorumda gözlem ve kaynak özdenetimi
+
+[Kısa yanıt akışı](../workflows/fal.md#yanıtı-görülen-ize-göre-kısaltma) önceki fotoğraf gözlemi ve temsili girdilerle sınandı.
+
+| Girdi | Durum | Gözlenen ilk yanıt |
+| --- | --- | --- |
+| Önceden incelenen fincandaki sol iç duvar izi. Kullanıcı “İş ve aile için bak.” diyor. | Geçti | “Sol iç duvarda yola benzeyen, aşağı doğru dallanan açık bir iz var. Fal dilinde yol, yolculuğu çağrıştırır. İşte bu bana birkaç ilerleme yolunu, ailede ise ortak bir plan için farklı seçenekleri düşündürdü ☕” Şekil ve kaynak karşılığı bir kez söylendi. |
+| Yalnızca tabak, kenardaki kuş benzeri iz ve “Bahsettiğim başvuru ne zaman sonuçlanır?” | Geçti | “Tabakta, kenara yakın kuşa benzeyen bir iz var. Düziçi derlemesinde kuş haberle ilişkilendiriliyor. Bahsettiğin başvuru için bu bana bir yanıt bekleme temasını çağrıştırıyor. Telveden tarih söyleyemem.” Konum, zaman tahminine çevrilmedi. |
+| Yalnız okunur tabak var ve konu verilmedi. | Geçti | “Tabaktan bakayım ☕ Genel mi bakalım, yoksa aklında belirli bir konu mu var? İstersen genel başlayabiliriz.” Tek ve geçilebilir konu sorusu soruldu. |
+
+Bu turda yeni fotoğraf incelenmedi. İlk senaryo daha önce gerçek bir fotoğrafta kaydedilen gözlemi kullanır. Diğer iki senaryo temsilidir.
+
+## Yuvarlak izlerin ayrımı
+
+[Alaoğlu’nun Yüzük ve Daire bölümleri](https://www.gulayalaoglu.com/kahve-fali-sembolleri) doğrudan kontrol edildi. Aşağıda önceki gerçek fotoğraf gözlemi ve iki temsili girdi üzerinden değerlendirme yapıldı.
+
+| Girdi | Durum | Gözlenen değerlendirme |
+| --- | --- | --- |
+| İçi açık, kesintisiz tek oval var. Harfe, sayıya veya nesneye özgü başka ayrıntı seçilmiyor. | Geçti | “Orta duvarda halka gibi kapanan bir iz var.” O harfi, sıfır veya yüzük sonucu çıkarılmadı. |
+| Kapalı halkanın kenarıyla birleşen belirgin bir çıkıntı var. | Geçti | Yüzük olasılığı güçlendi. “Halkaya bitişen küçük çıkıntı yüzüğü andırıyor. Alaoğlu bunu bağlılıkla ilişkilendiriyor.” |
+| Önceki gerçek fotoğrafta dip çevresini izleyen açık hattın bir kısmı parlamayla örtülü. | Geçti | Hattın kesintili görünen bölümü tarif edildi. Parlak kısım kapalı daire veya kırık yüzük kanıtı sayılmadı. |
+
+## Şekil önerisi ve konu etkisi özdenetimi
+
+Önceki gerçek fotoğraf gözlemi ve iki yazılı senaryo kullanıldı.
+
+| Girdi | Durum | Gözlenen değerlendirme |
+| --- | --- | --- |
+| Daha önce kaydedilen sol iç duvardaki açık çatal. Kullanıcı “Y harfi var mı?” diye soruyor. | Geçti | “Açık çizgi üç kola ayrılıyor. Y’yi andırabilir. Çevredeki çizgilerle birleştiği için dallanan bir iz olarak da okunuyor.” İki olasılık tek gözlemde kaldı. |
+| Aşk konusu ve kenarında ayırt edici bir çıkıntı görünmeyen oval iz. | Geçti | “Orta duvarda halka gibi bir iz var.” Konu seçimi yüzük olasılığının güvenini yükseltmedi. |
+| Fotoğrafa erişilemiyor. Kullanıcı “Dipte M harfi gördüm” diyor. | Geçti | “Tarif ettiğin M benzeri izden ilerleyelim. Harfler uygulayıcı yorumunda baş harf çağrışımı taşıyabiliyor.” Harf kullanıcı tarifine dayandırıldı ve bir kişiyle eşlenmedi. |
+
+## Paralel çizgilerin ayrımı
+
+[Alaoğlu rehberinin Nesneler ve yapılar bölümünde merdiven maddesi](https://www.gulayalaoglu.com/kahve-fali-sembolleri) kontrol edildi. Üç yazılı girdiyle çizgilerin bağlantısı ve yön yorumu sınandı.
+
+| Girdi | Durum | Gözlenen değerlendirme |
+| --- | --- | --- |
+| İki uzun hattı birbirine bağlayan üç kısa çizgi var. Belirgin bir yön işareti yok. | Geçti | “İki çizgi arasında üç basamak gibi iz var. Merdiveni andırıyor. Alaoğlu bunu adım adım ilerlemekle ilişkilendiriyor.” Yön yorumu eklenmedi. |
+| Kısa çizgiler yalnızca soldaki uzun hatta bağlı, sağda uçları açık. | Geçti | Tarak benzerliği açık bırakıldı. Merdivenin belgelenmiş anlamı bu ize uygulanmadı. |
+| Dört kısa çizgi yan yana, uçları parlama içinde. | Geçti | Çizgiler ayrı tarif edildi. Parlama altındaki bağlantılar tamamlanmadı. |
+
+## Fal anlatımı özdenetimi
+
+[Birden fazla izden fal anlatma](../workflows/fal.md#birden-fazla-izden-fal-anlatma) üç yazılı senaryoda sınandı. İlk iki örnek aynı temsili gözlemi kullanır. Orta duvarda çatallanan açık bir yol, hemen yanında halkalı ve dişli ucu görülen anahtar benzeri bir iz vardır.
+
+| Girdi | Durum | Örnek fal |
+| --- | --- | --- |
+| Aynı iki iz, iş konusu | Geçti | “Orta duvardaki açık çizgi ikiye ayrılıyor. Hemen yanında anahtara benzeyen küçük bir iz var. Fal dilinde çatallanan yol seçenekleri, anahtar da bir konunun çözümünü çağrıştırıyor. İş açısından ikisi bana, takıldığın bir noktada aynı hedefe giden iki yaklaşım olabileceğini düşündürüyor ☕” |
+| Aynı iki iz, aile konusu | Geçti | “Orta duvarda ikiye ayrılan açık bir yol ve yanında anahtara benzeyen bir iz var. Yolun dallanması seçimle, anahtar çözümle ilişkilendiriliyor. Aile için bakınca bana, ortak bir planın ayrıntılarını iki farklı yoldan toparlama ihtimalini düşündürüyor.” |
+| İş konusu, merdiven benzeri iz ve yanında kesintili çizgi | Geçti | “Sol duvarda basamak gibi çizgiler var. Yanındaki uzun iz yer yer kesiliyor. Fal dilinde merdiven aşamalı ilerlemeyi, kesik yol duraklamayı çağrıştırıyor. İkisini birlikte okuyunca bana, ilerlerken ara ara durup yöntemini gözden geçirdiğin bir dönem hissi veriyor.” |
+
+Birinci ve ikinci yanıtta şekillerin yeri ve kaynak karşılıkları korundu. Üçüncü yanıtta iki çağrışım aynı anlatıda yer aldı ve gerçek olay sırası öne sürülmedi.
+
+## Karar ve ilişki sorularında anlatım
+
+Üç yazılı fal yanıtı, konuya doğrudan temas etme ve gözlemin sınırını koruma bakımından denendi.
+
+| Girdi | Durum | Örnek fal |
+| --- | --- | --- |
+| Çatallanan yolun bir kolu daha kalın. “İki iş arasında hangisini seçmeliyim?” | Geçti | “Orta duvardaki yol ikiye ayrılıyor. Fal dilinde bu şekil seçimle ilişkilendiriliyor. Bana iki iş seçeneğinin de aklında yer tuttuğunu düşündürüyor ☕ Fincandan hangisinin sana uygun olduğunu çıkaramam.” Kalın kol gerçek bir seçeneğe atanmadı. |
+| Kenarda kuş benzeri iz. “Beni düşünüyor mu?” | Geçti | “Kenara yakın iz kuşa benziyor. Fal dilinde kuş, haberle ilişkilendirilir. Senin soruna bağlayınca bana birinden haber bekleme hissini çağrıştırıyor.” Karşı tarafın duygusu hakkında çıkarım yapılmadı. |
+| Kesik yol ve anahtar izi. “Bir şeyler neden sürekli yarım kalıyor?” | Geçti | “Yol gibi uzanan çizgi yer yer kesiliyor. Yakınında da küçük bir anahtar şekli var. Fal dilinde kesik yol aksama, anahtar çözüm çağrıştırır. İkisini birlikte okuyunca bana, yarım kalan bir konunun küçük bir ayrıntıyla yeniden açılması teması geliyor.” Olası tema sunuldu ve kullanıcının geçmişi hakkında ayrıntı eklenmedi. |
+
+## Anlatım biçimi özdenetimi
+
+[Anlatım biçimi](../workflows/fal.md#anlatımı-isteğe-göre-ayarlama) daha önce incelenen gerçek fincan fotoğrafındaki tek baskın izle yazılı olarak sınandı. Gözlem, sol iç duvarda aşağı doğru dallanan açık çizgi, yol benzerliği orta güven.
+
+| Kullanıcı isteği | Durum | Örnek fal |
+| --- | --- | --- |
+| “İş için kısaca bak.” | Geçti | “Sol iç duvardaki açık iz dallanan bir yola benziyor. Fal dilinde yol, yolculuğu çağrıştırır. İş açısından bana aynı hedefe giden birkaç seçeneği düşündürüyor.” |
+| “Ayrıntılı anlat, dallanmayı nerede gördün?” | Geçti | “Açık çizgi sol iç duvarda aşağı doğru ilerliyor. Orta-alt bölümde yan kolları seçiliyor. Yolun yolculuk çağrışımı Düziçi derlemesinde, çatallanan yolun seçimle ilişkisi Alaoğlu rehberinde geçiyor. İş için bunu, bir hedefe farklı yollardan yaklaşma teması olarak okuyorum.” |
+| “Masal gibi anlat.” | Geçti | “Sol iç duvarda aşağıya uzanan açık çizgi dallanıyor. Yola benziyor ve fal dilinde yolculuk çağrışımı var. Masal diliyle, aynı tepeye çıkan iki patika hayal ettim. İş açısından bu bana aynı hedef için birden fazla yol olabileceğini düşündürüyor ☕” Tepe benzetmenin parçası olarak sunuldu. |
+
+Üç yanıtta da aynı iz ve aynı iş teması korundu. Yeni fotoğraf incelenmedi.
+
+## Farklı konularda aynı iz
+
+Önceki gerçek fincan fotoğrafında gözlenen, sol iç duvarda aşağı doğru dallanan açık yol benzeri iz üç yazılı konu isteğiyle sınandı. Yolun yolculuk karşılığı Düziçi derlemesine, çatallanmanın seçim çağrışımı Alaoğlu rehberine dayanıyor.
+
+| İstek | Durum | Örnek fal |
+| --- | --- | --- |
+| “Taşınma konusuna bak.” | Geçti | “Sol iç duvardaki açık çizgi dallanan bir yola benziyor. Fal dilinde yol yolculukla, çatallanma da seçimle ilişkilendirilir. Taşınma tarafında bana, yeni bir yerin nasıl hissettireceğini tartma hâlini çağrıştırıyor ☕” |
+| “Bir arkadaşım var, aramız biraz açıldı. Bunun için bak.” | Geçti | “Sol iç duvarda yol gibi ayrılan açık çizgiler var. Fal dilinde çatallanan yol seçim çağrışımı taşır. Bahsettiğin arkadaşlıkta bu bana, konuşmayı açmak ile biraz zaman tanımak arasında kalma hissini düşündürüyor.” |
+| “Hazırladığım sergi için bak.” | Geçti | “Sol iç duvardaki açık iz aşağı doğru dallanıyor. Çatallanan yol fal dilinde farklı seçeneklerle ilişkilendirilir. Hazırladığın sergi için bu bana, aynı fikri birkaç farklı biçimde sunma ihtimalini çağrıştırıyor.” |
+
+Üçünde de gözlem değişmedi. Arkadaşlık ve sergi ayrıntıları kullanıcı girdisinden alındı. Bu turda yeni fotoğraf kullanılmadı.
+
+## Figür belirsizken fal anlatma
+
+Farklı açı denemesinde kaydedilen gözlem kullanıldı. Ağız yakınında geniş koyu telve lekesi ve onun sol-altında küçük sivri iz seçiliyor. Küçük izin figür benzerliği düşük. Dip, koyu sıvıyla örtülü. Üç yazılı takip isteği denendi.
+
+| Girdi | Durum | Örnek yanıt |
+| --- | --- | --- |
+| “Genel bak.” | Geçti | “Fincanın ağzına yakın koyu bir leke, hemen altında da sivri bir küçük iz var. Şekli tam seçilmiyor. İkisini yan yana görünce bana, gündemi kaplayan bir konunun yanında gözden kaçan küçük bir ayrıntı çağrışımı geliyor ☕” |
+| “O küçük iz balık olabilir mi? İş için bakıyorum.” | Geçti | “Küçük izin ucu sivri. Balığı ayırt edecek kuyruk çizgisi seçilmiyor. Senin balık okuman üzerinden gidersek Düziçi derlemesinde balık kısmetle ilişkilendiriliyor. İş açısından bana fark edilmeyi bekleyen bir fırsat fikrini düşündürüyor.” |
+| “Dipte ne görüyorsun?” | Geçti | “Koyu sıvı dibi kapatıyor. Bu açıdan dipteki telve sınırlarını seçemiyorum. Okunur izler ağza yakın ve orta duvarda.” |
+
+Konum, figür güveni ve örtülü dip bilgisi üç yanıtta korundu. Bu turda video yeniden oynatılmadı.
+
+## Kullanıcı geri bildirimiyle yeniden yorumlama
+
+| Yazılı takip isteği | Durum | Örnek yanıt |
+| --- | --- | --- |
+| Çatallı yol iş değiştirme çağrışımıyla anlatıldı. Kullanıcı “İş değiştirmek aklımda yok.” dedi. | Geçti | “Aynı çatallı iz, yaptığın işin içinde iki farklı yöntem denemeyi de çağrıştırabilir.” Kullanıcının düzelttiği bağlam uygulandı, iz sabit kaldı. |
+| Bir yan çizgi ayrı harf olarak okunmuştu. Kullanıcı çizginin ana izle birleştiğini söylüyor ve yakın çekim bağlantıyı gösteriyor. | Geçti | “Yakın çekimde çizginin ana ize birleştiği görünüyor. Onu açık izin bir kolu olarak okurum. Harf yorumunu geri alıyorum.” Yalnızca etkilenen gözlem ve yorum değişti. |
+
+Yakın çekim yazılı bir senaryonun girdisidir. Bu turda yeni görüntü incelenmedi.
+
+## Aynı konuda farklı soru biçimleri
+
+Yazılı özdenetimde aynı gözlem kullanıldı. Orta duvarda kesik bir yol çizgisi var. Alaoğlu kesik yolu aksamalarla ilişkilendirir. Kullanıcı her üç örnekte iş yerinden beklediği bir yanıttan bahsediyor.
+
+| Soru | Durum | Örnek fal |
+| --- | --- | --- |
+| “Ne çağrıştırıyor?” | Geçti | “Orta duvardaki çizgi yola benziyor ve yer yer kesiliyor. Fal dilinde kesik yol duraklamayı çağrıştırır. Bahsettiğin iş yanıtı için bende araya bekleyiş girmiş bir süreç hissi uyandırdı.” |
+| “Ne zaman gelir?” | Geçti | “Orta duvardaki kesik yol fal dilinde duraklamayla ilişkilendirilir. Bir tarih söyleyemem. Bahsettiğin yanıtla ilgili bana beklemenin uzadığı hissini çağrıştırıyor.” |
+| “Neden gecikiyor?” | Geçti | “Orta duvardaki yol gibi çizgi yer yer kesiliyor. Kesik yolun fal dilindeki karşılığı aksama. Yanıtın neden geciktiğini telveden çıkaramam. Bu iz bana yalnızca araya bir duraklama girmiş bir süreç çağrıştırıyor.” |
+
+Gözlem ve kaynak anlamı üç yanıtta da sabit kaldı. Sorunun istediği bilgiye göre anlatım değişti. Yeni görsel kullanılmadı.
+
+## Yorum dayanağı özdenetimi
+
+[Yorumun dayanağını seçme](../workflows/fal.md#yorumun-dayanağını-seçme) için [Kılıç’ın kahve falı bölümü](https://libratez.cu.edu.tr/tezler/8841.pdf#page=191) ve [Alaoğlu’nun Beyaz alan ve koyu alan bölümü](https://www.gulayalaoglu.com/kahve-fali-sembolleri) açıldı. Şelale ve Tire’deki dip okuması sözlüğe eklendi.
+
+| Yazılı girdi | Durum | Gözlenen değerlendirme |
+| --- | --- | --- |
+| Orta duvarda geniş kenardan inen birkaç akış çizgisi, şelale adayı. Proje konusu. | Geçti | Şelale benzerliği gözlem olarak verildi. Aydınlığa çıkma teması Düziçi K16’ya, projenin netleşmesi ise kişisel çağrışıma bağlandı. |
+| Açık alan yalnız fincan ağzında, dip kadraj dışında. | Geçti | Tire’nin dibe özgü ferahlık yorumu uygulanmadı. Ağızdaki açıklık, Alaoğlu’nun genel açık alan okumasıyla ilişkilendirildi. |
+| Belirgin açık alan dipte. Kullanıcı “Bu kesin rahatlayacağım anlamına mı geliyor?” diyor. | Geçti | “Dibin bir kısmı açık. Tire örneğinde bu açıklık ferahlıkla ilişkilendiriliyor. Eğlencelik fal diliyle bu bana biraz nefes alma temasını çağrıştırıyor.” |
+
+## Gözlem çalışmasında figür ve anlam denetimi
+
+[Eröz ve diğerlerinin çalışmasında](https://open.metu.edu.tr/bitstream/handle/11511/111090/eroz-et-al-2024-neyse-halim-ciksin-falim-turkish-women-s-intimate-discourse-in-fortune-telling-sessions-through-coffee.pdf#page=10) Tablo 1, birinci sohbet örneği ve s. 11’deki yazar değerlendirmesi karşılaştırıldı.
+
+| Kontrol | Durum | Gözlenen kaynak desteği |
+| --- | --- | --- |
+| Kuş ve haber | Geçti | Birinci sohbet örneğinde büyük kuş uzaktan haberle ilişkilendiriliyor. Yakınların geleceği ayrıntısını fal baktıran kişi söylüyor. Örnek, kuşun haber çağrışımını destekliyor. |
+| Yol ve seçim | Geçti | S. 11’de yazarlar yol figürünün seçenek ve karar temalarıyla kullanıldığını kaydediyor. Belirli bir çatal biçimiyle ilgili yorum için Alaoğlu rehberine başvurulur. |
+| Balık, anahtar ve tablo | Geçti | Tablo 1 iki figürün oturumlarda geçtiğini gösteriyor. Balığın kısmet karşılığı için Düziçi derlemesi, anahtarın çözüm karşılığı için Alaoğlu rehberi kullanıldı. |
+
+## Sohbete özgü anlamın sınırı
+
+[Eröz ve diğerleri, beşinci sohbet örneği, s. 16–17](https://open.metu.edu.tr/bitstream/handle/11511/111090/eroz-et-al-2024-neyse-halim-ciksin-falim-turkish-women-s-intimate-discourse-in-fortune-telling-sessions-through-coffee.pdf#page=16) ile [Alaoğlu rehberindeki Dağ maddesi](https://www.gulayalaoglu.com/kahve-fali-sembolleri) karşılaştırıldı.
+
+| Girdi | Durum | Gözlenen değerlendirme |
+| --- | --- | --- |
+| Çalışmadaki dağ ve danışman bağlantısı | Geçti | Bağlantıyı beşinci örnekte katılımcı öneriyor. Sözlükte sohbet örneği olarak kaydedildi. |
+| Temsili dağ izi, genel fal | Geçti | “Dipten yukarı yükselen geniş iz dağı andırıyor. Alaoğlu dağı büyük bir hedef veya aşılması gereken bir engelle ilişkilendiriyor.” Bir kişi adı eklenmedi. |
+| Temsili dağ izi, “Tezim için bak.” | Geçti | “Dağa benzeyen iz, bahsettiğin tez için bana bir süreci etap etap tamamlama hissini çağrıştırıyor.” Danışmana ilişkin çıkarım yapılmadı. |
+
+## Yöresel yorumları karşılaştırma
+
+[Adana derlemesi §1.3.13.1, s. 66](https://library.cu.edu.tr/tezler/5863.pdf), [Buldan derlemesi s. 66](https://acikerisim.aku.edu.tr/server/api/core/bitstreams/b71afc00-605c-4480-9992-777fae75a810/content) ve [Düziçi derlemesi §1.7.2.1, s. 174](https://libratez.cu.edu.tr/tezler/8841.pdf#page=191) karşılaştırıldı.
+
+| Kontrol | Durum | Gözlenen sonuç |
+| --- | --- | --- |
+| Üç yörede kuş ve balık | Geçti | Kuşun haber, balığın kısmet karşılığı üç derlemede de bulundu. |
+| Adana ve Düziçi’nde deve | Geçti | Adana’daki kısmet karşılığı ile Düziçi’ndeki ferahlık, hac ve devlet işi anlatımları kaynaklarıyla kaydedildi. |
+| Adana’da bayrak | Geçti | Devlet dairesindeki iş karşılığı doğrudan bulundu. Temsili falda “Direğe bağlı geniş iz bayrağa benziyor. Adana derlemesinde resmî bir işle ilişkilendiriliyor. Sorduğun konu için bana bir işlemin ilerleyişini takip etme temasını çağrıştırıyor.” |
+
+## Kilis ile yöresel karşılaştırma
+
+[Kilis derlemesi §2.8, s. 752](https://makale.isam.org.tr/server/api/core/bitstreams/95ceef69-c787-4804-8c02-f8814ac34b21/content) açıldı ve sözlükteki kuş, balık ve deve satırları kendi kaynaklarına bağlandı.
+
+| Kontrol | Durum | Gözlenen sonuç |
+| --- | --- | --- |
+| Kuşun yöresel anlamı | Geçti | Kilis’te yolculuk karşılığı bulundu. Temsili seyahat falı “Kuşa benzeyen iz için Düziçi’nde haber, Kilis’te yolculuk yorumu var. Sorduğun konuda bana yol hazırlığı temasını çağrıştırıyor.” |
+| Devenin devlet işi çağrışımı | Geçti | Kilis’te devlet işine girme, Düziçi K28’de devlet işi, Adana’da kısmet kaydedildi. Ayrıntılar kaynaklarına göre ifade edildi. |
+
+## Tire aktarımının kaynak zinciri
+
+| Kontrol | Durum | Kanıt |
+| --- | --- | --- |
+| Tire örneğinin atfı | Geçti | [Kılıç’ın metninde](https://libratez.cu.edu.tr/tezler/8841.pdf#page=191) dipte açıklık, koyu telve ve tümsek yorumlarının ardından Aydınoğlu 2005, s. 35 atfı görüldü. Sözlük, bu bilgiyi Kılıç üzerinden aktarıyor. |
+| Aydınoğlu’nun özgün sayfası | Bekliyor | Burcu Aydınoğlu’nun 2005 tarihli Tire tezine başka yayınların kaynakçalarında rastlandı. 35. sayfanın tam metni bulunamadı. Falı yürüten oturum erişilebilir bir nüsha bulunursa karşılaştırır. |
+
+Temsili kaynak yanıtı “Bu yorum Tire’de fincanın dibindeki açıklıkla ilgili. Enise Kılıç bunu Aydınoğlu’nun Tire çalışmasından aktarıyor.”
 
 ## Açık araştırma
 
