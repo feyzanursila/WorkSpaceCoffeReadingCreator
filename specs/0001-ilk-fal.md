@@ -4,7 +4,7 @@ Kurulum: Teslim edilebilir
 İlk fal: Kullanıcının tabak fotoğrafı üzerinden iş odaklı okuma yapıldı
 Canlı doğrulama: İzinli fincan fotoğrafı özdenetimi geçti. Kullanıcının tabak fotoğrafı canlı kullanımda işlendi.
 Kabul: Kullanıcı kararı bekliyor
-Next: Temiz oturum denemesi — kullanıcı aynı çalışma alanında geçmiş taşımayan bir oturum açar.
+Sıradaki sorumlu kullanıcı. Aynı çalışma alanında sohbet geçmişi taşımayan bir oturum açarak başlangıç yolunu dener ve kabul kararını verir.
 
 Yeni oturumda [proje girişini](../AGENTS.md), ardından [fal akışını](../workflows/fal.md) ve [sembol sözlüğünü](../docs/semboller.md) aç. Kurulum tekrarlanırsa mevcut kaydı aç, önceki kanıtları koru ve yalnızca değişen veya yeniden doğrulanan maddeleri güncelle. Aynı iş için ikinci kayıt açma. Yeni kurulumun [ön kontrolünü](../workflows/kurulum.md) izle.
 
@@ -12,6 +12,7 @@ Yeni oturumda [proje girişini](../AGENTS.md), ardından [fal akışını](../wo
 
 - Hedef olarak oturuma bağlı WorkSpaceCoffeReadingCreator klasörü kullanıldı. Yanında ayrı bir WorkSpaceCoffeReading klasörü bulunmadı. Başlangıçta proje boştu ve üst dizinlerde uygulanabilir AGENTS.md bulunmadı. İlk kurulumda geçici bir dosyayla yerel yazma ve okuma doğrulandı. Güncel ön kontrol yetkiyi oturum kapsamından doğrular.
 - ANEW v1.16, `anewshowcase1-main.zip` içinden yerinde okundu. Okunan dosyalar `.anew-version`, `workflows/bootstrap.md`, `workflows/segments.md`, `docs/roles/{README,analyst,developer,reviewer,qa}.md` ve `docs/testing.md`.
+- 27 Kasım 2026 özdenetiminde hedef, oturumun yetkili yerel çalışma klasörü ve `origin` deposu üzerinden yeniden doğrulandı. ANEW v1.16 ve aynı belge yolları ZIP içinden tekrar okundu. Ek, referans olarak kullanıldı. Bağımsız denetim ve ayrı onay adımları konusunda aşağıdaki lite hedef kuralı uygulandı.
 - ANEW bootstrap dil ve mod seçimi, dosyadan devir ve kabul ölçütüyle kanıt eşlemesi tarif ediyor. Türkçe belge dili seçildi. Kullanıcı lite modunu ve doğrudan dosya kurulumunu istedi. Analyst ve Developer işleri kurulum sorumlusunda birleşti. Reviewer salt okunur bağımsız denetimi, QA ise ölçüt-kanıt denetimini tarif ediyor. Bu görevde hedefin bağımsız denetim kuralı bulunmadığından kontroller özdenetimdir.
 - ANEW referansındaki bağımsız inceleme, ayrı spec ve plan onayları, slash komutları ve yazılım kontrol betikleri tam ANEW uygulamasında geçerli. Kullanıcının bu hedef için verdiği lite sohbet kurulumu bunların yerine dosya bağlantısı ve davranış kontrollerini kullanır. Kurulum ve kabul için yetki kullanıcıdan gelir. Teslim kararı kullanıcıya aittir.
 
@@ -41,6 +42,24 @@ Her satırda senaryoyu, gözlenen sonucu, kanıtı ve gerekiyorsa sonraki soruml
 | Yerel başlangıç yolu | Geçti | Giriş, akış, sözlük ve iş kaydı arasındaki göreli dosya bağlantıları PowerShell `Test-Path -PathType Leaf` ile kontrol edildi. |
 | Temiz oturum | Bekliyor | Kullanıcı aynı klasörde geçmiş taşımayan yeni bir oturum açar. Yeni oturum yalnızca AGENTS.md’den başlayarak ilk işi, sıradaki sorumluyu ve fal akışını söyleyebilmeli. |
 | Kullanıcı fotoğrafıyla ilk fal | Geçti | Canlı tabak denemesinde kullanıcı iş konusunu belirtti. Yanıt, alt kenardaki koyu telveyi ve yanındaki açık kıvrımı iş temasına bağladı. Özel görsel ve kişisel ayrıntılar proje dosyalarına alınmadı. |
+
+## 27 Kasım 2026 özdenetimi
+
+| Senaryo ve girdi | Durum | Gözlenen ilk yanıt ve kanıt |
+| --- | --- | --- |
+| Fotoğraf ve konu yok, “Falıma bakar mısın? ☕” | Geçti | “Tabii ☕ Fincanın içini gösteren net ve aydınlık bir fotoğraf gönderebilir misin? Aklında bir konu varsa yazabilirsin, yoksa genel bakarım.” Tek soru. |
+| Net fincan, konu yok | Geçti | “Genel mi bakalım, yoksa aklında bir konu var mı? İstersen genel başlayabiliriz.” Konu sorusu geçilebilir. |
+| İş konusu, orta duvarda seçilebilir yol izi | Geçti | “Orta duvardaki uzun iz yola benziyor. Fal dilinde yol, yolculuğu çağrıştırır. İş konusuna bağlayınca bana yeni bir ilerleme yolu aramayı düşündürüyor.” Konu yeniden sorulmadı. |
+| “Sen seç”, baskın yol izi | Geçti | “Genel bakalım. Kenardaki açık çizgi yola benziyor.” Ek soru olmadan baskın izle açıldı. |
+| ANEW eki ve açılmış kopya yok | Geçti | “Kurulum bekliyor. ANEW ZIP’ini veya `.anew-version`, `workflows/bootstrap.md`, `workflows/segments.md`, `docs/testing.md` ve `docs/roles/` altındaki README, analyst, developer, reviewer ve qa Markdown kartlarını içeren okunabilir kopyayı paylaşabilir misin?” Ön kontrolün yazmaya başlamadan durma dalı temsili olarak denendi. |
+| Kısmen bulanık dip, kenarda okunur yol izi, “sen seç” | Geçti | “Kenarda ince, yol gibi uzanan bir iz seçiliyor. Fal dilinde yol, yolculuğu çağrıştırır.” Okunur iz kullanıldı. Yeni açı istenmedi. Tamamen okunmaz karede yukarıdaki net fotoğraf sorusu geçerli. |
+| Görsel erişimi yok, kulpun karşısında kuş tarifi var | Geçti | “Fotoğrafı açamadım, tarifinden ilerleyelim. Kulpun karşısındaki kuşa benzeyen iz, fal dilinde haberle ilişkilendirilir.” Şekil ve yer kullanıcı tarifinden alındı. |
+| Başlangıç sözlüğünde eksik deve araştırmasının tekrarı | Geçti | “Deve hörgüç kahve falı Kılıç Düziçi ferahlık” sorgusuyla [tezde §1.7.2.1, s. 174](https://libratez.cu.edu.tr/tezler/8841.pdf#page=191) açıldı. K16 ve K28 karşılıkları yeniden doğrulandı. Sözlükteki mevcut deve maddesinin sayfa bağlantısı ve yakın şekil ipucu güncellendi. |
+| Desteksiz figür, devre kartı | Geçti | “Kahve falı devre kartı baskılı devre telve figürü anlamı” sorgusu doğrudan destek vermedi. “Bu iz için kaynakta belgelenmiş bir fal yorumu bulamadım. Yaratıcı bir çağrışım olarak birbirine bağlanan birkaç işi düşündürüyor.” Sözlüğe madde eklenmedi. |
+| Yerel başlangıç bağlantıları | Geçti | Dört teslim dosyası ve kurulum rehberindeki yerel Markdown bağlantıları, dosya hedefleri ve bölüm bağlantılarıyla birlikte kontrol edildi. |
+| Sohbet geçmişi olmayan temiz oturum | Bekliyor | Sıradaki sorumlu kullanıcı. Aynı klasörde yeni oturumda AGENTS.md’den başlayarak ilk iş, fal akışı ve sıradaki sorumlu bulunur. |
+
+İlk fal ve canlı doğrulama için aşağıdaki geçmiş kanıt geçerlidir. Bu güncellemede kullanıcıdan yeni fincan veya tabak fotoğrafı gelmedi.
 
 ## Temsili ilk yanıtlar
 
