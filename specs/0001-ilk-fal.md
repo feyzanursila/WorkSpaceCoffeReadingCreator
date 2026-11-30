@@ -861,6 +861,61 @@ Görüntüler bu turda yeniden açılmadı. Üç okuma ve ayrıntı çıkarma de
 
 **Özdenetim sonucu.** İşaretin bulunması, şeklin doğrulanması ve anlamı üç ayrı adımda ele alındı. Felek’in açık örneğindeki akıcı anlatım ile Fincanya’nın numaralı işaretleri farklı güçlü yönler olarak görüldü. Canlı hizmetlerin aynı fotoğraf ve soruda bağımsız puanlaması yapılmadı. Bu örnek, yalnızca Workspace’in eklediği görsel kontrolü gösteriyor.
 
+## Yeni fotoğrafta iz doğrulama ve falı sürdürme
+
+[Li ve diğerlerinin nesne yanılsaması çalışması](https://aclanthology.org/2023.emnlp-main.20/), incelenen modellerde soruda adı geçen veya görüntüdeki nesnelerle sık birlikte görülen nesnelerin yanlış biçimde raporlanabildiğini gösteriyor. [Jiang ve diğerlerinin görsel dayanak çalışması](https://aclanthology.org/2026.findings-acl.745/) yakın görünümün yerel ayrıntıyı, tam karenin ise çevreyle ilişkisini koruduğunu inceliyor. Workspace’e uyarlanan yöntem, şekil adından önce tarif edilebilen ayrıntıya bakmak ve şüpheli parçayı tam karede yeniden bulmak. Bu araştırmalar fincan falının kalitesini ölçmüyor. Uygulama burada yalnızca görsel gözlemi kontrol etmek için kullanıldı.
+
+[NarFal’da yayımlanan açık fincan fotoğrafı](https://www.narfal.com/images/fallar/kahve-fali/kahve-fali-11.jpg) bu turda ilk kez tarayıcıda incelendi. Kadrajın solunda kulpun bir bölümü, fincanın ortasında koyu bir birikim ve sağ-alt iç duvarda daha açık bir bant seçiliyor. Bu bant, merkezdeki telveyle iç duvardaki ince kavisli telve çizgisi arasında kalıyor. Fotoğraf bağlantısı kanıt olarak kaydedildi.
+
+| Temsili takip sorusu | Yanıt ve gözlem kontrolü | Durum |
+| --- | --- | --- |
+| “Sağ alttaki açık yeri nerede gördün?” | “Görüntünün sağ alt iç duvarında. Ortadaki koyu telve bitince açık porselen görünüyor. Biraz daha dışarıda, kenarın kıvrımını izleyen ince kahverengi çizgi var.” Komşu kavis açık bölgenin bulunmasını sağladı. | Geçti |
+| “İnce kavis bir yüzük mü?” | “Sağ alttaki telve çizgisi fincan duvarının eğimini takip ediyor. Kapanan bir halka ve ona bitişik taş benzeri parça seçemiyorum. Bu yüzden o çizgiyi kavis olarak bırakıyorum.” Belirgin kavis ile belirsiz figür ayrı tutuldu. | Geçti |
+| “Taşınma için yine de bak.” | “Bakalım ☕ Telve orta bölümde yoğun, sağ alta doğru ise fincan duvarında açık bir bant kalıyor. Senin taşınma konuna bağlayınca, yan yana duran bu iki alan bana taşınmanın hazırlığıyla yeni evde oluşacak boş alanı aynı anda düşünme hâlini çağrıştırıyor. Özellikle dipteki yoğunlukla duvardaki açıklık arasındaki fark bu hissi veriyor.” Fal, görülen iki alanla sürdürüldü. Yüzüğe özgü anlam kullanılmadı. | Geçti |
+
+Görsel gerçek, sohbet soruları temsilidir. Kontroller aynı oturumda yapıldı. Kullanıcının izi tariften bulabilmesi ve yanıtın doğallığı için bağımsız değerlendirme bekliyor.
+
+## Burç ve telve birlikte okuma özdenetimi
+
+30 Kasım 2026 için [HT Hayat’ın Boğa bölümü](https://hthayat.haberturk.com/gunluk-burc-yorumlari-30-kasim-2026-pazartesi-1088417) açılıp tarih ve burç doğrulandı. Bölüm, gündelik düzeni sadeleştirme ve öncelikleri ayırma temasını işliyor. Aynı günün [CHANI Boğa yorumu](https://www.chani.com/today/horoscope/2026-11-30-taurus) ise kişinin göz ardı ettiği meselelerle yüzleşmesine odaklanıyor. Temsili iş sorusunda ilk kaynağın konuyla doğrudan ilgili teması kullanıldı. Güncel burç metinleri kalıcı sembol sözlüğüne eklenmedi.
+
+| Temsili girdi | Durum | Gözlenen ilk yanıt veya davranış |
+| --- | --- | --- |
+| Kendi fincanını gönderdi. Burç ve konu verilmedi. | Geçti | “Tabii ☕ Burcun ne? İstersen konuyu da yaz, yoksa genel bakayım.” Tek soru soruldu. |
+| Arkadaşının fincanını gönderdi. “İş için bak” dedi. | Geçti | “İş için bakalım ☕ Fincanın sahibinin burcu ne?” Kullanıcının burcu ve iş konusu yeniden sorulmadı. |
+| Fincan, Boğa ve iş konusu birlikte verildi. | Geçti | Ek soru sorulmadan telve gözlemi ve 30 Kasım tarihli burç bölümüyle aşağıdaki örnek hazırlandı. |
+| “Burcunu bilmiyorum, sen başla.” | Geçti | Burç tahmin edilmeden telveyle devam edildi. |
+| Burç biliniyor, güncel sayfa açılamıyor veya tarih farklı. | Geçti | “Bugün için bu burcun yorumunu doğrulayamadım. Fincandaki izden devam edelim.” Güncel diye eski bir metin sunulmadı. Bu durum yazılı olarak denendi. |
+
+**Temsili birleşik yanıt.** Önceki [gerçek fincan gözlemindeki](#gerçek-fotoğraf-özdenetimi) sol iç duvar izi kullanıldı.
+
+> **Fincanda** sol iç duvardaki ince açıklık, koyu telvenin yanında iki kola ayrılıyor. Fal dilinde çatallanan yol farklı seçenekleri çağrıştırır. İş için bakınca bu ayrıntı bana, aynı yükü azaltmak için birden fazla yol düşünmeni çağrıştırıyor.
+>
+> **30 Kasım Boğa yorumunda** gündelik düzeni sadeleştirme ve neye öncelik vereceğini belirleme teması öne çıkıyor. [Güncel Boğa yorumu](https://hthayat.haberturk.com/gunluk-burc-yorumlari-30-kasim-2026-pazartesi-1088417)
+>
+> İkisini birlikte okuyunca bana, bütün seçenekleri aynı anda taşımak yerine hangisinin işi gerçekten sadeleştireceğine bakma teması çıkıyor ☕
+
+Bu turda yeni kullanıcı fotoğrafı veya gerçek kullanıcı burcu kullanılmadı.
+
+## Burç kaynağı ve anlatım denemesi
+
+| Denenen kaynak | Doğrulanan bilgi ve kullanım |
+| --- | --- |
+| [Cumhuriyet, Başak, 30 Kasım 2026](https://www.cumhuriyet.com.tr/astroloji/basak-burcu/gunluk-burc-yorumlari-30-kasim-pazartesi-basak-burcu-yorumu-2560433) | Başak bölümü ve günlük dönem açıldı. İş ve eğitim bölümünde eksikleri toparlama, yarım görevleri tamamlama ve çalışma notlarını düzenleme temaları bulunuyor. |
+| [Hande Kazanova, 30 Kasım–6 Aralık 2026](https://www.handekazanova.com/30-kasim-06-aralik-2026-haftalik-burc-yorumlari/) | Başak bölümü açıldı. Yorucu konuları parça parça ele alma ve yakın çevreyle iletişim temaları var. Haftalık kaynak olarak kullanıldı. |
+| [HT Hayat, Boğa, 30 Kasım 2026](https://hthayat.haberturk.com/gunluk-burc-yorumlari-30-kasim-2026-pazartesi-1088417) ve [CHANI, Boğa, aynı gün](https://www.chani.com/today/horoscope/2026-11-30-taurus) | Önceki doğrulamada ilki düzeni sadeleştirmeyi, ikincisi kaçınılan konulara dönmeyi işliyordu. Farklı temalar kendi kaynaklarıyla korundu. |
+
+İlk iki senaryoda önceki [gerçek yakın çekim](#yeni-fotoğrafla-baştan-sona-fal-denemesi) kullanıldı. Ortadaki ince çizgi çatallanıyor ve alttaki geniş hattan açık bir aralıkla ayrılıyor. Kullanıcı bağlamı temsilidir.
+
+| Senaryo | Sonuç | Gözlenen yanıt |
+| --- | --- | --- |
+| “Başak burcuyum. Bugün sınava hazırlık için fincanıma bak.” | Geçti | “Ortadaki ince çizgi ikiye ayrılıyor ve alttaki geniş hatta değmiyor. Fal dilinde çatal seçenekleri çağrıştırır. Sınav hazırlığında bana, konuların bütününden ayrı ele alabileceğin küçük bir bölümü düşündürüyor. Bugünkü Başak yorumunda da çalışma notlarını toparlama ve eksiklere dönme teması var. İkisini yan yana koyunca aklıma bütün konuları baştan açmak yerine, dönüp bakmak istediğin tek bir bölüm geliyor ☕” |
+| “Başak burcuyum. Bu hafta aile sohbetleri ve işte yarım kalanlar için bak.” | Geçti | “Ortada iki kola ayrılan bir çizgi ve ondan ayrı, daha geniş bir hat görüyorum. İşte bu aralık bana yarım kalan işin bütünüyle ilk adımı ayrı düşünmeyi çağrıştırıyor. Ailede ise aynı çatal bir konuşmaya farklı yerlerden girilebileceğini düşündürüyor. Kazanova’nın 30 Kasım–6 Aralık Başak yorumunda da işleri teker teker ele alma ve yakın çevreyle iletişim iki ayrı tema olarak geçiyor.” |
+| Günlük sayfa farklı tarihe döndü, yalnız haftalık bölüm doğrulandı. | Geçti | “Bugünkü Başak yorumunu doğrulayamadım. Elimde 30 Kasım–6 Aralık haftalık yorumu var.” Kullanıcı özellikle bugünü istediyse haftalık tema yerine telve yanıtı tamamlandı. Bu erişim dalı temsilidir. |
+| Aynı falda “Aile tarafını biraz açar mısın?” | Geçti | Önceki çatallı iz ve doğrulanmış haftalık dönem korundu. İstenen aile bölümü genişletildi. Gün veya burç değişmediği için sorgu tekrarlanmadı. |
+
+Üç web kaynağı bu turda doğrudan açıldı. Örnekler aynı oturumda yazılı özdenetimdir. Yeni fotoğraf veya kişisel burç bilgisi kullanılmadı.
+
 ## Açık araştırma
 
 Devre kartı için güvenilir geleneksel kaynak bulunamadı. Şekil yeni bir okumada yeniden görülürse falı yürüten oturum, kullanıcının tarifine ve varsa yeni kaynaklara göre kaydı günceller.

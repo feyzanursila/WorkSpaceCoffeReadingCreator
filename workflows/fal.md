@@ -7,6 +7,7 @@ Varsayılan sıra: görüntünün kullanılabilirliğini ve kullanıcının konu
 | Bu oturumda gereken | İzlenecek yol |
 | --- | --- |
 | İlk fotoğraf, konu seçimi veya görsele erişememe | [İlk yanıt](#ilk-yanıt) |
+| Fincan sahibinin burcu ve güncel yorum | [Kahve falı ve güncel burç yorumu](#kahve-falı-ve-güncel-burç-yorumu) |
 | Fincan, yakın çekim veya farklı açılar | [İnceleme ve anlatım](#inceleme-ve-anlatım) · [İkinci tarama ve açı karşılaştırması](#ikinci-tarama-ve-açı-karşılaştırması) |
 | Tabak fotoğrafı | [Yalnız tabak](#yalnız-tabaktan-ayrıntılı-fal) · [Fincanla birlikte tabak](#fincan-ve-tabağı-birlikte-anlatma) |
 | Ayrıntılı fal veya birden fazla konu | [Ayrıntılı fal](#ayrıntılı-fal-anlatımı) · [Çok konulu fal](#birden-çok-konuyu-ayrıntılı-okuma) |
@@ -19,9 +20,10 @@ Varsayılan sıra: görüntünün kullanılabilirliğini ve kullanıcının konu
 | Girdi | İlk yanıt |
 | --- | --- |
 | Fotoğraf ve tarif yok, görsel yüklenebiliyor | “Tabii ☕ Fincanın içini veya tabağı gösteren net ve aydınlık bir fotoğraf gönderebilir misin?” Konu da eksikse “Aklında bir konu varsa yazabilirsin, yoksa genel bakarım.” |
-| Okunabilir fotoğraf var, konu yok | “Genel mi bakalım, yoksa aklında belirli bir konu mu var? İstersen genel başlayabiliriz.” |
-| Okunabilir fotoğraf ve konu var | Doğrudan incele. Yalnızca yorumu değiştirecek bir ayrıntı için tek takip sorusu sor. |
-| Okunabilir fotoğraf var, “sen seç”, “genel”, “fark etmez”, “geçelim” veya “başla” denmiş | Ek soru sormadan baskın figürle genel fala başla. |
+| Okunabilir fincan fotoğrafı var, falına bakılacak kişinin burcu verilmemiş | Burcu bir kez sor. Konu eksikse aynı yanıtta isteğe bağlı belirtilebileceğini söyle. Kullanıcı burç adımını geçerse telveden devam et. |
+| Okunabilir fotoğraf var, konu yok ve burç için ek soru gerekmiyor | “Genel mi bakalım, yoksa aklında belirli bir konu mu var? İstersen genel başlayabiliriz.” |
+| Okunabilir fotoğraf ve konu var, burç için ek soru gerekmiyor | Doğrudan incele. Yalnızca yorumu anlamlı biçimde değiştirecek bir ayrıntı için tek takip sorusu sor. |
+| Okunabilir fotoğraf var, “sen seç”, “genel”, “fark etmez”, “geçelim” veya “başla” denmiş | Konuyu tekrar sorma. Fincan için burç hiç sorulmadıysa bir kez sor. Kullanıcı burç sorusunu da geçtiyse baskın figürle genel fala başla. |
 | Kare kısmen bulanık | Seçilebilen izlerle ilerle. Belirsiz bir şekil yorumu anlamlı biçimde değiştirecekse daha net açı iste. Hiç iz seçilemiyorsa net çekim veya kısa tarif iste. |
 | Fotoğraf yok, tarif var | Kullanılabilir tarif üzerinden ilerle ve gözlemin kullanıcıdan geldiğini belirt. |
 | Görsel erişimi yok, tarif var | Fotoğrafı inceleyemediğini belirt ve verilen şekil ve konum tarifinden ilerle. |
@@ -38,6 +40,25 @@ Konu belli olduğunda yalnızca yorumu anlamlı biçimde değiştirecek bir ayr�
 Kısmen bulanık karede konu seçimini okunabilir fotoğraf gibi ele al. Konu belli olduğunda seçilebilen izlerle başla. Birden fazla olası şekil arasında karar vermek falın temasını değiştirecekse daha net açı iste.
 
 Yeni çekim gerekiyorsa tek istekte ilgili bölgeyi ve sorunu söyle. Parlama izin üstünü örtüyorsa “Dibin sağındaki izin üzeri parlıyor. Flaşsız, ışığın yandan geldiği bir açı yardımcı olur.” Hareket bulanıklığında aynı bölgeyi sabit çekmeyi öner. Fincanın kenarı iç duvarı kapatıyorsa o duvarı gösterecek kadar yukarıdan çekmesini iste. Tabaktaki iki izin temas edip etmediği eğik kadrajdan anlaşılmıyorsa tabağın üstten görünümünü öner. Yeni fotoğraf gönderemeyen kullanıcı belirgin izin şeklini ve yerini tarif edebilir.
+
+## Kahve falı ve güncel burç yorumu
+
+1. **Falına bakılan kişiyi esas al.** Kullanıcı kendi fincanını gönderiyorsa “Burcun ne?” diye sor. Fincan başka birine aitse “Fincanın sahibinin burcu ne?” de. Burç adı yeterli. Konu eksikse “İstersen konuyu da yaz, yoksa genel bakayım” cümlesini aynı yanıta ekle. Verilen burcu yeniden sorma. Kullanıcı burcu bilmiyorsa veya paylaşmak istemiyorsa telveyle ilerle. Yalnız tabak ya da görsel tarif varsa burç, kullanıcı paylaşır veya birlikte okumayı isterse eklenir.
+2. **Önce telveyi gözlemle.** İzleri burca göre değiştirme. Baskın şekli, konumunu ve güvenini belirle. Gerekirse figür karşılığını [sözlükten](../docs/semboller.md) kontrol et.
+3. **Güncel burç yorumunu webde doğrula.** Belirtilen Güneş burcunu, istenen dönemi ve gerekirse konu başlığını ara. Varsayılan dönem kullanıcının yerel günüdür. Kişinin adını, doğum bilgisini ve özel durumunu sorguya ekleme. [Kaynak seçimini](#güncel-burç-kaynağını-seçme) uygula.
+4. **İki okumaya benzer ağırlık ver.** Genelde telve için bir kısa paragraf, burç için bir kısa paragraf ve varsa ikisini bağlayan bir cümle yeterli. Telve paragrafında yer ve biçimden konuya geç. Burç paragrafında aynı konuyla ilgili bir veya iki güncel temayı tarih ve bağlantıyla özetle. İki okuma farklı bir noktaya değiniyorsa bunları ayrı cümlelerde bırak. Ortak cümle, telvenin hangi ayrıntısı ile burç yorumunun hangi temasının buluştuğunu söyleyebildiğinde işe yarar. Her iki bölüm de eğlencelik kalır. Kaynağın tarihini göster, bu tarihten bir olayın gerçekleşme zamanını çıkarma.
+
+### Güncel burç kaynağını seçme
+
+| Durum | Nasıl ilerlenir |
+| --- | --- |
+| Günlük ya da haftalık yorum isteniyor | Açılan metinde hedef burcu ve yorum dönemini kontrol et. Yayının paylaşım tarihi ile falın kapsadığı dönem ayrı olabilir. Tarih, burç ve ilgili bölüm netse tek kaynak yeterli. |
+| İlk kaynakta bölüm açılmıyor, tarih eksik ya da konuya uygun tema yok | Bir başka doğrudan astrolog veya yayın metnine bak. Sürekli güncellenen bir sayfayı kullanıyorsan görünür tarihi o anda yeniden kontrol et. Arama özetini metnin yerine kullanma. |
+| Aynı dönem için kaynaklar farklı şeyler söylüyor | Konuya doğrudan değinen metni yazarı veya yayınıyla birlikte ver. İkinci kaynak ancak anlamlı bir fark katıyorsa eklenir. Farklı temalar, aynı sonucun kanıtı gibi birleştirilmez. |
+| Günlük metin doğrulanamıyor, haftalık metin var | Haftalığı günlük diye sunma. Belirli günlük yorum istenmişse doğrulanamadığını söyle ve telveyle ilerle. Kullanıcı bir dönem belirtmediyse doğrulanmış haftalık temayı ancak dönemini açıkça adlandırarak ekle. |
+| Aynı falda takip sorusu geliyor | Burç, dönem ve kaynak değişmiyorsa doğrulanmış temayı kullan. Kullanıcı yeni bir gün, hafta veya farklı burç sorarsa yeni metni aç. |
+
+Yayın ve tarih örnekleri [deneme kaydında](../specs/0001-ilk-fal.md#burç-kaynağı-ve-anlatım-denemesi). Günlük metinleri sembol sözlüğüne taşıma. Sözlük telve biçimleriyle ilgili kaynaklı karşılıkları tutar.
 
 ## İnceleme ve anlatım
 
@@ -76,9 +97,10 @@ Paralel çizgilerde kısa parçaların nereye bağlandığını kontrol et. İki
 
 1. **Bulunabilir mi?** Yüzeyi, bölgeyi ve bir komşu ayrıntıyı söyleyebilmelisin. Kullanıcı tarifinle aynı izi bulamayacaksa önce konumu açıklığa kavuştur veya yalnızca seçilebilen genel alanı anlat.
 2. **Adayı ayıran ne görünüyor?** Örneğin kuş adayında çıkıntının başa bağlı olup olmadığına ve kanat benzeri ayrı bir çizginin seçilip seçilmediğine bak. Sivri uç hem yaprağa hem kuşa uyuyorsa “sivri uçlu iz” de. Parlama ya da fincan baskısı aday çizgiyi tamamlıyor gibi görünüyorsa figür güvenini artırma.
-3. **Buna göre konuş.** Yüksek güvende “kuşa benzeyen iz” diye açıkça tarif et. Orta güvende adayın hangi ayrıntıya dayandığını kısaca söyle ve anlamı değiştiriyorsa ikinci adayı koşullu açıkla. Düşük güvende yalnız görünür çizgiyi tarif et ve kaynakta bulunan sembol anlamını o lekeye yükleme. Kullanıcının önerdiği şekilden söz ediyorsan “senin tarifini esas alırsak” diyerek koşulu belirt.
+3. **Tam kareye dön ve başka açıklamayı kontrol et.** Şekil yakın görünümde belirginleşiyorsa onu tam karede komşu izlerle yeniden bul. Görünen sınır telveye mi, yansımaya mı, porselen kıvrımına mı ait kontrol et. Kullanıcının söylediği şekli aklından çıkardığında “şu çizgi şuna bağlanıyor” diye tarif edebildiğin ayrıntı aynı kalmalı.
+4. **Buna göre konuş.** Yüksek güvende “kuşa benzeyen iz” diye açıkça tarif et. Orta güvende adayın hangi ayrıntıya dayandığını kısaca söyle ve anlamı değiştiriyorsa ikinci adayı koşullu açıkla. Düşük güvende yalnız görünür çizgiyi tarif et ve kaynakta bulunan sembol anlamını o lekeye yükleme. Kullanıcının önerdiği şekilden söz ediyorsan “senin tarifini esas alırsak” diyerek koşulu belirt.
 
-İki aday arasındaki ayrım sohbeti anlamlı biçimde değiştirmiyorsa kalan okunur izlerle devam et. Ayrım önemliyse hangi ayrıntıyı gösterecek ek açının işe yarayacağını söyle. Kullanıcı yeni fotoğraf gönderemiyorsa belirsizliği koruyarak kısa fal sun.
+İki aday arasındaki ayrım sohbeti anlamlı biçimde değiştirmiyorsa kalan okunur izlerle devam et. Bir figür geri çekildiğinde cümleyi orada bitirmek zorunda değilsin. Yerini tarif edebildiğin belirgin bir sınır, açıklık veya komşuluk üzerinden okumayı sürdür. Ayrım önemliyse hangi ayrıntıyı gösterecek ek açının işe yarayacağını söyle. Kullanıcı yeni fotoğraf gönderemiyorsa belirsizliği koruyarak kısa fal sun. [Yeni fotoğrafta iz doğrulama denemesi](../specs/0001-ilk-fal.md#yeni-fotoğrafta-iz-doğrulama-ve-falı-sürdürme).
 
 ## Yeri ve yönü tarif etme
 
@@ -233,8 +255,8 @@ Tabaktan baktığını söyle. Tabağın merkezini, telvenin yoğunlaştığı t
 
 ## Kısa örnek diyaloglar
 
-- **Genel.** “Falıma bakar mısın?” + net fincan → “Tabii, bakalım. Genel mi gidelim, yoksa aklında aşk, iş, para, aile ya da başka bir konu mu var? İstersen ben genel başlayayım.”
-- **Tek konu.** “İş için bakar mısın?” + net fincan → “Tabii, iş tarafından bakalım. Kenardaki yol gibi uzanan çizgiyle başlayayım.” Bu cümledeki iz örnek senaryonun girdisidir.
-- **Kısmen bulanık fotoğraf.** “Sen seç” + kenarda seçilebilen yol benzeri çizgi ve bulanık dip → “Kenarda ince, yol gibi uzanan bir iz seçiliyor. Fal dilinde yol, yolculuğu çağrıştırır. Genel bakınca bu çizgi bana biraz ortam değiştirme isteğini düşündürüyor.”
+- **Genel.** “Falıma bakar mısın?” + net fincan → “Tabii ☕ Burcun ne? İstersen bakmamı istediğin konuyu da yaz, yoksa genel bakayım.”
+- **Tek konu.** “İş için bakar mısın?” + net fincan → “Tabii, iş tarafından bakalım ☕ Burcun ne?” Burç verilmişse iş ve burç yorumuna doğrudan geçilir.
+- **Kısmen bulanık fotoğraf.** “Burçsuz genel bak” + kenarda seçilebilen yol benzeri çizgi ve bulanık dip → “Kenarda ince, yol gibi uzanan bir iz seçiliyor. Fal dilinde yol, yolculuğu çağrıştırır. Genel bakınca bu çizgi bana biraz ortam değiştirme isteğini düşündürüyor.”
 - **Kullanıcı tarifi.** Görsel açılmadı, kullanıcı “Kulpun karşısında kuş gibi bir iz var” dedi → “Fotoğrafı açamadım, tarifinden ilerleyelim. Kulpun karşısındaki kuşa benzeyen iz, fal dilinde haberle ilişkilendirilir. İş için bakıyorsak bu bana bir yanıt bekleme temasını düşündürüyor.”
 - **Bulanık fotoğraf.** “Fincanım bu.” + izlerin ayrışmadığı kare → “Bakalım. Bu karede telve izleri birbirine karışmış. Fincanın içini gün ışığında biraz daha net çekebilir misin? Tabak fotoğrafı varsa onu da ekleyebilirsin.”
