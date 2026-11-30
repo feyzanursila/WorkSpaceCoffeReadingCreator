@@ -44,6 +44,16 @@
 - Bir uygulayıcı ağzı yakın gelişmeler, ortayı ara dönem, dibi derinde kalan veya uzak temalarla ilişkilendirir. Kulbu kişi ve çevresi için referans alır. Açık bölgeye ferahlık, koyu kümeye yoğunluk çağrışımı verir ve komşu izleri birlikte okur. Bu yaklaşımı kullanırken görünür bölgeyi adlandır. [Gülay Alaoğlu, Fincanın bölgeleri ve Sembolleri tek tek okumayın](https://www.gulayalaoglu.com/kahve-fali-sembolleri)
 - Tire örneğinde dipteki açıklık ferahlıkla, dipte kalan telve sıkıntıyla, telve tümseği heyecanla ilişkilendiriliyor. Enise Kılıç bu örneği Burcu Aydınoğlu’nun 2005 tarihli Tire tezinin 35. sayfasından aktarıyor. Kontrol edilen metin Kılıç’ın aktarımıdır. Dibi seçilemiyorsa bu karşılıklar kullanılmaz. [Kılıç, §1.7.2.1, Anadolu Halk Kültüründe, s. 174](https://libratez.cu.edu.tr/tezler/8841.pdf#page=191)
 
+## Benzer şekilleri ayır
+
+| Adaylar | Ayırt edici ayrıntı | Ayrıntı seçilemiyorsa |
+| --- | --- | --- |
+| Kuş, yaprak, balık | Başa bağlı gaga ve kanat çizgisi, boyuna damar veya sap, gövdeye bağlı çatallı kuyruk | Sivri uçlu veya oval iz diye tarif et. Tek çıkıntı figür seçimine yetmez. |
+| Daire, yüzük, O, sıfır | Hattın kapanması, halkaya bitişik taş benzeri çıkıntı, harf veya sayı için ek bağlam | Halka benzeri iz de. Tabakta fincanın oturma halkasını da kontrol et. |
+| Merdiven, tarak, paralel çizgiler | Kısa çizgilerin iki uzun hatta mı tek uzun hatta mı bağlandığı | Bağlantısı seçilemeyen kısa çizgileri tarif et. |
+
+Bu ayrımlar görsel ipucudur. Kaynağın belgelenmiş sembol yorumu ancak o aday seçilebildiğinde kullanılabilir. Farklı yörelerin karşılıklarını kaynaklarıyla koru.
+
 ## Bir figür ekle
 
 1. Benzer ad ve şekilleri mevcut satırlarda ara. Örneğin “zarf”, “mektup” ve “köşeli iz”.

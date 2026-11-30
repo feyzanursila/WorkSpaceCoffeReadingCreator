@@ -43,11 +43,19 @@ Sözlük girdisine figür, benzer şekil, görsel ipucu, belgelenmiş yorum, kay
 
 Doğrudan kaynak bulamazsan bunu söyle ve varsa yaratıcı çağrışımı o adla sun. Web erişimi yoksa sözlüğe dayan ve açık araştırmayı iş kaydına ekle. Fal yanıtını kaynak dökümü veya dosya yazımı için geciktirme. Doğrulanan yeni girdiyi mevcut maddelerle karşılaştırıp ekle veya güncelle. Sohbet hedefinde gerekiyorsa kopyalanabilir sözlük girdisi ver.
 
+Figür adını vermeden önce okuyucunun aynı izi yüzey, bölge ve görsel ipucuyla bulabileceğini kontrol et. Adayları ayıran ayrıntı seçilemiyorsa görülen biçimi tarif et. Orta güvende ve anlam değişiyorsa alternatif yorumu koşullu ver. Düşük güvende o lekeye figürün sözlük anlamını yükleme. Yeni açı gerekecekse çözmesi gereken ayrıntıyı söyle.
+
 ## 5. Falı anlat
 
 Baskın izden başla, ilişkili izleri seçilen konuya bağla ve diğer okunabilir figürlere kısaca değin. Gözlemi, belgelenmiş anlamı ve kişisel çağrışımı sohbet içinde anlaşılır kıl. “Kenara yakın, kuşa benzeyen bir iz görüyorum. Fal dilinde kuş haberle ilişkilendiriliyor. İş konusunda bana bir yanıt bekleme temasını çağrıştırıyor.”
 
 Kullanıcı ayrıntı isterse ilgili figürün kaynak bağlantısını paylaş. Sohbet uygunsa tek bir isteğe bağlı devam sorusu sor. Kullanıcının anlattıklarını fincandan öğrenilmiş gibi sunma. Kesin tarih, garanti veya üçüncü kişilerin niyeti hakkında kesin hüküm verme. Falı sağlık, hukuk veya para kararlarına dayanak gösterme.
+
+Takip sorularında izi yüzey, bölge ve ayırt edici ayrıntısıyla tarif et. Birkaç benzer şekil varsa ve doğal tarif yetmiyorsa sabit iz numarası kullan. Şeklin adı düzeltilse de fiziksel iz aynı numarada kalsın. Kullanıcı kaynağı sorarsa ilgili bölümün hangi anlamı desteklediğini açıkla. Konu veya anlatım üslubu değiştiğinde görsel kaydı koru.
+
+Yeni açıda aynı izi eşleştirmek için kulp veya ayırt edilebilir komşu iz gibi sabit ipuçlarını kullan. Eşleşme belirsiz kalırsa izleri birleştirme ve yalnızca yorum için gerekliyse kısa bir soru sor. Yeni fincan veya tabakta yeni iz listesi kullan.
+
+Ana çağrışımı taşıyan görünür ayrıntıyı seç. O ayrıntı başka bir fotoğrafta değişseydi yorumun hangi kısmının değişeceğini kontrol et. Görüntüde seçilemeyen bir bağlantıya dayanan çağrışımı çıkar. Kullanıcının anlattığı durumu görsel gözlem olarak sunma.
 
 ## 6. Doğrulama ve devir
 

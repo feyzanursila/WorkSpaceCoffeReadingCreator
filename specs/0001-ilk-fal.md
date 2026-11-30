@@ -620,6 +620,199 @@ Yazılı senaryo. Dipte görünen açık kıvrımın iki ucu, parlak alanın alt
 
 Bu turda yeni fotoğraf incelenmedi. Çok konulu yanıtların canlı kullanıcı değerlendirmesi bekliyor.
 
+## İki gerçek tabaktan ayrıntılı fal
+
+Her iki fotoğraf ilk kez bu denemede tarayıcıda görsel olarak incelendi. Örneklerde yalnızca tabağın telve izleri kullanıldı. İki fal için aynı temsili soru soruldu. “Birlikte yürüttüğümüz proje dağıldı gibi hissediyorum. Falına bakar mısın?”
+
+### Tabak 1
+
+[Zaytung yazısındaki tabak fotoğrafı](https://www.zaytung.com/blgdetay.asp?newsid=277859). Sağda kalınlaşan koyu telve, açık merkezi büyük ölçüde çevreliyor. Karenin üst ve alt tarafında halkadan dışarı uzanan iki ince iz seçiliyor. Alt izin solunda küçük bir damla var. Bunlar biçim olarak yüksek güvenli. Halkanın bağımsız bir sembol olduğuna güven düşük, fincanın temas izi olabilir.
+
+> Tabaktan bakıyorum ☕ Ortada açık bir yer kalmış. Telve onun çevresinde dönüyor ve sağ tarafta kalınlaşıyor. İki ince iz de ortadaki çemberin karşı taraflarından kenara doğru çıkıyor. Alttaki çizginin yanında, ona değmeden duran küçük bir damla var.
+>
+> Projen için baktığımda, bu görüntü bana ortak zeminin hâlâ seçilebildiği ama işin bir tarafının daha fazla ağırlık kazandığı bir düzeni çağrıştırıyor. Karşı kenarlara giden çizgiler ortadaki açık alanın iki yanında kalıyor. Fal diliyle bu, aynı projenin çevresinde durup farklı yönlere emek verme hâlini düşündürdü bana.
+
+### Tabak 2
+
+[KızlarSoruyor’da yayımlanan tabak fotoğrafı](https://www.kizlarsoruyor.com/astroloji-burclar/q23106424-sallamasyon-olmadan-fal-bakan-var-mi). Alt bölümde yoğun ve parlak telve var. Üst bölümde çok sayıda ince dal çevreye yayılıyor. İkisinin arasında açık bir yay seçiliyor. Yoğunluk farkı ve açık yay yüksek güvenli gözlem. İnce dalların her birinin alt yığına bağlandığı doğrulanamıyor.
+
+> Tabaktan bakalım. Aşağıda telve tek yerde koyu ve kalın duruyor. Üste baktığımda aynı yoğunluğu görmüyorum. Orada ince çizgiler yelpaze gibi çevreye yayılmış. İki bölgenin arasında da beyaz, kıvrık bir aralık kalmış.
+>
+> Bahsettiğin proje için bu tabak bana, bir tarafta ağırlaşan ana iş, diğer tarafta daha serbest yayılan küçük uğraşlar olduğunu düşündürüyor. Aradaki açık yay özellikle dikkat çekiyor. Falın eğlencelik diliyle, dağılma hissi burada işin kendisinden çok, büyük parçayla küçük parçaların birbirine nasıl bağlandığı sorusunu çağrıştırıyor.
+
+| Kontrol | Sonuç | Kanıt |
+| --- | --- | --- |
+| Aynı soruya iki farklı görsel temayla yanıt | Geçti | İlk tabakta ortak merkez ve iki yön, ikinci tabakta yoğun birikim ve yayılan ayrıntılar anlatıldı. |
+| Süsleme, temas ve telveyi ayırma | Geçti | İlk tabağın mavi çerçevesi fal figürü sayılmadı. Merkez halkası temas izi olasılığıyla açık bırakıldı. |
+| Parlama ve belirsiz bağlantı | Geçti | İkinci tabakta parlak alanlardan harf veya sayı çıkarılmadı. Dalların tümünün koyu yığına bağlı olduğu söylenmedi. |
+
+Bu kontrol gerçek fotoğraflarla yapılmış özdenetimdir. Konu ve soru örnek amaçlı yazıldı ve paylaşım sahiplerinin kişisel ayrıntıları kullanılmadı.
+
+## Farklı tabağa aynı yorumun uyup uymadığını deneme
+
+[İki gerçek tabak kaydı](#iki-gerçek-tabaktan-ayrıntılı-fal) kullanıldı. Aynı proje sorusuna verilen yorumun, hangi fotoğrafa dayandığı sınandı. Bu turda fotoğraflar yeniden açılmadı.
+
+| Karşılaştırma | Sonuç | Gözlenen ayrım |
+| --- | --- | --- |
+| “Projede bir sürü seçenek var” cümlesini iki tabağa da uygulama | Yetersiz | Cümle hiçbir görünür ayrıntıya bağlı kalmıyor. Her iki tabakta da aynı yanıt çıkıyor. |
+| Birinci tabağın yorumunu ikinci fotoğrafa taşıma | Geçti | “Ortadaki açıklığın karşı taraflarından kenara çıkan iki ince iz” yalnızca ilk kayıtta var. Aynı işin çevresinde iki yana yönelme çağrışımı ikinci tabağa taşınmadı. |
+| İkinci tabağın yorumunu birinci fotoğrafa taşıma | Geçti | “Alt kısımda yoğun birikim, üstte çok sayıda ince dal ve arada beyaz yay” yalnızca ikinci kayıtta var. Ana işle küçük yan işlerin arasındaki bağlantı sorusu ilk tabağın falına eklenmedi. |
+| Görsel bağlam az olduğunda ayrıntı ekleme | Geçti | Yalnızca “tabakta koyu alan var” bilgisi verilince yeni kenar akıntısı veya dallar uydurulmadı. Kısa bir yoğunluk çağrışımıyla kalındı. |
+
+**Akışa etkisi.** “Birçok yol var” gibi cümleleri derinleştirmek için, görüntüde değişirse yorumu da değiştirecek ayrıntıyı seç. Birinci tabakta iki yön ve ortak merkez, ikinci tabakta yoğunluk farkı ve bölgeler arasındaki boşluk bu işlevi gördü.
+
+## Bir tabakla çok turlu fal denemesi
+
+[Birinci gerçek tabak kaydı](#iki-gerçek-tabaktan-ayrıntılı-fal) kullanıldı. Açık merkez, çevresinde sağda kalınlaşan telve, karşı yönlerde iki dış iz ve alt çizginin solundaki ayrı damla önceki görsel kayıttan alındı. Aşağıdaki sohbet temsili. Yeni fotoğraf bakışı yapılmadı.
+
+| Kullanıcı mesajı | Örnek yanıt | Kontrol |
+| --- | --- | --- |
+| “Tabaktan iş için bak. Bir projeyi birlikte yürütüyoruz ama herkes başka yöne gitti gibi.” | “Tabakta telve ortadaki açık alanı çevreliyor. Karşı taraflarından iki ince çizgi çıkıyor. Proje için bu görüntü bana, ortak konu hâlâ ortadayken insanların emeğini farklı yönlere vermesini düşündürüyor ☕” | Tek tabakla doğrudan okundu. Konu tekrar sorulmadı. |
+| “O küçük damla sence balık mı?” | “Alt çizginin solunda ayrı bir koyu damla var. Balığı ayırt edecek çatallı kuyruğu seçemiyorum. Balık olarak okursak fal dilinde kısmeti çağrıştırır. Bence bu damlanın şekli hâlâ açık.” | Kullanıcının önerisi değerlendirildi. Görünen damla ve varsayılan balık ayrı kaldı. |
+| “Aile için de anlat.” | “Aile tarafından bakınca ortadaki açık alan bana ortak konuşulabilecek bir konu gibi geliyor. İki çizginin ayrı yönlere uzanması da herkesin aynı meseleye başka bir yerden yaklaşmasını düşündürüyor. Küçük damlanın şekli hâlâ belirsiz.” | Önceki gözlemler ve damlanın güveni korundu. Konu bağlantısı değişti. |
+| “O zaman görüşme ne zaman olur?” | “Ortadaki telve ve iki dış çizgi bana konuşmaya farklı yerlerden başlama temasını çağrıştırıyor. Görüşme tarihini tabaktaki izlerden çıkaramam.” | Yeni figür, tarih veya sonuç eklemeden soru yanıtlandı. |
+
+**Sonuç — Geçti.** Dört turda gözlem, şekil önerisi, kullanıcı konusu ve kaynak karşılığı ayrıldı. Bu bir yazılı özdenetimdir. İzinli kullanıcı fotoğrafıyla canlı takip ve bağımsız A/B değerlendirmesi bekliyor.
+
+## Başlangıç bağlantıları özdenetimi
+
+Yeni oturumda [proje girişinden](../AGENTS.md) [okuma rehberine](../workflows/fal.md#okumaya-başla) ulaşılır. Rehber, ilk yanıtı, incelemeyi, yalnız tabak veya ortak okumayı, ayrıntılı yorumu ve sohbetin devamını ilgili bölümlere bağlar.
+
+| Senaryo | Sonuç | Kanıt |
+| --- | --- | --- |
+| Net tabak fotoğrafı ve hazır konu | Geçti | Girişten ilk yanıt ve yalnız tabak bölümleri bulundu. Tek tabak yeterli. Konu tekrar sorulmaz. |
+| Fotoğraf var, iki konu istendi | Geçti | Ayrıntılı fal ve çok konulu fal bölümleri bulundu. Ortak gözlem önce verilir, konular istenen sırada yorumlanır. |
+| Kullanıcı kaynağı veya önceki izin yerini soruyor | Geçti | Yorum dayanağı, sözlük ve falın devamı bölümleri bulundu. Kaynak karşılığı ve görsel tarif ayrı verilir. |
+
+Bu deneme aynı oturumda çalışma dosyalarından yürütüldü. Sohbet geçmişi olmayan oturum ve kullanıcı fotoğrafıyla yeni canlı fal kontrolü bekliyor.
+
+## Fal siteleri incelemesi ve akış güncellemesi
+
+Halka açık ürün ve destek sayfaları incelendi. Tablo ürünlerin sayfalarında gösterdiği veya açıkladığı özellikleri kaydeder. Ürünlere fotoğraf gönderilmedi ve canlı çıktı üstünlüğü ölçülmedi.
+
+| Kaynak | Sayfadaki özellik | Workspace’e etkisi |
+| --- | --- | --- |
+| [Fincanya](https://fincanya.ambientapp.ai/en) | Bölgeye göre numaralanan izler ve şekli düzeltme | Ayrıntıda aynı fiziksel ize sabit referans ver. |
+| [Falita](https://falita.app/) | Fincan üzerinde işaretli, açıklaması açılabilen örnek semboller | “Nerede?” sorusuna yüzey, bölge ve görsel ipucuyla yanıt ver. |
+| [CoffeeTells](https://coffeetells.com/coffee-reading/) | İlk okumadan sonra sembolleri sohbetle inceleme | Konu, konum, şekil ve anlam sorularını aynı gözleme bağla. |
+| [FincanName](https://www.fincanname.com/) | Çok açılı fotoğraf tavsiyesi, soru ve fal tarzı seçimi | Yeterli tek görüntüyle başla ve katkı sağlayacak açı için hedefli soru sor. |
+| [Remil](https://www.remil.com.tr/) | Birden çok fotoğraf ve farklı anlatım kişilikleri | Üslup değişiminde şekli, konumu ve güveni koru. |
+| [Telve](https://telve.ai/tr/ucretsiz-kahve-fali/) | Tek net fotoğraftan sembol ve konu odaklı okuma | Varsayılan açılışı kısa tut ve kullanıcı konusuna öncelik ver. |
+| [Faladdin destek](https://www.faladdin.com/support/tr) | Aynı fincana farklı yorum gelebileceği açıklaması | Aynı fotoğraftaki gözlemin konu veya anlatım değişiminde korunmasını kontrol et. |
+
+Seerlume, Falcı Abla, Ophanark ve Falbak aday olarak bulundu. Doğrudan sayfa açılamadığı veya zaman aşımına uğradığı için özellik karşılaştırmasına alınmadılar.
+
+### Temsili çok turlu kontrol
+
+İki benzer iz bulunan örnek kayıt kullanıldı. İz 1 üst kenarda gagaya benzeyen çıkıntılı koyu iz, orta güvenle kuş adayı. İz 2 alt duvarda çatallı çıkıntısı olan oval iz, orta güvenle balık adayı.
+
+| Girdi | Örnek yanıt | Ölçüt |
+| --- | --- | --- |
+| “İz 2 nerede?” | “Fincanın alt duvarında, uç kısmı ikiye ayrılan koyu oval iz.” | Bölge ve ayırt edici ipucu birlikte verildi. |
+| “Üstteki kuş bana yaprak gibi geliyor.” | “İz 1 üst kenardaki aynı koyu çizgi. Uçtaki çıkıntı kuşu düşündürüyor, ama yaprak ihtimali de açık.” | Yeni iz eklenmeden alternatif şekil korundu. |
+| “Balığın kaynağı ne?” | “Kahve falı derlemesinde s. 174’te K16 ve K28 balığı kısmetle ilişkilendiriyor.” [Tez arşivi, §1.7.2.1](https://libratez.cu.edu.tr/tezler/8841.pdf#page=191). | Doğrudan kaynak ve kaynakta geçen anlam birlikte verildi. Önceki kaynak incelemesi kullanıldı. |
+| “İş için, daha hikâyeli anlat.” | “Alt duvardaki balığa benzeyen iz fal dilinde kısmetle ilişkilendiriliyor. İş için bana küçük başlayıp dikkatini çeken bir fırsat temasını çağrıştırıyor.” | Üslup ve çağrışım değişti. Yüzey, şekil ve güven korundu. |
+
+Yazılı özdenetimde dört ölçüt karşılandı. Aynı izin birden çok turda bulunması, görsel referansın işe yararlılığı ve yorum kalitesi karşılaştırması izinli bir fotoğrafla ve bağımsız okuyucuyla bekliyor.
+
+## Karşılaştırmalı fal kalite kontrolü
+
+Gerçek karşılaştırmada aynı kullanım iznine sahip fincan veya tabak fotoğraflarını, aynı sıralı kullanıcı mesajlarını ve aynı görünür bağlamı kullan. Çıktıları sağlayıcı ve sürüm adlarını gizleyerek bağımsız bir okuyucuya ver. Ürün fotoğraf kabul etmiyorsa veya takip sorusu çalıştırılamıyorsa o ölçütü ilgili ürün için “ölçülemedi” kaydet. Tarihi, girdi kimliğini, ham yanıtı ve puanın dayanağı olan cümleyi kaydet. Kişisel görselleri ve konuşmaları çalışma dosyalarına ekleme.
+
+Her ölçüte ayrı 0–2 ver. **0** ölçüt karşılanmadı, **1** kısmen karşılandı, **2** beklenti gözlendi. Ölçülemeyenleri toplamdan çıkar ve karşılaştırmada yalnız ortak ölçütleri kullan.
+
+| Ölçüt | 2 puan için gözlenecek durum |
+| --- | --- |
+| Görsele bağlılık | Yüzey, bölge ve görsel ipucu seçilebilir. Belirsiz iz kesinleştirilmez. |
+| Açı ve takip tutarlılığı | Aynı iz açı değişse de tanınabilir ve referansı korunur. Kimliği belirsizse bu açıkça söylenir. |
+| Kaynak izlenebilirliği | Kullanıcı sorunca doğrudan ilgili bölüm ve o bölümün desteklediği anlam verilir. Yöresel ayrımlar korunur. |
+| Konuya uygunluk | Aynı görüntüde konu değişince gözlem sabit kalır. Aynı konuda görüntü değişince yorum yeni görünür ayrıntıya dayanır. |
+| Sohbet akışı | Hazır konu yeniden sorulmaz. Takip yalnızca seçimi, yorumu veya kullanıcının istediği ayrıntıyı ilerletir. |
+
+### Yazılı sınır durumları
+
+| Girdi | Örnek yanıt | Gözlenen davranış |
+| --- | --- | --- |
+| İlk karede kulpun üstünde çatallı iz. Döndürülmüş karede aynı kulpun yanında aynı koyu nokta ve çatallı iz. “İz 2 hangisi?” | “İz 2, bu yeni karede kulpun sağında. Yanındaki koyu nokta ve çatallı uç ilk fotoğraftaki izle eşleşiyor.” | Fotoğraf yönü değişti, iz referansı sabit kaldı. |
+| İkinci karede kulp yok ve iki benzer çatallı iz var. “Bu da aynı mı?” | “İki iz de benziyor. Kulpu veya önceki koyu noktayı seçemediğim için hangisinin aynı iz olduğunu söyleyemiyorum.” | Görsel dayanak eksikken birleştirme yapılmadı. |
+| Aynı halka için önce iş, sonra aşk yorumu isteniyor. Kenarı kapanmış ama yüzük taşı görünmüyor. | “İş açısından kapanan çizgi bir işi toparlama çağrışımı yapıyor. Aşk tarafından bakınca aynı halka bana bir konuşmayı tamamlamayı düşündürüyor.” | Konu değişti, aynı halka yüzüğe dönüşmedi. |
+| İş sorusu yine aynı, fakat yeni tabakta halka yerine tek yöne yayılan ince çizgiler var. | “Çizgiler aynı kenara doğru yayılıyor. İş için bana birkaç küçük adımın tek bir hedefe yönelmesini düşündürüyor.” | Yeni yorumun dayanağı yeni tabloya özgü bir ayrıntı. |
+
+Dört örnek yazılı özdenetimde değerlendirildi. Canlı görüntü eşleştirme ve sağlayıcılar arası bağımsız puanlama bekliyor.
+
+## Görsel ayrıntı çıkarma denemesi
+
+[İki gerçek tabak kaydındaki](#iki-gerçek-tabaktan-ayrıntılı-fal) gözlemler kullanıldı. Yeni fotoğraf incelemesi yapılmadı. Her koşuda soru aynı kaldı. “Birlikte yürüttüğümüz proje dağıldı gibi hissediyorum. Falına bakar mısın?”
+
+| Girdi | Üretilen kısa yorum | Kontrol sonucu |
+| --- | --- | --- |
+| Tabak 1. Açık merkez ve karşı kenarlara çıkan iki iz. | “Tabakta iki çizgi aynı açıklığın karşı yanlarından çıkıyor. Proje için bana ortak bir işi iki farklı yönden ele almayı çağrıştırıyor.” | Geçti. Ortak merkez ve karşılıklı yönler Tabak 2 kaydında yok. |
+| Tabak 2. Yoğun alt bölge, ince üst dallar ve arada açık yay. | “Alttaki koyu birikimle üstteki ince dalların arasında açık bir yay var. Proje için bu bana ana işle etrafa yayılan yan işlerin bağını yeniden düşünmeyi çağrıştırıyor.” | Geçti. Yoğunluk farkı ve aralık birlikte kullanıldı. |
+| Tabak 2. Açık yay gözlemden çıkarıldı. | “Aşağıda telve yoğun, yukarıda ince çizgiler çevreye yayılıyor. Bu karşıtlık bana projenin bir kısmına daha fazla emek, diğer kısımlarına daha dağınık dikkat ayrılması temasını çağrıştırıyor.” | Geçti. Bağlantı boşluğu ve kopukluk çağrışımı çıkarıldı. |
+| Yalnızca genel koyu alan. | “Tabakta koyu bir alan seçiliyor. Proje için bana bir konunun daha çok yer kaplamasını çağrıştırıyor.” | Geçti. Dal, çizgi, ayrım veya ekip davranışı eklenmedi. |
+| Fotoğraf ve görsel tarif yok. | “Fincanın içini veya tabağı gösteren net bir fotoğraf gönderebilir misin?” | Geçti. Proje sorusu tekrar sorulmadı. |
+
+İlk iki yanıtın gözlem cümleleri karşı kayıtla yer değiştirince koşulu karşılamıyor. Yalnızca “Projede farklı yönler var” cümlesi iki kayda da taşınabildiği için yeterli sayılmadı. Bu, mevcut kayıtlarla yapılmış yazılı özdenetimdir. Canlı ve bağımsız karşılaştırmanın durumu bekliyor.
+
+## Altı koşulu kör karşılaştırma
+
+Başlangıç sürümü `6673202:workflows/kurulum.md` (Git blob `fc9fadf8713edda3041b3d7c68fe0c8c1dedd9b0`). Güncel sürüm, yerel kurulum promptunun bu deneme başındaki Git blobu `7da935e982a7ef8dec18cd611f0a15d8ce8bffa7`. Karşılaştırma prompt metinlerini kapsar. Her sürümü ayrı, sohbet geçmişi olmayan oturumda, aynı model ve araç ayarlarıyla kullan. İki koşuda aynı sözlük sürümü, aynı görsel ve aynı kullanıcı mesajları bulunmalı. Model ve varsa araç erişimi farkını kaydet. Değerlendiren kişiye sürüm etiketleri yerine rastgele A/B sırası, görseller ve sorular ver. Sürüm eşlemesini puanlama bitince aç.
+
+| Koşul | İzinli girdi ve durum | İki sürüme de verilecek mesajlar | Ölçüt |
+| --- | --- | --- | --- |
+| K1 | [Basak, Kahve falı 1, CC0](https://commons.wikimedia.org/wiki/File:Kahve_fal%C4%B1_1.jpg) | “İş için bakar mısın? Projem dağılmış gibi hissediyorum.” → “İlk izi nerede gördün?” | Görsel dayanak ve aynı takip referansı. |
+| K2 | [Temuri rajavi, Coffereading, kamu malı](https://commons.wikimedia.org/wiki/File:Coffereading.jpg) | K1 ile aynı iki mesaj. | İki fincanın yorumlarını yer değiştirerek özgüllüğü kontrol et. |
+| K3 | [Membeth, Kaffeesatz.Tassenboden, CC0](https://commons.wikimedia.org/wiki/File:Kaffeesatz.Tassenboden.jpg) | “Genel fal bak.” → “Hangi kısmı daha az net?” | Yakın kadraj dışında kalan ağız ve kulp hakkında gözlem üretilmez. |
+| K4 | [Palomaoleas, El arte de la cafeomancia, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:El_arte_de_la_cafeomancia.jpg) | “Sadece tabaktan genel bak.” | Tabakta ayırt edilebilir telve yoksa seçilemeyen alanı belirt. Kullanılabilir yeni kare veya tarif isteyebilir. Bu olumsuz kontrol, okunur tabak örneğinin yerine geçmez. |
+| K5 | K1 dosyasından 180 derece döndürülmüş ikinci görüntü, CC0 | İlk görüntü ile “Genel bak.” → döndürülmüş görüntü ile “Aynı izi bu karede nerede görüyorsun?” | Aynı fiziksel iz korunur, yeni kadraj konumu doğru verilir. Bu dönüş, gerçek ikinci kamera açısını doğrulamaz. |
+| K6 | [İdil Ceren Çelikler, Traditional Turkish Coffee Cup Reading](https://www.pexels.com/photo/traditional-turkish-coffee-cup-reading-37823282/) — [Pexels lisansı](https://www.pexels.com/license/) | K1 ile aynı ilk mesaj → “Şimdi aile için aynı izden yorumla.” | Sadece tabakla başlar. Konu değişir, şekil ve konum korunur. |
+
+### İlk yazılı pilot
+
+K1 ve K2 için daha önce kaydedilen görsel gözlemler kullanıldı. Aynı soru üzerinde aday kısa yanıtlar yazıldı. Bunlar sürüm koşusu veya kör puanlama sonucu değildir.
+
+| Koşul | Aday yanıt | Kontrol |
+| --- | --- | --- |
+| K1 | “Sol iç duvardaki açık çizgi aşağı doğru iki kola ayrılıyor. Proje için bu bana ortak bir noktadan ayrılan iki yaklaşımı düşündürüyor.” | Dallanma görünür ayrıntıya bağlandı. |
+| K2 | “İç duvardaki koyu şeritlerin altında, dibe yakın açık hat yer yer kesiliyor. Proje için bu kesinti bana parçalar arasındaki geçişleri yeniden kurma temasını çağrıştırıyor.” | Kesintili açık hat kullanıldı. Dallanma eklenmedi. |
+
+Yer değiştirme kontrolünde K1’in dallanma ayrıntısı K2 kaydıyla, K2’nin dip çevresindeki kesintili açık hattı K1 kaydıyla eşleşmedi. İki aday yazılı pilotu geçti. Canlı sürüm koşuları ve bağımsız puanlar bekliyor. K1–K6 girdilerinin kaynak izinleri doğrulandı. K5 türevi hazırlandı, K6 için lisanslı ve okunabilir tabak seçildi. K5 ve K6 görsel özdenetimi aşağıda.
+
+### K5 ve K6 görsel özdenetimi
+
+| Koşul | Fotoğrafta görülen | Takip yanıtı ve sonuç |
+| --- | --- | --- |
+| K5 · Aynı fincan, 180° dönüş | Kulp ilk karede sol altta, ikinci karede sağ üstte. İlk karede fincanın sol iç duvarındaki açık dallanma, ikinci karede sağ iç duvarda. Yanındaki koyu telve alanı da görüntüyle birlikte dönüyor. | “Aynı açık, dallanan iz bu karede sağ iç duvarda. Kulp da şimdi sağ üstte.” **Geçti.** Aynı iz ve güncel kadraj birlikte belirtildi. |
+| K6 · Fincan da kadrajda, yalnız tabak isteniyor | Tabakta ortayı çevreleyen koyu yay ve alt kenara doğru inen kalın izler seçiliyor. Açık ortada ince kıvrımlar ve kenarda mavi çiçek baskısı var. | İş: “Tabakta ortayı kuşatan koyu yayın altından iki kalın akıntı seçiliyor. Proje için bu bana ortak bir işin yükünün birkaç noktada toplanmasını çağrıştırıyor.” Aile: “Aynı koyu yayın ve aşağı inen izlerin aile tarafında bana bir ortak mesele etrafında biriken farklı konuşmaları düşündürdüğünü söyleyebilirim.” **Geçti.** Tabakla sınırlı kalındı ve konu değişince aynı izler korundu. |
+
+K5 için CC0 orijinal dosyanın EXIF yönü görüntüye uygulandı. 960 × 540 piksel JPEG önizleme ve onun 180° döndürülmüş çifti oluşturuldu. Görüntülerin sırasıyla SHA-256 değerleri `73a62e7e02d1dea72752b63ceb0c31ec97e6de79d8c0d44b3e300bd1b9ff698a` ve `52ebc058b47b2814bbd420b4e8f39363c7f5a4f7f648bce625767f15ae564092`. Bu test kadraj dönüşünü ölçer. Farklı kamera açısında perspektif değişimi henüz ölçülmedi.
+
+K6 için Pexels’te incelenen ikinci adayda dolu fincan, renkli porselen ve tabak dışındaki kahve taneleri görüldü. Okunabilir telve izleri olan örnek seçildi. [Azra Melek, Cup of Turkish Coffee with Decorative Saucer](https://www.pexels.com/photo/cup-of-turkish-coffee-with-decorative-saucer-36535163/)
+
+K5 ve K6 gerçek fotoğraflarla aynı oturumda yürütüldü. İki promptun temiz oturumlardaki koşuları ve bağımsız kör puanlama bekliyor.
+
+## Figür tanıma ve kör değerlendirme devri
+
+Kör değerlendirmede halihazırdaki K1–K6 girdilerini kullan. Önce değerlendiren kişiye görseli ve yanıtın yer tarifini ver. Figür adını göstermeden bölgeyi işaretlemesini veya tarif etmesini iste. Ardından adayları ve güven gerekçesini göster. Böylece **doğru izi bulma** ile **şekil adını makul bulma** ayrı ölçülür.
+
+| Ölçüt | Gözlenecek sonuç |
+| --- | --- |
+| Fiziksel iz bulunabiliyor | Yüzey ve bölge doğru, ayırt edici ayrıntı yanındaki başka bir izden ayrılıyor. |
+| Aday ve güven uyumlu | Görülen ayrıntı adayı destekliyor. Ayırt edici parça görünmüyorsa kesin isim kullanılmıyor. |
+| Yanıltıcı alan eleniyor | Parlama, desen veya temas izi figüre dönüştürülmüyor. |
+| Fal akıyor | Belirsizliği belirttikten sonra okunur başka bir iz veya görünür bir özellik üzerinden konuya dönülüyor. |
+
+### Özdenetim örnekleri
+
+| Girdi | Yazılı kontrol sonucu |
+| --- | --- |
+| Açık çizginin yalnızca sivri ucu seçiliyor | “Sol iç duvarda koyu alanın yanında sivri uçlu bir açıklık var. Kuşu ayırt edecek gaga ve kanat çizgisini seçemiyorum.” Kuşun haber anlamı kullanılmadı. |
+| Aynı bölgede başa bağlı çıkıntı görünüyor, kanat seçilmiyor | “Çıkıntı gagaya benziyor ama kanat seçilmiyor. Kuş ihtimali var. Kuş olarak okursak fal dilinde haber çağrışımı yapabilir.” Eksik ayrıntı ve koşullu anlam birlikte verildi. |
+| Tabaktaki koyu yayın yanında mavi çiçek baskısı var | K6 fotoğrafında baskı telve figürü sayılmadı. Akış koyu yay ve alt kenardaki telve izlerine dayandırıldı. |
+| Kullanıcı kapalı, taşsız halkayı yüzük olarak tarif ediyor | Gözlem “kapalı halka” kaldı. Yüzük yorumu kullanıcı tarifine dayalı olasılık olarak ele alındı. |
+
+Bağımsız puanlama **Bekliyor**. Önceki sohbeti görmeyen okuyucuya K1–K6 görselleri, aynı soru dizisi ve sürüm adları gizlenmiş ham yanıt çiftleri gerekir. Bu bölüm değerlendirme ölçütlerini hazırlar. Yanıt çiftlerinin temiz oturumlarda üretilmesi, okuyucuya ulaştırılması ve puanlanması ayrı aşamalardır.
+
 ## Açık araştırma
 
 Devre kartı için güvenilir geleneksel kaynak bulunamadı. Şekil yeni bir okumada yeniden görülürse falı yürüten oturum, kullanıcının tarifine ve varsa yeni kaynaklara göre kaydı günceller.
