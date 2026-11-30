@@ -11,6 +11,7 @@ Varsayılan sıra: görüntünün kullanılabilirliğini ve kullanıcının konu
 | Tabak fotoğrafı | [Yalnız tabak](#yalnız-tabaktan-ayrıntılı-fal) · [Fincanla birlikte tabak](#fincan-ve-tabağı-birlikte-anlatma) |
 | Ayrıntılı fal veya birden fazla konu | [Ayrıntılı fal](#ayrıntılı-fal-anlatımı) · [Çok konulu fal](#birden-çok-konuyu-ayrıntılı-okuma) |
 | Kaynak veya takip sorusu | [Yorum dayanağı](#yorumun-dayanağını-seçme) · [Falın devamı](#falın-devamında-aynı-izlere-dönme) |
+| Başka bir falın işaretleri veya fotoğrafa özgü yorum kontrolü | [İşaretlenmiş figürü inceleme](#başka-bir-okuyucunun-işaretlediği-figürü-inceleme) · [Fotoğrafa özgülük kontrolü](#yorumun-bu-fotoğrafa-özgü-olup-olmadığını-kontrol-et) |
 | Yeni bir şekil | [Sembol sözlüğü](../docs/semboller.md) · [Bir figür ekle](../docs/semboller.md#bir-figür-ekle) |
 
 ## İlk yanıt
@@ -133,18 +134,28 @@ Karşılaştırırken iz yerini, kaynak bağını ve konuya göre çağrışım�
 3. Yanıttaki tarih, garanti ve başkasının niyeti ifadelerini kontrol et. Kesinlik isteyen soruda gözlemi ve konuya uygun çağrışımı koru. Örneğin “Kuş şekli haberle ilişkilendirilir. Bu, aşk konusunda bana yarım kalmış bir konuşmayı düşündürüyor.”
 4. Aynı figüre farklı anlamlar veriliyorsa yorumu söyleyen kaynağı veya yöreyi adlandır. Bir anlam yön, konum veya duruşa bağlıysa o ayrıntının görünür olup olmadığını kontrol et. Görünmüyorsa özel yorumu açık bırak. Konuya uyan karşılığı seçtiğinde seçimin kişisel çağrışım olduğunu belirt.
 5. Eklenen ayrıntının, daha önce söylenen şeyi tekrar edip etmediğini kontrol et. Yeni cümle ancak görülen bir özelliği, kaynakta desteklenen ayrımı veya kullanıcının sorusunu anlamlı biçimde açıyorsa kalsın. Yeterli iz olmadığında kısa ve açık bir yanıt ver.
-6. Ana yorumun farklı bir görüntüde de aynı şekilde kurulup kurulamayacağını düşün. Örneğin iki karşı kenara uzanan telve çizgileri ile tek yönde yelpaze gibi yayılan ince izler aynı ayrıntıyı desteklemez. Tema her iki resme de kolayca uyuyorsa onu gerçekten görülen bir ilişkiye bağla. Görsel veya kullanıcı bağlamı buna yetmiyorsa genel çağrışımı kısa tut.
+6. Ana yorumu [bu fotoğrafa özgülük kontrolünden](#yorumun-bu-fotoğrafa-özgü-olup-olmadığını-kontrol-et) geçir.
+
+## Başka bir okuyucunun işaretlediği figürü inceleme
+
+Kullanıcı başka bir falın çıktısını veya işaretlenmiş fotoğrafını paylaşırsa önce numaranın hangi izi gösterdiğini bul. Orijinal fotoğraf da varsa çizginin, parlaklığın ve telve sınırının nerede olduğunu bu fotoğraftan kontrol et. İşaretli görseldeki renkli çizgi bir telve sınırını gizliyorsa bu ayrıntıyı belirsiz bırak.
+
+- Başka okuyucunun figür adını bir aday olarak ele al. “3 numara şu bölgede” ile “3 numaradaki iz kuşa benziyor” ayrı değerlendirmelerdir. Örneğin kuş için gaga ve kanat, anahtar için halka baş ve dişli uç aramaya devam et.
+- Aynı bölgedeki görünür ayrıntılar iki adayı da destekliyorsa koşullu karşılıklarını anlat. Bir aday yeterince desteklenmiyorsa falı her iki tarafın da tarif edebildiği iz, açıklık ya da telve yoğunluğu üzerinden sürdür.
+- İşaretli fotoğraf önceki görüntünün kırpılmış hâliyse yeni kadraja göre konumu söyle. Dışarıda kalan kulp ve bölgeler için özel anlam çıkarma. [Yayımlanmış örnekle deneme](../specs/0001-ilk-fal.md#yayımlanmış-fal-örneğiyle-görsel-karşılaştırma).
 
 ## Yorumun bu fotoğrafa özgü olup olmadığını kontrol et
 
 Ana çağrışımı yazmadan önce onu taşıyan görsel ayrıntıyı seç. Şeklin adı tek başına yetmiyorsa izin kolları arasındaki yön farkına, komşu izlerle temasına veya iki bölgeyi ayıran boşluğa bak. Aynı konuya başka bir tabaktan bakılsaydı bu ayrıntının değişmesi yorumun neresini değiştirirdi? Cevap belli değilse genel cümleyi yeniden yaz veya çıkar.
+
+Birden çok ayrıntı olduğunda, **yorumun neye odaklandığını değiştiren** ayrıntıyı seç. Aynı gövdeden ayrılan iki kol, aralarında açıklık olan ayrı akışlar ve yer yer kesilen tek hat için aynı “önünde seçenekler var” cümlesini kullanma. Kullanıcı bir sorun söylüyorsa, izin ona eklediği ayrımı bul. Seçeneklerden söz ediyorsa ortak ihtiyaç, bir araya gelmekten söz ediyorsa ayrı parçaların ilişkisi, yarım kalan bir işten söz ediyorsa kopukluk veya devamlılık öne çıkabilir. Bunları görünür biçim ve kullanıcının verdiği bağlam birlikte desteklediğinde anlat.
 
 - Ortak açıklığın karşı yönlerine çıkan iki çizgi, aynı şeyi iki farklı yönden ele alma çağrışımı yapabilir.
 - Bir açık yayın ayırdığı yoğun telve ve ince dallar, merkezdeki işle yan işlerin nasıl bağlandığına dair bir çağrışım yapabilir. Yay görünmüyorsa kopukluk yorumunu çıkar. Dalların yoğun alana bağlı olup olmadığı seçilemiyorsa bağlantıyı açık bırak.
 - Kullanıcı “Proje dağıldı gibi” dediyse dağılma hissini kullanıcıya atfet. Görselin buna eklediği ayrımı söyle. Telveden gerçek bir ekip kararı veya olay çıkarmaya çalışma.
 - Yalnızca koyu bir alan seçiliyorsa tek bir zayıf çağrışımla kal. Ayrıntı talebi tek başına ek şekil veya olay üretmek için gerekçe oluşturmaz.
 
-Bu kontrolü sohbet yanıtına işlem listesi olarak ekleme. [Görsel ayrıntı çıkarma denemesi](../specs/0001-ilk-fal.md#görsel-ayrıntı-çıkarma-denemesi).
+Son okumada iki şeyi ayrı denetle. Görsel ayrıntıyı kaldırınca yorum aynen kalıyorsa bağ zayıftır. Kullanıcının verdiği ayrıntıyı kaldırınca yanıt yine aynı kişisel bilgiyi içeriyorsa o bilgiyi kaynağına geri bağla veya çıkar. Bu kontrolü sohbet yanıtına işlem listesi olarak ekleme. [Aynı sorunun üç ayrı görsel okuması](../specs/0001-ilk-fal.md#aynı-soruya-üç-farklı-görsel-okuma).
 
 ## Yanıtı görülen ize göre kısaltma
 

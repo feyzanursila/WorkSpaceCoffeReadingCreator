@@ -813,6 +813,54 @@ Kör değerlendirmede halihazırdaki K1–K6 girdilerini kullan. Önce değerlen
 
 Bağımsız puanlama **Bekliyor**. Önceki sohbeti görmeyen okuyucuya K1–K6 görselleri, aynı soru dizisi ve sürüm adları gizlenmiş ham yanıt çiftleri gerekir. Bu bölüm değerlendirme ölçütlerini hazırlar. Yanıt çiftlerinin temiz oturumlarda üretilmesi, okuyucuya ulaştırılması ve puanlanması ayrı aşamalardır.
 
+## Aynı soruya üç farklı görsel okuma
+
+Üç gerçek görüntünün kayıtlı gözlemleri, aynı yeni temsili soru için kullanıldı. “İşlerimizi birlikte yürütüyoruz ama son zamanlarda toplantılar uzuyor. Bir sonraki görüşme için ne çağrıştırıyor?”
+
+| Görüntü | Örnek fal | Yorumu değiştiren ayrıntı |
+| --- | --- | --- |
+| [Açık çizgisi çatallanan fincan](#gerçek-fotoğraf-özdenetimi) | “Sol iç duvardaki ince açıklık tek bir çizgi olarak başlayıp aşağıda kollara ayrılıyor. Fal dilinde çatallanan yol seçeneklerle ilişkilendirilir. Bahsettiğin toplantıları düşününce bana, aynı başlığa başlayıp konuşma içinde ayrı konulara açılma hâlini çağrıştırıyor. Falın odağı bence o ilk ortak başlık.” | Kollar ortak bir gövdeden çıkıyor. Çağrışım, aynı başlıktan açılan konuşmalarla sınırlı. |
+| [Yoğun alt bölgesi ve açık yayı olan tabak](#iki-gerçek-tabaktan-ayrıntılı-fal), ikinci fotoğraf | “Tabakta aşağıda telve koyu bir yerde toplanmış. Üst tarafta ince çizgiler çevreye yayılıyor. Arada açık, kıvrık bir boşluk var. Senin toplantılarına bağlayınca bana konuşulan küçük ayrıntılarla asıl ele alınacak işin arasındaki mesafeyi düşündürüyor. Bu tabakta benim gözüme en çok takılan şey o aralık.” | Görünen aralık, ana iş ile yan başlıklar arasındaki ilişkiye odaklanmayı sağlıyor. Dalların birikime bağlı olduğu varsayılmadı. |
+| [Dip çevresinde kesintili açık hat olan fincan](#parlama-ve-açık-iz-denemesi) | “Dip çevresinde açık bir çizgi izleniyor. Yer yer kesiliyor, parlayan kısmında nasıl devam ettiği seçilmiyor. Bahsettiğin toplantılar için bu bana, bir konu üzerinde ilerleyişin ara ara durması ve konuşmanın kaldığı yeri yeniden bulması hissini çağrıştırıyor.” | Kesinti gözlemi, farklı seçeneklerden çok konuşmanın devamlılığına bağlandı. Parlama altında kapalı bir çember kurulmadı. |
+
+| Değiştirilen ayrıntı | Beklenen ve gözlenen düzeltme | Durum |
+| --- | --- | --- |
+| İlk fincanın ortak gövdesi gizlendi. | “Aynı başlıktan açılan konuşmalar” çıkarıldı. Seçilebilen ayrı çizgiler tarif edildi. | Geçti |
+| İkinci fotoğrafın iki bölgesi arasındaki açık yay gözlemden çıkarıldı. | “Aradaki mesafe” çıkarıldı. Yalnızca koyu birikim ile ince, yaygın çizgiler karşılaştırıldı. | Geçti |
+| Üçüncü fincanda kesintilerin görünmediği varsayıldı. | Duraklama çağrışımı çıkarıldı. Parlamanın örttüğü bölümden devamlılık sonucu çıkarılmadı. | Geçti |
+| Kullanıcının toplantıların uzadığı bilgisi kaldırıldı. | Toplantı ayrıntısı yanıttan çıkarıldı. Şekiller aynı kaldı ve “genel fal” için daha açık uçlu çağrışımlar kullanıldı. | Geçti |
+
+Görüntüler bu turda yeniden açılmadı. Üç okuma ve ayrıntı çıkarma denemeleri aynı oturumda yazılı özdenetimdir. Yeni fotoğrafla canlı sohbet ve bağımsız okuyucu değerlendirmesi bekliyor.
+
+## Fal siteleri taramasının genişletilmesi
+
+30 Kasım 2026. [Önceki yedi hizmet](#fal-siteleri-incelemesi-ve-akış-güncellemesi) üzerine yedi yeni açık ürün sayfası incelendi. Bu taramada fotoğrafla kahve falı, sembol rehberi, görsel işaretleme ve falın devamındaki sohbet özellikleri arandı. Sayfadaki açıklamalar, hizmetlerin canlı çıktı kalitesini göstermez. Seerlume erişim hatası verdi. Binnaz ve Fal Sepeti’nin sayfalarına bu taramada erişilemedi. Baltafide yapım aşamasında göründü. Bu dört adres içerik karşılaştırmasına alınmadı.
+
+| Yeni incelenen hizmet | Açık sayfada doğrulanan bilgi |
+| --- | --- |
+| [Fallaa](https://fallaa.com/kahve-fali/) | Tek net fotoğrafla başlama, isteğe bağlı ek açı ve tabak rehberi erişilebilir. Yanıt üretmek için üyelik isteniyor. |
+| [Fincan](https://fincan.ai/) | Konu seçimini, sembol kütüphanesini ve ücretli plandaki takip sorularını açıklıyor. |
+| [Fal Cafe](https://fal.cafe/) | Sayfa birden çok fotoğraf için yükleme alanı gösteriyor. |
+| [ReadMyCupAI](https://readmycupai.com/) | Fotoğrafı tarif etme ile fal yorumunu ayrı adımlar olarak açıklıyor. Sembol kılavuzları konumu ve komşu şekilleri ele alıyor. |
+| [Felek](https://felek.app/) | Açık sayfada tam bir örnek paragraf var. Koyu alan, açık hat ve küçük izi tek akışta ele alıyor. Örnekten fotoğraftaki her şeklin yeri bağımsız olarak doğrulanamadı. |
+| [Telvera](https://www.telvera.app/en/) | Fotoğraf üzerinde şekil adaylarını işaretlemeyi ve bir şeklin farklı yorumlara açık olduğunu anlatıyor. |
+| [FalAstry](https://www.falastry.com.tr/) | Birden çok açıyı, kulp referansını ve yorum üslubunu ürün seçeneği olarak açıklıyor. |
+
+## Yayımlanmış fal örneğiyle görsel karşılaştırma
+
+[Fincanya’nın açık örneği](https://fincanya.ambientapp.ai/en) hem numaralı görsel hem de figür listesi sunuyor. Örnekteki kırpılmış fotoğraf, önceden incelenen [Temuri rajavi’nin kamu malı fincan fotoğrafındaki](https://commons.wikimedia.org/wiki/File:Coffereading.jpg) dip çevresi ve telve düzeniyle görsel olarak eşleşiyor. İşaretlenmiş ve işaretsiz görsel tarayıcıda açıldı. Yayımlanan işaretlerle Workspace’in gözlemi, canlı ürün koşusu ve genel sıralama dışında, yalnızca bu fotoğraf üzerinde karşılaştırıldı.
+
+| Kontrol | Yayımlanan örnek | Workspace değerlendirmesi |
+| --- | --- | --- |
+| Yeri tarif edebilme | Numaralarla sekiz şeklin yeri işaretleniyor. | Bu yöntem, kullanıcı “hangisi?” dediğinde hızlı ve anlaşılır. Workspace için aynı bölgeyi numara, kadraja göre konum ve ayırt edici bir komşu izle tarif etme denendi. |
+| 3 numaralı kuş | Görüntünün üst iç duvarında kuş adı veriliyor. | Üst iç duvarda birbirine yakın açık ve koyu çizgiler var. Ayrı gaga ve kanat birlikte ayırt edilemedi. Kuş olasılığı ve haber yorumu koşullu bırakıldı. |
+| 1 numaralı anahtar | Görüntünün sağ alt tarafında anahtar adı veriliyor. | Sağ altta koyu telve arasında ince açık çizgiler seçiliyor. Anahtar başı ile dişli ucun tek ize bağlı olduğu doğrulanamadı. Anahtara özgü çözüm yorumu kullanılmadı. |
+| Kulp referansı | Açık örnek kırpımında kulp görünmüyor. | Kadrajın sağı ve solu kullanılabiliyor. Kulba göre anlam ancak kulpu gösteren tam kare varsa değerlendiriliyor. |
+
+**Örnek takip.** “3 numaraya kuş denmiş. Ne düşünüyorsun?” → “3 numara görüntünün üst iç duvarındaki açık çizgilerin üzerinde. Şekli kuşa benzetmek mümkün. Gaga ile kanadı ayrı seçemiyorum. Kuş diye okursak fal dilinde haber çağrışımı var. Bu karede daha belirgin olan şey, dip çevresindeki açık hattın yer yer kesilmesi.”
+
+**Özdenetim sonucu.** İşaretin bulunması, şeklin doğrulanması ve anlamı üç ayrı adımda ele alındı. Felek’in açık örneğindeki akıcı anlatım ile Fincanya’nın numaralı işaretleri farklı güçlü yönler olarak görüldü. Canlı hizmetlerin aynı fotoğraf ve soruda bağımsız puanlaması yapılmadı. Bu örnek, yalnızca Workspace’in eklediği görsel kontrolü gösteriyor.
+
 ## Açık araştırma
 
 Devre kartı için güvenilir geleneksel kaynak bulunamadı. Şekil yeni bir okumada yeniden görülürse falı yürüten oturum, kullanıcının tarifine ve varsa yeni kaynaklara göre kaydı günceller.
