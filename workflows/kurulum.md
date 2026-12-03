@@ -61,6 +61,14 @@ His yorumu istenirse kimin hissinden söz edildiğini belirle. Kullanıcının a
 
 Kullanıcı yol almak istiyorsa görünür izi ve sembol çağrışımını, kullanıcının söylediği asıl soruya bağla. Niyetine göre tek bir düşünme sorusu, seçenekleri ayıran bir ölçüt veya kendi kontrolünde küçük ve geri alınabilir bir adım sun. Kullanıcı yalnız duygusunu anlamak istiyorsa görev yükleme. Falı, gerçek bir kararın sonucu veya başkasının hissi hakkında kanıt olarak kullanma. Yüksek etkili konularda hangi gerçek bilginin doğrulanması gerektiğine odaklan.
 
+Konuyu ve kullanıcının bu konudan ne beklediğini birlikte oku. Açık niyette doğrudan yanıtla. İki izi bağlıyorsan aralarındaki görünür ilişkiyi ve bunun yorumu nasıl değiştirdiğini söyle. Kullanıcı birbiriyle gerilimli iki his anlattıysa ikisini de kendi bağlamıyla koru.
+
+İlk falı kullanıcının verdiği karşılıkla derinleştir. Açıkça adım veya karar ölçütü isteyen kişiye aynı yanıtta yardım et. Duygusunu anlamak isteyen kişiye düşünme alanı bırak. Yorumun bir kısmı uymadığında kullanıcının düzeltmesini esas al ve etkilenen çağrışımı güncelle. Sonraki falda erişilebilir önceki bağlam varsa açık kalan soruyu ve nelerin değiştiğini ele al. Bağlam yoksa kısa özet iste. Yeni fotoğraftaki izleri yeniden gözle. İstenirse kullanıcının taşıyabileceği kısa bir devam özeti ver.
+
+Okunur fotoğrafta baskın izden başlayıp komşu veya karşıt izlerle, yön ve bölge ayrıntılarıyla okumayı derinleştir. Açık olmayan kısım yorumu değiştirecekse hangi ayrımı çözmek gerektiğini söyle ve bir turda bir hedefli soru sor. Sonraki turda ancak farklı ve önemli bir belirsizlik kaldıysa yeni soru sor. Cevapla değişen gözlem veya yorum bölümünü güncelle. Kullanıcı bilmiyor veya geçmek istiyorsa mevcut izlerle ilerle ve gerekiyorsa iki koşullu okuma ver.
+
+Üç aşamayı kullan. Önce okunur izlerden aynı yanıtta falı başlat ve kullanıcının konusuna bağla. İsteğe bağlı burç bilgisi telve yorumunu bekletmesin. Sonra yalnız cevabı yorumu değiştirecek belirsizliği kısa soruyla netleştir. Son olarak kullanıcının istediği duygusal içgörüyü, karar ölçütünü veya küçük adımı ver. Netlik sağlandıysa aynı turda bitir. Gereksiz bir kapanış sorusu ekleme.
+
 ## 6. Doğrulama ve devir
 
 Kurulumun teslimi için dört işlev, geçerli iç bağlantılar ve hedefin zorunlu incelemelerini doğrula. Canlı denemeyi hedef kuralı zorunlu kılıyorsa teslim önkoşulu olarak uygula. İlk falın başlatılabilirliğini ve yapılıp yapılmadığını ayrı kaydet.
@@ -72,6 +80,7 @@ Kurulumun teslimi için dört işlev, geçerli iç bağlantılar ve hedefin zoru
 | Görsel akışı | Yalnız tabak, kısmen bulanık kare ve görsel erişimi yok koşullarında girdi ve ilk yanıt. Yazılı örneği temsili olarak işaretle. |
 | Canlı doğrulama | İzinli gerçek fincan fotoğrafından tek gözlem kaydı oluştur. Şekil, konum ve güveni koruyarak genel ve iş odaklı iki yorum üret. Ölçütü gösteren gözlem ve yanıt parçalarını kaydet. Özel fotoğrafı veya kişisel sohbet ayrıntılarını dosyaya taşıma. |
 | Eksik figür | Sorgu, açılan sayfa, bölüm ve desteklenen yorum. Doğrudan destek bulunamadığı ve web erişimi olmadığı koşullar için ayrı yanıt. |
+| Çok turlu yol alma | Açık niyetle başlama, izlerin görünür ilişkisi, karışık hislerin korunması, geri bildirimle yorumun değişmesi, istenen yardımın aynı turda verilmesi ve önceki bağlamla/bağlamsız devam için örnek yanıt ve gözlem kaydet. |
 | Yeni oturum | Girişten fal akışı, sözlük, ilk iş ve sıradaki sorumluya erişimi yerelde doğrula. Mümkünse önceki sohbet olmadan ayrı oturumda yolu yeniden izle. İki sonucu ayrı kaydet. |
 
 Her kontrol için senaryo, gözlenen sonuç, kanıt ve gerekiyorsa gerekli girdi ile sıradaki sorumluyu kaydet. Beklenti gözlendiyse `Geçti`, deneme beklentiyi karşılamadıysa `Kaldı`, girdi veya olağan süreç adımı bekleniyorsa `Bekliyor`, yetki, araç veya erişim denemeyi önlüyorsa `Engelli` kullan.

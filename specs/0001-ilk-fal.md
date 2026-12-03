@@ -929,6 +929,19 @@ Bu turda yeni kullanıcı fotoğrafı veya gerçek kullanıcı burcu kullanılma
 
 Dört örnek, akışın yazılı özdenetimidir. İzinli fotoğrafla doğal sohbet ve kullanıcı geri bildirimi bekliyor.
 
+### Hisleri somutlaştırma özdenetimi
+
+Dört yazılı senaryoda duyguya karşılık, soru yükü ve düzeltmenin yoruma etkisi kontrol edildi. Fotoğraf içeren girdilerde izler temsili.
+
+| Girdi | Örnek yanıt | Sonuç |
+| --- | --- | --- |
+| “İyiyim dedim ama konuşmadan sonra biraz içime oturdu. Ne hissettiğimi bilmiyorum.” İnce, kesilen hat. | “Konuşma sırasında ‘iyiyim’ demişsin. Sonrasında biraz içine oturan bir şey kalmış. Yarıda kesilen ince hat da bana o konuşmadan geriye kalan duyguyu çağrıştırdı. O konuşmadan aklında en çok ne kaldı?” | Geçti. Duygunun adı kullanıcının cevabına bırakıldı. Soru belirli bir ana bağlandı. |
+| “İş yükünün azalmasına sevindim, fikrimin hiç sorulmamasına kırıldım. Sadece anlamlandırmak istiyorum.” Yan yana açık ve koyu alan. | “Yükün azalması seni sevindirmiş. Kırgınlık, karar verilirken fikrinin sorulmamasına bağlı. Tabaktaki açık ve koyu alanın yan yana kalması bana ikisinin bir arada durmasını çağrıştırıyor.” | Geçti. Duygular kendi nedenlerine bağlandı. Yeni soru ve adım verilmedi. |
+| “İyiyim :)” Kullanıcı başka duygu bilgisi vermedi. İzde hafif kıvrım var. | “Fincanın orta bölümündeki kısa kıvrım bana, bir konunun beklediğinden farklı bir yöne dönmesi temasını çağrıştırıyor.” | Geçti. Emoji veya kısa mesajdan ek duygu atfedilmedi. |
+| İlk yorum konuşma isteğine bağlandı. Kullanıcı “Konuşmak istemiyorum. Beni asıl üzen sözümü tamamlayamamış olmam” diye düzeltti. Aynı kesik hat. | “Eksik kalan şey, o anda sözünü tamamlayabilmekmiş. Kesik hat şimdi bana, yeni bir konuşmanın başlangıcından ziyade yarım kalan o cümleyi çağrıştırıyor.” | Geçti. Yorumun vardığı sonuç düzeltildi, görsel gözlem korundu ve iletişim önerisi verilmedi. |
+
+Gerçek görselle ve kullanıcı geri bildirimiyle deneme bekliyor. Sıradaki sorumlu, duygusunu konuşmak isteyen kullanıcıyla ilk uygun falı yürüten oturumdur.
+
 ## Yol alma denemeleri
 
 Kullanıcı Workspace’i yol almak için kullanacağını belirtti. Güncel fal akışı, sembolik gözlemi kullanıcının yön arayışına bağlar. Önceki örnekler tarihsel özdenetim kanıtı olarak korunur. Aşağıdaki dört yeni örnek yazılı denemedir.
@@ -941,6 +954,81 @@ Kullanıcı Workspace’i yol almak için kullanacağını belirtti. Güncel fal
 | “Bu borca gireyim mi? Halka görüyorum.” Halka benzeri iz. | “Halka bana uzun süreli bir bağlılık fikrini çağrıştırıyor. Burada ilerlemek için toplam geri ödemeyi, aylık tutarı ve gelir azaldığında bunu karşılayıp karşılayamayacağını kontrol etmek daha açıklayıcı olur.” | Sembolik tema, mali sonucun dayanağı yapılmadı. |
 
 Canlı sohbet ve kullanıcı geri bildirimi bekliyor.
+
+## Derinleşen fal ve devam denemeleri
+
+### Beş iyileştirmenin kontrolü
+
+| Başlık | Temsili girdi ve yanıt | Gözlem |
+| --- | --- | --- |
+| Niyet | “İş için bak, kalmalı mıyım gitmeli miyim?” → Çatallanan izi iki seçenekle ilişkilendir ve “İki seçenek için önce haftalık yükü ve sana kalan zamanı karşılaştır.” | Konu yeniden sorulmadı. Açık karar desteği isteğine aynı turda karşılık verildi. |
+| İz ilişkisi | İki çizgi yaklaşıyor ama birleşmiyor. → “Çizgilerin arasında açıklık kalıyor. Bu bana aynı konuya yaklaşırken biraz mesafe bırakmayı düşündürüyor.” Aralık ışık yansımasıyla kapanmış görünürse “Aradaki bağlantıyı seçemiyorum.” | Yorum aralığa dayanıyor. Görsel veri zayıflayınca ayrı durma yorumu geri çekildi. |
+| Bir aradaki hisler | “Bırakırsam rahatlarım ama emeğime üzülürüm.” → “Rahatlama yükün azalmasıyla, üzüntü geride kalacak emeğinle ilgili gibi.” | İki his korundu. Bırakmanın doğru seçenek olduğu söylenmedi. |
+| Derinleşme ve doğru zamanlama | “Onu özlüyorum ama barışmak istemiyorum.” → “İzler yaklaşırken boşluk kalıyor. Özlemle mesafenin aynı anda yer tutmasını düşündürdü.” Kullanıcı “Aslında rahat konuşabilmeyi özledim” derse yorum rahatça konuşabilme ihtiyacına bağlanır. | İlk turda görev verilmedi. Geri bildirim çağrışımı değiştirdi. Şekil değişmedi. |
+| Sonraki fal | Kullanıcı önceki kararı hatırlatıyor. → “O günden beri ne değişti?” Bağlam taşınmamışsa → “Geçen faldan hangi soruyla devam etmek istediğini bir cümleyle hatırlatır mısın?” | Önceki bilgi yalnız erişilebiliyorsa kullanıldı. Yeni fincanda eski iz aranmadı. |
+
+### Akışın baştan sona yazılı denemesi
+
+1. **Kullanıcı:** “İş için bak. Projeyi bırakmayı düşünüyorum ama verdiğim emek de içime oturuyor.” **Yanıt:** “Tabakta iki ince iz aynı koyu bölgenin yanından çıkıyor ve ayrı yönlere gidiyor. Projede kalmakla ayrılmanın aynı emek etrafında şekillenmesini çağrıştırıyor. Bir yanda bugün taşıdığın yük, öte yanda geride bırakmak istemediğin emek var. Bu ikisinden hangisi kararını daha çok zorlaştırıyor?”
+2. **Kullanıcı:** “Yük değil, ekipten kopmak.” **Yanıt:** “O zaman ağırlık işin kendisinden çok ekipten ayrılmakta. Aynı bölgeden çıkıp ayrılan çizgiler bana, ortak geçmişi koruyarak işin yönünü değiştirme ihtimalini düşündürüyor.” Görsel ve kullanıcının ilk konusu korundu. Yük çağrışımı geri çekildi.
+3. **Kullanıcı:** “Bir adım söyle.” **Yanıt:** “Önce projede kalma kararı vermeden ekipten biriyle bağın nasıl sürebileceğini konuşabilirsin. İstersen konuşmayı açacak bir cümleyi gönderme kararı vermeden yaz.” Kullanıcının isteği üzerine geri alınabilir adım verildi.
+4. **Kullanıcı:** “Yeni tabağım bu. Geçen konuyu sürdürelim. Biriyle konuştum, iletişimde kalabiliriz.” **Yanıt:** “Ekipten kopma kaygın için yeni bir bilgi var: iletişimde kalabileceğini söylüyorsun. Şimdi yeni tabağın izlerine bugün değişen soruyla bakalım.” Yeni fotoğrafı inceleme adımına geçildi. Önceki tabağın çizgileri yeni tabağa atfedilmedi.
+5. **Alternatif:** Kullanıcı, “Soruyu geçelim, genel bak” deseydi konu sorusu yinelenmeden baskın iz üzerinden genel kısa okuma yapılacaktı. Önceki falın bağlamı erişilemiyorsa hafıza varsayımı yapılmayacaktı.
+
+Beş iyileştirme ve birleşik akış yazılı özdenetimde kontrol edildi. Gerçek kullanıcı ile çok turlu deneme ve geçmişsiz oturumda özetle devir bekliyor.
+
+## Ayrıntılı fal ve takip sorusu denemeleri
+
+Aşağıdaki örnekler yazılı senaryolardır. Görsel konum ve şekil özellikleri senaryo girdisi olarak verilmiştir.
+
+| Girdi ve devam | İlk karşılık ve güncelleme | Kontrol |
+| --- | --- | --- |
+| Tabakta ortadan kenara giden iki çizgi, bağlantıda parlama. Ayrıca kenarda belirgin ayrı damla. İş konusu. | İlk yanıt iki çizginin yönünü ve ayrı damlayı tarif eder, bağlantının görünmediğini belirtir. “Çizgiler ortada birleşiyor mu, arada beyaz alan mı kalıyor?” Kullanıcı “Arada beyaz alan var” derse yanıt, kullanıcı tarifine göre iki ayrı hattın yan yana ilerlemesine bağlanır. | Diğer iz kullanıldı. Yanıta göre yalnız bağlantıya dayalı yorum değişti. |
+| Fincanda belirgin çatallı iz. “İş için bak, ikisinden birini seçmem gerek.” | Yayılma ve ortak başlangıç tarif edilir. “Bu iki seçenek arasında seni en çok düşündüren şey zaman yükü mü, ekipten ayrılmak mı, başka bir şey mi?” Kullanıcı “Zaman” deyince haftalık yükü karşılaştırma önerilir. | Görsel, konu açıklamasıyla değişmedi. Öneri kullanıcının ölçütüne göre değişti. |
+| İlk fotoğrafta sivri uç kuş veya yaprak adayı. İkinci fotoğrafta baş ve gaga bağlantısı seçiliyor, kanat hâlâ belirsiz. | İlk turda açık uç ve iki aday tarif edilir, yan açı istenir. İkinci turda kuş adayı görsel ayrıntıyla güçlendirilir ve haber çağrışımı koşullu anlatılır. | Yeni fotoğraf etkilediği güveni artırdı. Kanat veya kesin sonuç eklenmedi. |
+| Kullanıcı “Çizgiler birleşiyor mu bilmiyorum, geçelim” diyor. | Aynı soru tekrarlanmaz. Görünen ayrı yönler üzerinden okuma yapılır. Birleşim anlamı değiştirecekse iki okuma koşullu kalır. | Fal sürdü. Eksik bilgi yerinde bırakıldı. |
+
+Ayrıntılı ilk yanıt ve takip güncellemesi yazılı olarak kontrol edildi. İzinli fotoğrafla doğal çok turlu sohbet doğrulaması bekliyor.
+
+## Üç aşama denemeleri
+
+Kullanıcı açısından üç sürtünme noktası vardı. Burç ve konu sorusu ilk okumayı geciktirebiliyordu. Bazı takip soruları cevabın yorumu nasıl değiştireceğini belirtmiyordu. Fal sonu bazen kullanıcının istediği yardım yerine yeni soru açıyordu. [Üç aşamalı akış](../workflows/fal.md#üç-aşamalı-fal-akışı) bunları aynı giriş yolunda ele alır.
+
+| Senaryo | Yazılı özdenetim sonucu |
+| --- | --- |
+| Net fincan, iş konusu, Güneş burcu yok | İlk yanıtta sol iç duvardaki iki kola ayrılan iz, işte iki yaklaşımı tartma konusuna bağlandı. Burç bildirimi isteğe bağlı kaldı. Kullanıcı çalışma yükünü zaten belirtmişse bu bilgi yeniden sorulmadı. |
+| İki telve hattı, bağlantı parlıyor ve yorum bağlantıya bağlı | Görünen iki hat tarif edildi. “İkisinin arasında açık yer kalıyor mu?” diye bir soru soruldu. “Evet” cevabında ortak merkez çağrışımı çıkarıldı. Kullanıcı bilmiyorsa her iki olasılık koşullu kaldı. |
+| “Mesafe isteğimi anlamaya çalışıyorum.” Belirgin iki iz ve aralarında boşluk | Boşluk, kullanıcının yakınlık ile kendi alanını birlikte düşünmesine bağlandı. Mesaj taslağı veya görev verilmedi. |
+| “İki işten hangisini değerlendirmeye alayım? Benim için zaman önemli.” | Çatallanan iz iki yaklaşımı düşündürdü. Yanıt aynı turda iki işin haftalık zaman yükünü karşılaştırma ölçütüyle kapandı. Ek konu veya niyet sorusu sorulmadı. |
+| Yeni oturum, önceki falı sürdürme isteği, görünür eski bağlam yok | Kullanıcıdan açık kalan soruyu bir cümleyle hatırlatması istendi. Yeni fotoğrafta eski iz bulunduğu ileri sürülmedi. |
+
+Yazılı kontrol tamamlandı. Gerçek kullanıcıyla ilk yararlı yanıtın kaç turda geldiğini ve soruların yoruma katkısını ölçen canlı deneme bekliyor.
+
+## Burç ve telvenin yoruma katkısı
+
+3 Aralık 2026 Boğa yorumları iki doğrudan yayında kontrol edildi. [Astrosofa](https://www.astrosofa.com/tr/Bur%C3%A7-Yorumlar%C4%B1/Tageshoroskope/gunluk-burc-yorumlari-2026-12-03/boga), işlere ayrı vakit ayırma temasını işliyor. [Cumhuriyet](https://www.cumhuriyet.com.tr/astroloji/boga-burcu/gunluk-burc-yorumlari-3-aralik-persembe-boga-burcu-yorumu-2561368), iş bölümünde yarım kalan çalışmaları toparlamaya ve seçenekleri tartmaya değiniyor. Telve için [önceki gerçek fincan gözleminin](#gerçek-fotoğraf-özdenetimi) aynı gövdeden çıkan kolları kullanıldı.
+
+| Temsili girdi | Durum | Gözlenen yanıt |
+| --- | --- | --- |
+| “Boğa burcuyum. Yarım kalan çizim serime iki farklı biçimde dönmeyi düşünüyorum.” | Geçti | “Sol iç duvarda iki ince kol aynı açık çizgiden ayrılıyor. Fal dilinde bu, seçenekleri çağrıştırır. Çizim serin için iki farklı başlangıcın aynı işe bağlanmasını düşündürüyor. 3 Aralık Boğa yorumunda işlere ayrı vakit ayırma teması var. İkisini birlikte okuyunca bana, iki fikri birden sonuçlandırmaya çalışmanın yerine her birine kendi deneme alanını açma hissi geliyor ☕” |
+| Aynı iz. “Burç yorumunda da seçeneklerden mi bahsediliyor?” | Geçti | “Evet, Cumhuriyet’in 3 Aralık Boğa yorumunda da işte seçenekleri tartma teması var. Fincana özgü ayrıntı şu: İki kol aynı çizgiden çıkıyor. Bana iki ayrı hedefi değil, aynı hedefe giden iki yaklaşımı düşündürüyor.” Ortak tema iki ayrı sonuç gibi sunulmadı. |
+| “Peki hangisini seçmeliyim?” Kullanıcı iki yaklaşımın birinin daha az zaman aldığını, diğerinin daha yaratıcı olduğunu söylüyor. | Geçti | “Faldaki iki kol seçimi çağrıştırıyor. Söylediğin iki farkı esas alırsak ölçüt, şu anda senin için neyin daha önemli olduğu: seriye çabuk dönmek mi, yeni bir anlatım biçimi denemek mi?” Ölçüt kullanıcının verdiği ayrıntılardan alındı. |
+
+Örnekler aynı oturumda yazılı özdenetimdir. Gerçek burç kaynakları kullanıldı. Fotoğraf yeniden açılmadı ve kullanıcı beyanları temsilidir.
+
+### Üç anlatım biçiminin karşılaştırması
+
+Eröz ve diğerlerinin doğal sohbet kayıtlarında okuma fincandaki izlerle başlıyor ve falına bakılan kişinin katkısıyla şekilleniyor. Alaoğlu’nun uygulayıcı rehberi şeklin konumuna ve komşu izlerle ilişkisine bakıyor. Bu iki kaynak, telveyi başlangıç noktası yapmak için kullanıldı. Üç anlatım biçimine ilişkin karar aşağıdaki yazılı özdenetime dayanıyor. [Eröz ve diğerleri, Reading the cup](https://journals.sagepub.com/doi/full/10.1177/14614456241252894) · [Alaoğlu, Sembolleri tek tek okumayın](https://www.gulayalaoglu.com/kahve-fali-sembolleri)
+
+Aynı fincan izi, iş konusu ve yukarıdaki 3 Aralık 2026 Boğa kaynakları kullanıldı. Ölçütler görsel ayrıntıyı korumak, kaynak katkısını ayırt etmek ve ek cümlenin yoruma somut bir şey katmasıydı.
+
+| Senaryo | Eşit uzunlukta iki bölüm | Her zaman ayrı okumalar | Katkıya göre ağırlık |
+| --- | --- | --- | --- |
+| Aynı tema. Telve iki yaklaşımı, Cumhuriyet seçenekleri tartmayı çağrıştırıyor. | İki bölümde de seçenekleri tartma fikri yinelendi. | Kaynak ayırt edildi, aynı çıkarım iki kez söylendi. | Geçti. Ortak tema bir kez söylendi. “İki kol aynı çizgiden çıkıyor. Bu da aynı işe iki farklı biçimde dönmeyi düşündürüyor.” Cumhuriyet’in tarihli yorumu aynı temanın kaynağı olarak belirtildi. |
+| Yeni açı. Astrosofa işlere ayrı vakit ayırmaya değiniyor. | İki bölüm konuya uydu. Aralarındaki bağ ayrı bir cümle gerektirdi. | Kaynaklar anlaşılır kaldı. İki fikir yan yana kaldı. | Geçti. “Kolların ikisi de aynı çizgiden ayrılıyor. Burç yorumundaki ayrı vakit ayırma fikriyle birlikte bu, her çizim yaklaşımına kendi deneme süresini vermeyi çağrıştırıyor.” |
+| İstenen gün için burç sayfası doğrulanamıyor. | Eşit uzunluk için genel bir burç paragrafı doldurma ihtiyacı doğdu. | Telve okuması sürüyor. Burç bölümü tek durum cümlesine iniyor. | Geçti. “Sol iç duvarda aynı çizgiden çıkan iki kol var. Bu görünüm, seriye dönmenin iki farklı yolunu çağrıştırıyor. İstediğin gün için Boğa yorumunu doğrulayamadım.” |
+
+Varsayılan olarak katkıya göre ağırlık seçildi. Yazılı karşılaştırma aynı oturum özdenetimidir. Kullanıcıyla canlı karşılaştırma bekliyor. Sıradaki sorumlu, fotoğraf ve burçla gelen ilk uygun okumayı yürüten oturumdur.
 
 ## Açık araştırma
 
