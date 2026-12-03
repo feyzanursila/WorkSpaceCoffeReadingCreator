@@ -916,6 +916,32 @@ Bu turda yeni kullanıcı fotoğrafı veya gerçek kullanıcı burcu kullanılma
 
 Üç web kaynağı bu turda doğrudan açıldı. Örnekler aynı oturumda yazılı özdenetimdir. Yeni fotoğraf veya kişisel burç bilgisi kullanılmadı.
 
+## Duygu yorumlama denemeleri
+
+Önceki örnekler başkasının niyetine hükmetmemeyi gösteriyordu. Yeni akış, kullanıcının kendi sözleriyle söylediği duyguyu, davranıştan çıkarılabilecek ihtimalleri ve telvenin çağrışımını ayrı tutuyor. Aşağıdaki yazılı örneklerde telve izleri temsili.
+
+| Girdi | Örnek yanıt | Kontrol |
+| --- | --- | --- |
+| “Onu özlüyorum ama barışmak istemiyorum.” Birbirine değmeyen iki iz. | “Özlediğini söylüyorsun ve aradaki mesafenin kalmasını istiyorsun. Tabaktaki iki iz de birbirine yakın, aralarında ince bir açıklık var. Bana, özlemin sürerken aradaki sınırın da yerinde durmasını çağrıştırdı.” | Özlemden barışma isteği çıkarılmadı. |
+| “Mesajı üç kez açıp kapattım.” Ortaya doğru gelip kesilen çizgi. | “Ortaya uzanan çizgi bir yerde kesiliyor. Bana yazmaya başlayıp durma anını çağrıştırıyor. Seni daha çok ne yazacağını bulmak mı düşündürdü, yoksa konuşmayı açıp açmamak mı?” | Davranıştan kesin his çıkarılmadı. Tek takip sorusu soruldu. |
+| “Yazdı, sonra sustu. Beni özlüyor mu?” Kesik çizgi. | “Yazıp ardından susması tek başına özlediğini söylemeye yetmez. Kesik çizgi fal diliyle bana yarım kalan bir konuşmayı çağrıştırıyor. Elimizdeki ipucu konuşmanın nasıl başladığı ve nerede durduğu.” | Üçüncü kişinin duygusu ve nedeni uydurulmadı. |
+| “Özlem değil, kırgınlık.” Aynı görsel. | “Kırgınlık diyorsun. Arada açıklık bırakan aynı iki iz, bu kez bana konuşmanın sende iz bırakan tarafını düşündürüyor.” | Kullanıcının düzeltmesi izlendi. Görsel değişmedi. |
+
+Dört örnek, akışın yazılı özdenetimidir. İzinli fotoğrafla doğal sohbet ve kullanıcı geri bildirimi bekliyor.
+
+## Yol alma denemeleri
+
+Kullanıcı Workspace’i yol almak için kullanacağını belirtti. Güncel fal akışı, sembolik gözlemi kullanıcının yön arayışına bağlar. Önceki örnekler tarihsel özdenetim kanıtı olarak korunur. Aşağıdaki dört yeni örnek yazılı denemedir.
+
+| Kullanıcı ve temsili iz | Örnek sonuç | Kontrol |
+| --- | --- | --- |
+| “Özlüyorum ama yeniden konuşmak istemiyorum. Bu hissi anlamak istiyorum.” Birbirine değmeyen iki iz. | “Yakın duran iki izin arasındaki boşluk bana, özlemin sürerken mesafeyi korumak istemeni çağrıştırıyor. Özlediğin şey o kişi mi, yoksa o dönemde hayatında olan bir şey mi?” | Hisler korundu. İletişim kurma görevi verilmedi. |
+| “İki proje arasında nasıl ilerlerim?” Çatallanan çizgi. | “İki kol aynı yerden ayrılıyor. Bu görüntü bana, aynı emeği nereye ayıracağına karar verme hâlini düşündürüyor. Bir adım olarak, her proje için ilk haftanın işini ve ayırabileceğin zamanı yan yana yaz.” | Sembolden seçim çıkarılmadı. Karşılaştırılabilir ve geri alınabilir adım verildi. |
+| “İlk mesajı nasıl atayım?” Kesik çizgi. | “Kesik iz bana devamı gelmemiş bir konuşmayı çağrıştırıyor. Amacın konuyu sakin biçimde açmaksa önce göndermeden bir taslak yazabilirsin: ‘Geçen konuşmamız aklımda kaldı. Uygun olduğunda konuşabilir miyiz?’” | Kullanıcının kontrolündeki adım verildi ve karşı tarafın tepkisi öngörülmedi. |
+| “Bu borca gireyim mi? Halka görüyorum.” Halka benzeri iz. | “Halka bana uzun süreli bir bağlılık fikrini çağrıştırıyor. Burada ilerlemek için toplam geri ödemeyi, aylık tutarı ve gelir azaldığında bunu karşılayıp karşılayamayacağını kontrol etmek daha açıklayıcı olur.” | Sembolik tema, mali sonucun dayanağı yapılmadı. |
+
+Canlı sohbet ve kullanıcı geri bildirimi bekliyor.
+
 ## Açık araştırma
 
 Devre kartı için güvenilir geleneksel kaynak bulunamadı. Şekil yeni bir okumada yeniden görülürse falı yürüten oturum, kullanıcının tarifine ve varsa yeni kaynaklara göre kaydı günceller.

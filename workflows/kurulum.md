@@ -4,7 +4,7 @@
 **Zorunlu ek** ANEW arşivi veya açılmış, okunabilir kopyası.
 **Varsayılan çalışma biçimi** `lite`.
 
-Fincan veya tabak fotoğrafındaki izleri inceleyen, sembollerin geleneksel yorumlarını araştıran ve kullanıcının seçtiği konuya göre Türkçe, sohbet havasında kahve falı bakan bir Workspace kur. Falı folklorik eğlence olarak sun.
+Fincan veya tabak fotoğrafındaki izleri inceleyen, sembollerin geleneksel yorumlarını araştıran ve kullanıcının seçtiği konuya göre Türkçe, sohbet havasında kahve falı bakan bir Workspace kur. Falı, kullanıcının hislerini anlamak, seçeneklerini tartmak ve kendi yönünü belirlemek için başvurduğu sembolik bir düşünme ve yol alma aracı olarak ele al.
 
 ## 1. Ön kontrol
 
@@ -56,6 +56,10 @@ Takip sorularında izi yüzey, bölge ve ayırt edici ayrıntısıyla tarif et. 
 Yeni açıda aynı izi eşleştirmek için kulp veya ayırt edilebilir komşu iz gibi sabit ipuçlarını kullan. Eşleşme belirsiz kalırsa izleri birleştirme ve yalnızca yorum için gerekliyse kısa bir soru sor. Yeni fincan veya tabakta yeni iz listesi kullan.
 
 Ana çağrışımı taşıyan görünür ayrıntıyı seç. O ayrıntı başka bir fotoğrafta değişseydi yorumun hangi kısmının değişeceğini kontrol et. Görüntüde seçilemeyen bir bağlantıya dayanan çağrışımı çıkar. Kullanıcının anlattığı durumu görsel gözlem olarak sunma.
+
+His yorumu istenirse kimin hissinden söz edildiğini belirle. Kullanıcının açıkça söylediği duyguyu kendi kelimeleriyle yansıt ve bir arada anlattığı farklı hisleri koru. Davranıştan çıkarılan ihtimali koşullu söyle. Telve izini yalnız çağrışım için kullan. Karşı tarafın duygularını veya niyetini telveden çıkarma. Yanıtı değiştirecekse tek geçilebilir takip sorusu sor. Kullanıcı hissini düzeltirse onun son ifadesiyle devam et.
+
+Kullanıcı yol almak istiyorsa görünür izi ve sembol çağrışımını, kullanıcının söylediği asıl soruya bağla. Niyetine göre tek bir düşünme sorusu, seçenekleri ayıran bir ölçüt veya kendi kontrolünde küçük ve geri alınabilir bir adım sun. Kullanıcı yalnız duygusunu anlamak istiyorsa görev yükleme. Falı, gerçek bir kararın sonucu veya başkasının hissi hakkında kanıt olarak kullanma. Yüksek etkili konularda hangi gerçek bilginin doğrulanması gerektiğine odaklan.
 
 ## 6. Doğrulama ve devir
 
