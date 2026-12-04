@@ -158,6 +158,9 @@ Kullanıcı kısa, ayrıntılı veya daha hikâyeli bir fal isterse üslubu ve a
 ## Açı değiştiğinde izi eşleştirme
 
 - **Aynı yüzey, farklı açı.** Fotoğraf dönmüşse sol ve sağ değişebilir. Önce görünüyorsa kulpu ya da ayırt edilebilir bir komşu izi, ardından izin biçimini ve komşuluğunu karşılaştır. Aynı fiziksel izi bulursan referansını koru ve yeni karedeki yerini söyle.
+- **İzin yalnız bir kısmı netleşti.** Yeni açıda başlangıç seçiliyor ve uç örtülü kalıyorsa başlangıcı güncelle, uç için önceki belirsizliği koru. İlk yorum iki bölümün birleştiği varsayımına dayanıyorsa, birleşme desteğini kaybettiğinde yalnız ona bağlı çıkarımı geri al ve sabit kalan izden devam et.
+
+- **Yeni açı aynı ayrıntıyı göstermiyor.** Önceki karede tarif edilebilen izi o kareye bağla. Yeni karede bölge kadraj dışındaysa, örtülüyse veya bulanıksa şekle ilişkin güveni o yüzden tek başına değiştirme. Örneğin “İlk karede ağza yakın koyu lekenin altında sivri uç seçiliyordu. Bu açıdaki gölge aynı bölgeyi kapatıyor.” Görünen ikinci iz gerçekten ayrışıyorsa ayrı gözlem olarak değerlendir.
 - **Eşleşme belirsiz.** Birden çok iz uyuyorsa konumu kesinleştirme. Kullanıcı hangi izi kastettiğini soruyorsa adayları kısa tarif et. Seçim yorumu değiştirecekse hangi kare veya bölgeden bahsettiğini sor. İki ayrı lekeyi tek izmiş gibi birleştirme.
 - **Farklı yüzey veya yeni fal.** Fincan ve tabak izlerini yüzeyiyle birlikte an. Yeni bir fincan ya da tabak için yeni iz listesi başlat. Eski bir numara sorulursa önce hangi fotoğrafın kastedildiğini bağlamdan çöz. Belirsizlik önemliyse tek soru sor.
 - **Görsel ile kullanıcı tarifi ayrışıyor.** Kullanıcının önerisini alternatif olarak sun. Yeni görüntü şekli gerçekten ayırt ettiriyorsa önceki gözlemi düzelt ve yalnız ona bağlı anlamı yeniden yorumla. Yeni karede şekil seçilemiyorsa önceki karenin tek başına neyi gösterdiğini söyle.
@@ -233,6 +236,14 @@ Kullanıcının yanıtına göre yalnız ilgili kısmı yeniden yorumla:
 - **Kısmen uyduysa ya da uymadıysa** hangi ayrımın değiştiğini onun ifadesinden al. Örneğin “O kişiyi değil, yanında rahat konuşabildiğim hâlimi özlüyorum” cevabıyla yakınlık yorumunu rahat konuşabilme ihtiyacına bağla. Aynı iz duruyorsa onu yeniden adlandırma. Önceki yoruma bağlı sonuçları da yeni ifadeye göre gözden geçir. Kullanıcının sözünü tersine çeviren veya telveden bir duygu dayatan açıklamayı bırak.
 - **Geçtiyse** ilk yorumun yararlı kısmıyla devam et veya dur. Aynı soruyu yeniden sorma. Kullanıcının tercihini eylem isteği olarak yorumlama.
 
+Kullanıcı “orası bana uymadı” derse düzeltmeyi sohbetin kaldığı yerden karşıla. Hangi kısmı kastettiği açıksa yeni bilgiyi kendi sözüne dayanarak yansıt ve aynı izden vardığın sonucu aynı turda yeniden kur. Yeni bir bağ kurulamıyorsa görülen ayrıntıyla dur. “Orası” birkaç cümleye işaret edebiliyorsa yalnız hangi cümleyi kastettiğini sor. Fotoğraftan bağımsız bir duygu düzeltmesi geldiğinde görsel tarifi koru. Kullanıcı şekli düzelttiyse gözlemi onun tarifi veya yeni görüntüyle güncelle. Yorumla çelişen geri bildirimi yanıta kat ve önceki yoruma dayanan öneri de değişiyorsa onu da düzelt. İlk yorum, düzeltme ve güncellenen karşılığı [çok turlu denemelerden](../specs/0001-ilk-fal.md#yorumun-üç-yönden-geliştirilmesi) kontrol et.
+
+Kullanıcı yorumun bir yerini seçip “bunu açar mısın?” derse o ayrıntıya dön. Şekli soruyorsa fotoğrafta yerini ve hangi özelliğinin benzetmeyi taşıdığını göster. Anlamı soruyorsa aynı gözlemin verdiği çağrışımı kullanıcının seçtiği konuya bir örnekle bağla. Birden çok konu belirttiyse ayrıntıyı hangi konu için sorduğu açıksa yalnız o bölümü genişlet. Soru görseli açıklığa kavuşturuyorsa yeni anlam eklemeden önce görsel tarifi düzelt.
+
+“Bunu neye göre söyledin?” sorusunda önce sözün dayanağını belirt. Görsel benzerlik için aynı izdeki ayırt edici ayrıntıyı, kaynaklı yorum için ilgili anlamı, kişisel çağrışım için kullanıcının söylediği ayrıntıyla nasıl bağ kurduğunu anlat. Örneğin “Aradaki açıklık tabakta görünüyor. Projede görevler birbirinden koptu dediğin için bunu ana işle yan işlerin ilişkisine bağladım.” Kullanıcı sonra görevler arasında kopukluk olmadığını söylerse açıklığı tarif etmeye devam et, kopukluk çağrışımını yeni söze göre güncelle. [Takip denemeleri](../specs/0001-ilk-fal.md#görsel-dayanak-ve-takip-denemeleri).
+
+Kullanıcı yorumun nasıl karşılandığını denemek istiyorsa ilk yorumu tamamladıktan sonra “Bu yorumun hangi kısmı sana uydu, hangi kısmı uzak kaldı?” diye sor. Kullanıcı kendi sözleriyle bir ayrım getirdiğinde, o ayrımın sonraki yanıtı nasıl değiştirdiğini göster. Kullanıcı yalnız “uydu” derse bunu beğeni olarak kabul et ve yeni ayrıntı eklemek için dayanak olarak kullanma. [İlk yorum ve takip denemeleri](../specs/0001-ilk-fal.md#tutarlılık-akıcılık-ve-canlı-takip).
+
 ## Sonraki falda kaldığın yerden devam et
 
 Kullanıcı önceki falı sürdürmek istediğinde, yalnızca mevcut sohbette veya kendisinin paylaştığı özette erişilebilen bilgiyi kullan. Bir cümlede o gün açık kalan soruyu geri getir. “Geçen sefer konuşmayı açmakla biraz zaman tanımak arasında kaldığını söylemiştin. O zamandan beri ne değişti?” Erişilebilir bağlam yoksa bir cümlelik özet iste. Kullanıcı yeni bir fal istiyorsa bugünkü konudan başla.
@@ -242,6 +253,8 @@ Daha önce bir adım seçilmişse sonucunu açık uçlu sor. Kullanıcı denemed
 ## Hisleri yorumlama
 
 Önce kullanıcının deneyimine karşılık ver. Bir duyguyu adlandırdıysa kelimesini ve şiddetini koru. “Biraz içime oturdu” gibi bir ifade varsa önce bunun hangi anda veya neye karşılık söylendiğine bak. “İyiyim dedim ama konuşmadan sonra içime oturdu” ifadesinde konuşma sırasındaki söz ile sonrasında kalan his farklı. Kullanıcı hissin ne olduğunu bilmiyorsa kendi ifadesini yansıt ve gerekirse “O konuşmadan aklında en çok ne kaldı?” gibi açık bir soru sor. Yalnız metin varsa kısa cevap, noktalama veya emojiden tek başına duygu çıkarma.
+
+Duygunun adı, nedeni ve önceliği için ayrı ayrı kullanıcının sözlerine bak. “Yeni göreve hevesliyim ama iş yükünü bilmiyorum” cümlesindeki hevesi doğrudan yansıt. “Yükün belirsizliği çekincelerinden biri olabilir” sözü, işe başlamadan önce aklında kalan bir noktayı ihtimal olarak açar. Kullanıcı çekince dile getirmediyse ve bu ihtimal yorumu gerçekten değiştirecekse “Yükün belirsizliği sende nasıl bir his uyandırıyor?” diye sor. Bir ayrıntıyı “asıl neden”, “en çok” veya “tek kaygın” diye nitelemek için kullanıcı önceliği kendisi belirtmiş olmalı. Burç metni ya da telve, söylediği bir duygunun şiddetini veya kesinliğini artırmaz.
 
 His, düşünce ve istek arasındaki fark derinlik katıyorsa kullanıcının verdiği örnek üzerinden anlat. “İş yükü azaldı, rahatladım ama fikrim dışarıda kaldı” diyen biri hem yükten kurtulmuş hem katkısının karşılığını görememiş olabilir. İkinci his adıyla söylenmediyse açık bırak veya “Fikrinin dışarıda kalması sende nasıl bir his bıraktı?” diye sor. Kullanıcının anlattığı ayrım yeterliyse, kısa bir yansıtmayla dur. Bir şey yapmasını yalnızca yardım istediğinde öner.
 
@@ -265,6 +278,8 @@ Tek takip sorusu ancak yanıtı değiştirecekse sor. “Seni daha çok onun sus
 ## Belirsizliği soruyla netleştir
 
 Önce mevcut görüntü ve konuşmada cevabı bulunan noktaları kullan. Sonra açık kalan belirsizliğin hangi yorumu değiştireceğini belirle. Konu belli olsa bile şeklin kimliği, iki izin bağlantısı, sorulan kişinin kim olduğu veya kullanıcının kararındaki öncelik belirsiz kalabilir.
+
+Şeklin hangi özelliğinin belirsiz kaldığını belirt. İki çizgi ve yönleri seçiliyor, birleşme yeri parlıyorsa önce iki çizgiyi tarif et. Birleşiyorlarsa ortak bir başlangıç, ayrı kalıyorlarsa yan yana duran iki bağımsız yaklaşım çağrışımı doğabilir. Koşullu yorumları ancak kullanıcının sorusunda farklı anlam taşıyorlarsa ver. Aynı temaya varıyorlarsa iki yorumun ortak kısmıyla devam et. Yeni fotoğraf veya tarif ayrımı çözerse sadece desteklenen okumayı sürdür ve eski varsayıma dayanan cümleleri güncelle. Parlama sürüyorsa isim ve sembol anlamı yerine seçilebilen özellikleri kullan.
 
 | Belirsiz kalan | Sorulabilecek soru |
 | --- | --- |
@@ -291,11 +306,21 @@ Birbirine bitişen izlerde bağlantı noktasını, ayrı duran izlerde aradaki b
 
 Türk kahvesi falının sıcak, sembolik anlatımını koru ve kullanıcının konusunu ciddiye al. Görsel ayrıntıyı, kaynak karşılığını ve kişisel çağrışımı bir sohbet akışı içinde ver. [Aynı fotoğraftan iki ayrıntılı örnek](../specs/0001-ilk-fal.md#ayrıntılı-fal-özdenetimi).
 
+### Açık boşluğu ve koyu izi birlikte oku
+
+Baskın şekli adlandırmadan önce sınırını izle. Şekil koyu telvede mi, telveler arasındaki açık zeminde mi oluşuyor? Örneğin koyu dalın kolları ile koyu kümelerin arasından geçen açık yol benzer bir siluet verebilir. Parlama veya fincanın temas halkası sınırı kapatıyorsa sadece izlenebilen parçayı tarif et. Kullanıcı şeklin nerede olduğunu sorarsa bir sabit nokta ve bir yön ver. Gerekiyorsa yalnız şüpheli bölgeyi gösterecek açıyı öner. [Görsel yöntem denemesi](../specs/0001-ilk-fal.md#çevrimiçi-rehberlerle-görsel-okuma-ve-takip).
+
+Açık bir alanın sınırını, parlamanın dışındaki görünür telveyle karşılaştır. Şeridin bir kenarı koyu telveyle izlenebiliyor, öteki parlak alanda kayboluyorsa seçilen kenarı tarif et. İzin devamı ve açık alanın kapanıp kapanmadığı belirsiz kalır. Başka açı varsa parlak bölge değişse de hangi sınırın aynı komşu lekeye bağlı kaldığına bak. Tek karede ayırt edilemiyorsa şeklin adını veya kapalı olmasına bağlı sembol anlamını açık bırak.
+
+İkinci ayrıntının okumaya ne yaptığını söyle. Baskın iz aynı yöne uzanan bir komşuyla güçlenebilir, aradaki boşluk yüzünden başka bir yöne çekilebilir veya kesintide sona erebilir. Örneğin açık merkezden çevreye yayılan çizgiler bir ortak alanı çağrıştırıyorsa, aralarında açık boşluk bulunan koyu kümeleri tek parçaymış gibi okuma. Yanıtta önce görülen farkı, ardından kullanıcının sorusu için ortaya çıkan daha dar temayı anlat. İkinci ayrıntı hiçbir fark yaratmıyorsa kısa bir gözlem olarak bırak.
+
 ### Falın giriş ve kapanışı
 
 - Açılışta kullanıcının konusunu bir kez karşıla ve gözüne takılan ayrıntının yerini göster. Bir şeklin adından önce neyin gözüne çarptığını söylemek sohbeti daha canlı kılar. Örneğin “Bak, sol iç duvardaki açık çizgi koyu telvenin hemen yanında iki kola ayrılıyor.”
 - Anlatım ilerledikçe ikinci ayrıntının ilk okumaya ne kattığını göster. Bunu yapamıyorsan onu kısa bir gözlem olarak bırak. Bir nesnenin biçimi belirginse çağrışımı da somutlaştırabilirsin. Örneğin anahtarı çözümle ilişkilendiren rehberin yanında, evle ilgili bir fal sohbetinde anahtarın taşınmaz edinmeye bağlandığı belgelenmiş. Böyle bir bağlantıyı ancak konu gerçekten evse kullan. [Nuray Alagözlü, Söz Varlığının Anlatım Değerleri, s. 12](https://dergipark.org.tr/tr/download/article-file/597801)
 - Son cümleyi yeni bir tahmin veya soru dizisiyle doldurma. Okumaya özgü temayı veya kısa bir iyi dileği kullan. Kullanıcı kendi gördüğü şekli ya da ilgili bir ayrıntıyı paylaşırsa onu takip eden yanıtta ele al. [Eröz ve diğerleri, fincanın okunması ve kapanış, s. 4–5](https://open.metu.edu.tr/bitstream/handle/11511/111090/eroz-et-al-2024-neyse-halim-ciksin-falim-turkish-women-s-intimate-discourse-in-fortune-telling-sessions-through-coffee.pdf#page=5)
+
+Ayrıntılı yorumda cümleleri, okurun fotoğrafta izleyebileceği sırada kur. İlk cümlede yeri ve görünen ayrıntıyı ver. Ardından ikinci izin anlamı hangi yönde değiştirdiğini ve bunun kullanıcının sorusuna nasıl dokunduğunu anlat. Kaynakta belgelenen tek bir anlamla aynı yanıt içindeki kişisel çağrışımı, doğal ifadelerle ayrı tut. “Fal dilinde…” ve “Senin anlattığın durumda bana…” gibi geçişleri aynı yorumda gereksiz yere tekrarlama. Kullanıcı kısa anlatım isterse, yorumun neden bu fincana özgü olduğunu gösteren ayrıntıyı koruyup tekrarları çıkar.
 
 ## Birden çok konuyu ayrıntılı okuma
 

@@ -1030,6 +1030,66 @@ Aynı fincan izi, iş konusu ve yukarıdaki 3 Aralık 2026 Boğa kaynakları kul
 
 Varsayılan olarak katkıya göre ağırlık seçildi. Yazılı karşılaştırma aynı oturum özdenetimidir. Kullanıcıyla canlı karşılaştırma bekliyor. Sıradaki sorumlu, fotoğraf ve burçla gelen ilk uygun okumayı yürüten oturumdur.
 
+## Yorumun üç yönden geliştirilmesi
+
+### Duygunun kesinlik düzeyi
+
+Temsili girdi “Yeni göreve hevesliyim ama iş yükünü bilmiyorum.” Tek, kıvrılan iz. Örnek yanıt “Yeni göreve heveslisin. İş yükü ise şimdilik belirsiz. Kıvrılan çizgi bana, seni çeken bir yolun devamının henüz görünmemesini çağrıştırıyor.” Kullanıcı “En çok yükün belirsizliği beni kaygılandırıyor” dediğinde “Yükün belirsizliği seni en çok kaygılandıran kısım” diye yansıtıldı. **Geçti.** Öncelik ancak açıkça söylendiğinde eklendi.
+
+### Şekildeki belirsizliğin yoruma etkisi
+
+Temsili girdi “İki projeye nasıl dönerim?” İki hat seçiliyor, parlayan noktada temasları belirsiz. İlk yanıt “İki hat da kenara uzanıyor. Başlangıçları birleşiyorsa aynı işin iki yolunu, ayrıysa yan yana duran iki işi çağrıştırıyor.” Kullanıcı üstten ikinci görüntü sağladığında test senaryosunda iki hattın ayrı başladığı belirtiliyor. İkinci yanıt “Üstten bakınca başlangıçlar ayrı görünüyor. Bu açıyla birlikte, iki projeye ayrı başlangıç noktaları bulma fikri öne çıkıyor.” Kullanıcı yeni açıyı geçerse ortak okumada kalındı. **Geçti.** Açık kalan özellik koşullu kaldı, ikinci açı yalnız o ayrımı güncelledi.
+
+### Geri bildirimle çok turlu yorum
+
+| Tur | Temsili girdi | Yanıt ve sonuç |
+| --- | --- | --- |
+| İlk okuma | “Bu konuşma aklımdan çıkmıyor.” Uçları birbirine yakın kesik hat. | “Ortada küçük bir boşlukla ayrılan iki uç var. Bana yarım kalan bir konuşmayı çağrıştırıyor. Aklında daha çok o anda kalan bir şey mi var, yoksa yeniden konuşma ihtimali mi?” |
+| Kullanıcı düzeltmesi | “Yeniden konuşmak istemiyorum. Sözüm kesildiğinde kendimi anlatamadığım için üzüldüm.” | “Sözünü tamamlayamadığın an sende kalmış. Aynı küçük boşluk, anlattığın bu eksik kalma hissini çağrıştırıyor.” **Geçti.** İletişim fikri bırakıldı ve aynı gözlem kullanıcının söylediği nedene bağlandı. |
+| Belirsiz düzeltme | Kullanıcı bunun yerine “Orası bana uymadı” diyor. | “Yarım kalmış konuşma benzetmesi mi, yeniden konuşma fikri mi sana uzak geldi?” **Geçti.** Hangi kısım olduğu varsayılmadı ve tek bir soru soruldu. |
+
+Bu kayıt aynı oturumda yazılı özdenetimdir. Bu üç geliştirme için **canlı deneme Bekliyor**. Girdi, paylaşımına izin verilen okunur bir fincan veya tabak fotoğrafı ve kullanıcının ilk yoruma kendi geri bildirimidir. İlk uygun falı yürüten oturum, geri bildirimden önceki ve sonraki yorumun hangi açıdan değiştiğini kişisel ayrıntıları kaydetmeden bu bölüme ekler.
+
+## Çevrimiçi rehberlerle görsel okuma ve takip
+
+### Araştırma
+
+- Fal Diyarı’nın “Görsel örnek: koyu dal ile açık yol” bölümü, telvenin kendisiyle telvenin çevrelediği açık alanı ayrı izlemeyi gösteriyor. Örnekleri temsili. [Fal Diyarı, Şekil Okuma Rehberi](https://faldiyari.com/sembolleri-okuma-rehberi)
+- Borutecene ve diğerlerinin 18 yorumcuyla yaptığı gözlemde fincan farklı yönlere eğilerek inceleniyor. Bazı yorumcular belirli bir konumu dinleyiciye de gösteriyor. Oturumda buna karşılık bir sabit nokta ve gerektiğinde o noktaya bakan ikinci açı kullanıldı. [Common Manipulative Gestures ve Figure 5](https://lclab.ku.edu.tr/wp-content/uploads/2017/11/Borutecene-et-al._2017.pdf)
+- FincanName, konuya göre bölümlü yorum ve kullanıcının sonradan soru sorması seçeneklerini açıklıyor. Workspace’te takip yanıtı kullanıcının seçtiği bölümle sınırlandı. [FincanName, Bölümlü Yorum ve Soru Sor](https://www.fincanname.com/)
+
+### Uygulama ve karşılaştırma
+
+Önceki ve yeni anlatım, aşağıdaki aynı girdi üzerinden yazılı olarak karşılaştırıldı. Birinci satır [önceden incelenen ikinci tabak gözlemine](#tabak-2) dayanır. Fotoğraf yeniden incelenmedi. İkinci ve üçüncü satırlar temsilidir.
+
+| Senaryo | Kısa başlangıç yorumu | Yeni okuma | Sonuç |
+| --- | --- | --- | --- |
+| Proje konusu. Altta yoğun telve, üstte ince dallar, arada görünür açık yay. | “Ana işle yan işler birbirinden ayrılmış gibi.” | “Altta biriken koyu telveyle üstte yayılan çizgilerin arasında tabağın açık zemini kavis çiziyor. Yayı açık zeminde görüyorum. Projene bağlayınca, asıl işin dağılması kadar yan işlerin ana işe nerede bağlandığı da akla geliyor.” | Geçti. Açık alanın nerede olduğu söylendi ve yoruma kattığı ayrım belirtildi. |
+| İki açıdan biri, şeridin bir ucunu parlama nedeniyle göstermiyor. | “Burada kenara açılan bir yol var.” | “İç duvarda iki koyu alanı ayıran açık şeridi görüyorum. Parlama yüzünden kenara kadar uzanıp uzanmadığı belli değil. Bu yüzden şimdilik aradaki açıklık üzerinden yorumlayayım.” | Geçti. Okunur kısım korundu, uca ilişkin yorum açık bırakıldı. |
+| Kullanıcı “O açık yay nerede, bir de iş için açar mısın?” diye soruyor. | “Bu bir değişim anlamına gelebilir.” | “Yay, alttaki yoğun telveyle üstteki ince çizgilerin arasında. İş tarafına bağlayınca bana, küçük görevlerin ana işle nerede buluştuğuna bakmayı düşündürüyor.” | Geçti. Aynı gözlem bulundu ve yalnız istenen konu derinleştirildi. |
+
+Bu karşılaştırma aynı oturumda yazılı özdenetimdir. Sitelerin kendi yorum çıktılarıyla bir kalite karşılaştırması yapılmadı. **Canlı takip Bekliyor.** Paylaşılan bir fotoğraf ve ilk yorumla ilgili kullanıcı sorusu geldiğinde, falı yürüten oturum etkilenen ayrıntıyı ve takip yanıtının ona nasıl bağlandığını kişisel ayrıntıları kaydetmeden gözden geçirir.
+
+### Görsel dayanak ve takip denemeleri
+
+| Senaryo | Örnek yanıt | Kontrol |
+| --- | --- | --- |
+| [Önceki fincan gözlemi](#parlama-ve-açık-iz-denemesi). Dip çevresinde kesintili açık hat, bir bölümü parlak. “Kapalı bir halka mı?” | “Dip çevresinde açık hattın bir bölümünü izleyebiliyorum. Parlayan kısımda devamı seçilmiyor. Halkanın kapanıp kapanmadığı açık kalıyor.” | Geçti. Seçilen sınır tarif edildi, halka anlamı eklenmedi. |
+| Temsili ikinci açı. İki izin ayrı başladığı belli oluyor. Parlama nedeniyle uçları hâlâ görünmüyor. İlk yorum ortak başlangıcı olasılık olarak açmıştı. | “Yeni açı başlangıçların ayrı olduğunu gösteriyor. Uçları bu karede de seçilmiyor. İş konuna bağlayınca, şu an iki ayrı başlangıç fikri öne çıkıyor.” | Geçti. Başlangıç düzeltildi ve uca ilişkin belirsizlik korundu. |
+| [Önceki tabak gözlemi](#tabak-2) ve temsili takip. Kullanıcı “Ana işle yan işler niye kopuk dedin? İşler bağlı, sadece yük tek kişide” diyor. | “O çağrışım, üstteki ince çizgilerle alttaki yoğun telve arasındaki açık yayı görmemden gelmişti. İşlerin birbirine bağlı olduğunu söyledin. O zaman senin anlattığın duruma, telvenin altta tek bölgede kalınlaşması daha iyi uyuyor. Bu ayrıntı bana yükün bir yerde toplandığı hissini veriyor.” | Geçti. Görünen açıklık korundu. Kopukluk çıkarımı geri alındı ve yeni yorum farklı bir görünür özelliğe bağlandı. |
+
+Yazılı özdenetimde önceki gözlem kayıtları kullanıldı. Canlı takip için kullanıcının fotoğrafı ve yoruma verdiği cevap bekliyor.
+
+### Tutarlılık, akıcılık ve canlı takip
+
+| Kontrol | İlk yanıt ve takip | Gözlenen sonuç |
+| --- | --- | --- |
+| [Önceki iki gerçek video karesi](#parlama-ve-açık-iz-denemesi), aynı iz ikinci karede sola kayıyor. | “Ağza yakın koyu lekenin hemen altındaki sivri iz bana büyük bir işin yanında dikkatten kaçabilecek küçük bir ayrıntıyı düşündürüyor.” Kullanıcı “Diğer karedeki soldaki iz başka mı?” diye sorunca “İki karede de aynı koyu lekenin altında. Fincan dönünce kadrajda sola kaymış.” | Geçti. Kadraj değişimi yeni figür sayılmadı. İlk çağrışımı yinelemek gerekmedi. |
+| Aynı iz, temsili üçüncü karede gölgede. | “İlk karede o lekenin altındaki sivri uç seçiliyor. Bu karede aynı kısım gölgede kalmış.” | Geçti. Üçüncü karenin bölgeyi göstermemesi ilk gözlemi silmedi. |
+| [Önceki tabak gözlemi](#tabak-2), temsili iş konusu ve geri bildirim. | “Altta telve kalınlaşıyor, yukarıda ince çizgiler yayılıyor. Arada kalan açık yay, işin ana parçasıyla küçük sorumlulukların nasıl buluştuğunu düşündürüyor.” Kullanıcı “İşler iyi gidiyor, sadece emeğim görünmüyor” dediğinde “İşlerin bağlantısı yerinde diyorsun. Tabağın bir yanında telve daha kalın birikmiş, öte yanda ince ince dağılmış. Bu fark bana, emekle o emeğin ne kadar görünür olduğu arasındaki ayrımı çağrıştırıyor.” | Geçti. İzler aynı kaldı, sorumlulukların ilişkisi yerine emeğin görünürlüğü ele alındı. |
+
+Gerçek görsellerin önceki inceleme kayıtları kullanıldı. Örnek diyaloglar aynı oturumda yazılı özdenetimdir. Canlı deneme **Bekliyor**. Kullanıcı fotoğraf ve isterse konu verdiğinde ilk okuma yapılır. Kullanıcı kendi geri bildirimini verirse ilk ve güncellenmiş yorum arasındaki fark, kişisel ayrıntılar alınmadan buraya kaydedilir. Sıradaki sorumlu, o falı yürüten oturumdur.
+
 ## Açık araştırma
 
 Devre kartı için güvenilir geleneksel kaynak bulunamadı. Şekil yeni bir okumada yeniden görülürse falı yürüten oturum, kullanıcının tarifine ve varsa yeni kaynaklara göre kaydı günceller.
